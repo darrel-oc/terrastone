@@ -1,0 +1,852 @@
+Id: 01KHYA14K5FP1FGKV02ZPDA2A8
+DateString: 2026-02-24T17:45:00.000Z
+Privacy: link
+Speakers: Rob Hole, Tyson Gordon, Tyson Gordon
+Sentences: Rob Hole: Optimization.
+Rob Hole: So especially if you're not a fan of doing back office paperwork, there's a ton of automation and AI.
+Rob Hole: Like I am literally the Canadian AI guy.
+Rob Hole: So I can put together a lot of automation and AI work behind the scenes to do a lot of the back office stuff you probably don't enjoy doing anyhow.
+Tyson Gordon: Yeah, yeah.
+Tyson Gordon: I mean, as far as the business itself goes, I'm not, at this point, I'm not looking to make it huge.
+Tyson Gordon: I just want to make it sustainable and just.
+Tyson Gordon: And just, I really.
+Tyson Gordon: I enjoy having my.
+Tyson Gordon: I have one subcontractor and then I have one employee.
+Tyson Gordon: If I can get them out on the road 24 7.
+Tyson Gordon: And then I just, I'm planted here in the shop making hoses and help with wrenching on equipment in here.
+Tyson Gordon: I'm.
+Tyson Gordon: I'm happier than a pig and sweet.
+Rob Hole: Sweet.
+Rob Hole: So let's say, let's say you're on a job.
+Rob Hole: Or are you.
+Rob Hole: Do you privately stay in the office or do you actually bring the hoses out to people or do you like actually install?
+Tyson Gordon: I do both.
+Tyson Gordon: Like, I can like that.
+Tyson Gordon: And that's kind of what I'm struggling.
+Tyson Gordon: I'm in that, in that transitional period of my company where I can make the hoses on site.
+Tyson Gordon: I am set up for it.
+Tyson Gordon: I have the equipment, I don't have the manpower.
+Tyson Gordon: Right.
+Tyson Gordon: Because my cash flow is a little bit.
+Tyson Gordon: Because right now I'm doing all the invoicing.
+Tyson Gordon: I'm doing majority of the work.
+Tyson Gordon: It's just, it's that part.
+Tyson Gordon: So once I.
+Tyson Gordon: Once I can streamline that a little bit, then yeah, I can, I can be here while I am here majority
+Tyson Gordon: of the time now.
+Rob Hole: So would it, would you find it beneficial if I could help you on even the invoicing side to kind of streamline that, improve your back office flow with that one too?
+Tyson Gordon: Yeah, I don't know.
+Tyson Gordon: Like.
+Tyson Gordon: Right, like how does that work?
+Tyson Gordon: Do you go through QuickBooks with that with.
+Tyson Gordon: Or is it a completely separate software?
+Tyson Gordon: How does that all.
+Rob Hole: I got multiple ways.
+Rob Hole: So I have like a.
+Rob Hole: What you call what a CRM is.
+Rob Hole: No, so a CRM is like a customer relationship manager and its whole kind of job is to gather all of the people that do business with you, whether they are.
+Rob Hole: Whether they are like, let's say customers or their kid, even be suppliers, segmenting them and then turn them into like opportunities as they come in and really tracking them and being able to communicate any messages, promotions, activity.
+Rob Hole: It kind of centralizes all in one place.
+Rob Hole: But you can also invoicing in there as well.
+Rob Hole: And you can keep your customer database up to date as well.
+Rob Hole: You can do your text messaging, phone calling through that as well.
+Rob Hole: It never loses track of it.
+Rob Hole: And it puts it all in one central place so that no matter if it's you or if you, somebody else in, like in the shop or somebody helping with back office, everyone's got that same central piece they're working off of.
+Tyson Gordon: Okay.
+Tyson Gordon: And then, and then as far as like the bookkeeping side goes, where would I still need to run the CRM and QuickBooks as well?
+Rob Hole: Yeah, you'd still be running, like your bookkeeping site.
+Rob Hole: So you still be running, but you can have it where the CRM communicates with QuickBooks so it like shares information from the CRM, pushes it into QuickBooks as you need.
+Rob Hole: So.
+Rob Hole: And we can help with that integration and setup process as well so that it's like, okay, I just want to be able to like, visit a client and then say, like, look, you made like a grand, right?
+Rob Hole: So you just like, grand.
+Rob Hole: And it sends them a thing that they can either pay by credit card or, you know, whatever.
+Rob Hole: Right.
+Tyson Gordon: So, yeah, okay.
+Rob Hole: Yep.
+Tyson Gordon: Yeah.
+Tyson Gordon: I mean, that probably would help me stay a little bit more organized.
+Tyson Gordon: So is it more, so is it more of a communication thing with the customers then?
+Tyson Gordon: Like, I, I don't, I'm sorry, I don't fully understand.
+Tyson Gordon: Oh, yeah, right now, like right now I, I, I'd fill out my, my, my part stock, put it in the invoice or QuickBooks.
+Tyson Gordon: QuickBooks would email it out to them, they'd pay it and receive the whole thing.
+Tyson Gordon: Is it not essentially that or is it a little bit more to that?
+Rob Hole: It can be like that as well.
+Rob Hole: It just depends how.
+Rob Hole: Like, if you're happy with the process, you don't need to change it, but if you're finding it cumbersome, then there's ways to simplify it.
+Rob Hole: I'll put it that way.
+Tyson Gordon: Okay.
+Tyson Gordon: Okay.
+Tyson Gordon: I think I'm, I think I'm good on that end.
+Tyson Gordon: I think I just have to be a little more disciplined and not be a piece of shit and figure it out properly.
+Tyson Gordon: But yeah, no, I think I'm good on that side for now.
+Tyson Gordon: So if we, if we can just focus on the, maybe on the website side or even, not even the website, just the whole my whole web personality or, you know, for the company.
+Rob Hole: Right, Absolutely.
+Rob Hole: So can you walk me through what it's like when somebody calls you?
+Rob Hole: Like, what happens when they pick up the phone?
+Rob Hole: Like, how do they get A hold of you initially or what's the reason why?
+Rob Hole: Reach out.
+Tyson Gordon: No phone General.
+Tyson Gordon: They always call me generally because they have a blown hydraulic liner.
+Tyson Gordon: I mean I do agricultural repairs as well, so brakes, tedders, anything that goes behind a tractor, essentially, they'll call me.
+Tyson Gordon: If I can get to them right away, either I'll go to them, rip it off, make a hose, throw it on.
+Tyson Gordon: But 90 or I wouldn't say 90, 80 of the time they're making sure I'm here, making sure I have the stock.
+Tyson Gordon: They bring the hose here, I make
+Tyson Gordon: it for them, fill it, then they leave.
+Rob Hole: Cool.
+Rob Hole: Okay.
+Rob Hole: And as far as it goes for that, what's your like coverage radius?
+Rob Hole: Like what do you, what areas do you service?
+Rob Hole: Like, what's your kind of.
+Tyson Gordon: Right now I'm doing pretty much from what I what I like to work is Maple Ridge to Hope.
+Tyson Gordon: What I focused on right now and as far as my reach really is
+Tyson Gordon: is mission to Agassi.
+Tyson Gordon: Like I haven't, I haven't really done any promoting.
+Tyson Gordon: I haven't done the salesman thing where I go around and do the sweet talking and kissing babies.
+Tyson Gordon: I've pretty much just all been word of mouth and the odd Google Ad.
+Tyson Gordon: But that's, that's pretty much it.
+Tyson Gordon: But I would like to be Maple
+Tyson Gordon: Ridge to Hope is kind of my.
+Tyson Gordon: Where I'd like to focus majority of my work.
+Rob Hole: Cool.
+Rob Hole: All right.
+Rob Hole: Have you like, do you miss any calls when you're working away?
+Tyson Gordon: Occasionally I will.
+Tyson Gordon: Yeah.
+Tyson Gordon: Especially.
+Tyson Gordon: Yeah, yeah.
+Tyson Gordon: No, it does happen.
+Tyson Gordon: It does happen.
+Tyson Gordon: But with mine I'm pretty good because I am 247 and just the guys that I A lot of my big customers right now, they're loggers.
+Tyson Gordon: So they'll drop off the hose at three in the afternoon and then they
+Tyson Gordon: pick it up at 2 o' clock in the morning or whatever.
+Tyson Gordon: So I, but I do.
+Tyson Gordon: Yeah.
+Tyson Gordon: There's the odd job that I do miss.
+Rob Hole: Okay.
+Rob Hole: Reason why I ask because there's features that you can use like even backend website stuff that could be used that the, that does.
+Rob Hole: Like if you miss the call it, text it back.
+Rob Hole: Hey, you know Tyson here or AI Tyson here or like hey, Tyson's receptionist here got your call.
+Rob Hole: I'll call you back shortly and just tied up on the other line or like just tied up.
+Tyson Gordon: I'll call you right there.
+Rob Hole: You could even.
+Rob Hole: So that's called missed call text back which is a feature of the CRM.
+Rob Hole: But you can also do it too where if you're really gung ho, which a Lot of companies are these days, you can have AI just take an order for you and then it just sends it to you and then you can follow up with them afterwards so that it's actually engaging with them.
+Tyson Gordon: Yeah, and I mean, that would work for the most part.
+Tyson Gordon: It just.
+Tyson Gordon: With the hydraulic fittings, there's 200 different, like variations.
+Tyson Gordon: So a lot of times people don't
+Tyson Gordon: know what they, what they actually need or have.
+Tyson Gordon: They just know they have a hose that has a hole in it.
+Tyson Gordon: So I can't, I don't generally get.
+Tyson Gordon: If I'm very, very lucky, they'll know what they need.
+Tyson Gordon: But generally it's just, here, fix this.
+Tyson Gordon: And that's.
+Tyson Gordon: I don't know how the online or like the ordering would work for that,
+Tyson Gordon: but I mean, I can always try.
+Rob Hole: Well, even, even outside of the online ordering, you can do it where, whether it's like a website chat and it pops up and it's going to have that, believe it or not, and it's really smart.
+Rob Hole: You can basically say, like you're a hydraulic act as a hydraulic hose expert who replaces hoses on tractors, excavators, etc.
+Rob Hole: You need to be able to interpret something that people don't understand into something they will understand and then pass it on to Tyson to let him know to follow up with this kind of thing.
+Rob Hole: But, you know, they'll be taken care of in X amount of time.
+Rob Hole: We can like train it to do that.
+Rob Hole: So it's like super helpful.
+Rob Hole: Also closes the sale for you even before it's given a total.
+Rob Hole: No.
+Tyson Gordon: That's interesting.
+Tyson Gordon: I'm all for it.
+Tyson Gordon: Chat's my best friend, so if they
+Tyson Gordon: can help me out more, then away we go.
+Rob Hole: You'd be surprised.
+Rob Hole: Like, I've been getting it to do things where I'm like, I didn't know it could do this.
+Tyson Gordon: Yeah, no, it is.
+Tyson Gordon: It's absolutely incredible.
+Rob Hole: Okay, let me scroll through here.
+Rob Hole: I had a few questions mapped out, so I'm just kind of going through my list.
+Tyson Gordon: Yes, absolutely.
+Rob Hole: Do you, do you get any Google reviews right now or do you ask for Google Reviews?
+Tyson Gordon: You know, that's so funny.
+Tyson Gordon: I have, I think I have one on there right now.
+Tyson Gordon: And it was from my friend who did a job for me and he just sent me a text this morning, said, hey, I just had 2500 people look at this.
+Tyson Gordon: I got a badge or whatever, so I need more reviews.
+Tyson Gordon: I definitely was talking about that to them today too, how I can get
+Tyson Gordon: that going a little bit more.
+Rob Hole: So that will certainly help you on your rankings online.
+Rob Hole: It will also help you in AI search because a lot of people, when they don't know an answer, whether they're going to Google, a lot more people are using AI to just find answers.
+Rob Hole: But that also depends on your ranks online.
+Rob Hole: So the better that you rank.
+Rob Hole: There's a lot of criteria to it, right?
+Rob Hole: It's like a hose fitting.
+Rob Hole: Like there's so many different.
+Rob Hole: It's so there's like so many factors that could apply to that, pressures, sizes, gauges, rings, openings.
+Rob Hole: So the same thing applies to SEO.
+Rob Hole: SEO is search engine optimization or geo Generative engine optimization, which is where AI comes into play.
+Rob Hole: So we look at it from both and what you'd want to do.
+Rob Hole: One of the perspectives that you have to look at is reputation management, which means reviews.
+Rob Hole: So if you're not proactively asking, which is fine, you don't need to proactively ask, you can have your system do it and sound like you.
+Rob Hole: Especially if you're like, I'm assuming most of the guys that deal with you are a little more raw conversational.
+Rob Hole: Back.
+Rob Hole: Back deck.
+Rob Hole: Okay.
+Rob Hole: So that's no problem because you'll even find if you look at my website, Canadian AI Guy, which is, it's one of my sub companies.
+Rob Hole: Like I have like Octos Creative is my main brand.
+Rob Hole: But you'll find that I use a little bit more raw conversational tone and literally in my brand voice I would have a beer with on a back porch.
+Rob Hole: That's how I conversate with my.
+Rob Hole: On that.
+Rob Hole: It doesn't have to be professionally written.
+Rob Hole: It should be like Tyson would sound if they're interacting with the website.
+Rob Hole: You know what I mean?
+Tyson Gordon: Yeah.
+Tyson Gordon: Oh no, absolutely.
+Tyson Gordon: Yeah.
+Tyson Gordon: Because I mean if they, if anybody reads something that doesn't sound like me, they're just going to make fun of
+Tyson Gordon: me and tell me to go pound
+Tyson Gordon: it at my ass.
+Tyson Gordon: Right.
+Tyson Gordon: So it's.
+Tyson Gordon: Yeah, it needs to, it needs to be worded properly.
+Rob Hole: Yeah, okay, perfect.
+Rob Hole: We can, we can work with that.
+Rob Hole: But also when we do the follow up reputation management request, we can do the same thing.
+Rob Hole: And again it's one of those things where this is where I think the CRM will play more than you think it might need to.
+Rob Hole: The CRM.
+Rob Hole: Basically anything you put into QuickBooks you should be able to share into the CRM automatically.
+Rob Hole: And then if you send an invoice, for example, whether it's from the CRM or whether it's from QuickBooks or whatever, that means that typically you've closed that Sale.
+Rob Hole: If you close that sale, they're giving you money.
+Rob Hole: They're usually happy.
+Rob Hole: So we want to just say, hey, can you.
+Rob Hole: Can you help a brother out here?
+Rob Hole: Obviously, your business is dependent on growth.
+Rob Hole: Mine is too.
+Rob Hole: I need your help.
+Rob Hole: Take five seconds and do this.
+Rob Hole: In fact, if you don't even have a quote, I'll give you some suggestions on what you could say.
+Rob Hole: Right.
+Tyson Gordon: Okay.
+Rob Hole: Yeah, just something.
+Rob Hole: Right.
+Rob Hole: And then we give them a button to click to, then go to Google and it will pop it right up so they can leave a review.
+Rob Hole: So that's usually how we work it.
+Rob Hole: And I would do that where it's.
+Rob Hole: It like it goes out one.
+Rob Hole: It goes out a couple times, but it usually goes out only if they haven't received a reputation request yet.
+Rob Hole: And if they haven't left you review, that's when we'll typically send.
+Rob Hole: But I do encourage it because what you'll find is you'll get not only in your reputation, not only in your local ranks, but also your website rankings overall, like hydraulic, et cetera.
+Rob Hole: There's so many categories, I think when I'm searching it up, like some of the keywords that you should be right for that you're not.
+Tyson Gordon: Yeah.
+Rob Hole: Hydraulic hose repair, Fraser Valley mobile press, Chilliwack, hydraulic hose repair, near Daroche, Hydraulic hose repair, mission, etc.
+Rob Hole: Repair.
+Rob Hole: There's a few different keywords we can chase, but they only become irrelevant.
+Rob Hole: Those might be things that people mention in their review.
+Rob Hole: Okay, so also when you want the.
+Tyson Gordon: What was that?
+Tyson Gordon: You broke up there?
+Tyson Gordon: You broke up for a second.
+Tyson Gordon: What would you say right before that?
+Rob Hole: Those would be the things that people will probably end up mentioning in their reviews.
+Rob Hole: But also those would be pages that you cover on your website too, Especially if you want to rank more.
+Rob Hole: You need more specific pages on your website that discuss those specific problems or pain points as to why clients would reach out.
+Rob Hole: Right.
+Tyson Gordon: Okay.
+Rob Hole: Can't put junk out there.
+Rob Hole: We got to put out there, like why somebody's going to reach out and why you're right.
+Tyson Gordon: Yeah.
+Rob Hole: Not just sell this because everybody sells the shit.
+Tyson Gordon: Right.
+Rob Hole: Like, well, not everybody, but it's a niche.
+Rob Hole: But the point being is sometimes people don't know who to call.
+Rob Hole: We need to put that into when they're searching or when they're asking that it drives to your.
+Tyson Gordon: As far as return customers go, like, I'm almost shooting 100.
+Tyson Gordon: It's just I have to get them
+Tyson Gordon: here in the first place.
+Tyson Gordon: And that's.
+Tyson Gordon: And that's pretty much what with the battle especially Where I'm located.
+Tyson Gordon: Right, Cool.
+Rob Hole: Yep.
+Rob Hole: Do you, do you have, do you put quotes out there that you don't get at all?
+Tyson Gordon: No, it's, it's.
+Tyson Gordon: And that's the one thing like I don't.
+Tyson Gordon: I'm not much into a quoting thing because it's all downtime, it's all emergency breakdowns.
+Tyson Gordon: It's.
+Tyson Gordon: It's not so much.
+Tyson Gordon: It's not so much.
+Tyson Gordon: I get the odd job, but I've
+Tyson Gordon: never, never had a quote turned down.
+Rob Hole: They're not usually like comparing.
+Rob Hole: They're like, no, I need you.
+Tyson Gordon: Yeah, exactly.
+Tyson Gordon: Available, perfect.
+Tyson Gordon: I don't care what the price is.
+Tyson Gordon: I to get running again.
+Tyson Gordon: So.
+Rob Hole: Yeah, because what's the cost of their equipment being down?
+Rob Hole: I'm assuming if they're an excavator, it's probably, you know, a few hundred bucks an hour at least, right?
+Tyson Gordon: Yeah, exactly.
+Tyson Gordon: So if I, if I have it, that's.
+Tyson Gordon: And that's the, that's the big thing with the market that I'm in.
+Tyson Gordon: I have to make sure I have everything because I generally only have one chance with somebody.
+Tyson Gordon: Right.
+Tyson Gordon: If I don't have the fitting that
+Tyson Gordon: they need, they're not coming back.
+Tyson Gordon: So I do have a fairly, fairly impressive stock.
+Rob Hole: So like who would you say is your.
+Rob Hole: Say top four top five audiences that reach out to you or that you
+Tyson Gordon: want to do logging, gravel pits, agricultural, civil construction.
+Tyson Gordon: Those would be the four.
+Tyson Gordon: The four big ones.
+Rob Hole: Do you have any dealings with like rental companies like United Rentals or like, you know.
+Tyson Gordon: No, no, not really anything like that.
+Tyson Gordon: No, no I don't.
+Rob Hole: Not even heavy duty mechanics that don't bother.
+Tyson Gordon: Oh, sorry.
+Tyson Gordon: Oh, like United Rentals?
+Tyson Gordon: No, like.
+Tyson Gordon: Oh yeah, like.
+Tyson Gordon: But that's all under like the logging.
+Tyson Gordon: So like the logging company has the subcontractor.
+Tyson Gordon: The subcontractor then contacts me, I make
+Tyson Gordon: a mo's, he installs it.
+Tyson Gordon: So yeah, no, we Tons, tons of owner operating mechanics.
+Tyson Gordon: Yeah.
+Rob Hole: Okay.
+Rob Hole: Okay, cool.
+Rob Hole: Is there any backend administrative headache?
+Rob Hole: Like let's say there's one big pain in the ass thing that you'd want to get rid of today Outside of like just a standard website ops?
+Rob Hole: Like what would be the one thing that you're like I really hate this part of my business.
+Tyson Gordon: I don't run.
+Tyson Gordon: My inventory is nearly as tight as I should.
+Tyson Gordon: That's definitely one.
+Tyson Gordon: I would say that the two biggest headaches of my, my company are the
+Tyson Gordon: cash flow and, and the inventory.
+Tyson Gordon: Yeah, those two for sure.
+Rob Hole: Okay.
+Rob Hole: What would be a goal that you would have in like the next 12 months for Terrestone.
+Tyson Gordon: This year, I want to hit 600 gross in sales and shrink my shrink my AR shrink my accounts receivable.
+Tyson Gordon: Make that turnaround a hell of a lot faster.
+Rob Hole: What's your average AR like?
+Tyson Gordon: Right now I think I have 60, 60 outstanding.
+Rob Hole: And then what's the average, like days to pay?
+Tyson Gordon: I'm probably averaging apologies just over a month.
+Tyson Gordon: I would say 31 to 32 days on my bigger customers.
+Tyson Gordon: Yeah.
+Tyson Gordon: Yeah.
+Tyson Gordon: I mean, pretty much everybody.
+Rob Hole: Is that just because
+Tyson Gordon: it's generally like I run a lot of.
+Tyson Gordon: I need to get away from running.
+Tyson Gordon: Actually, you might be able to help me with this too.
+Tyson Gordon: I'd like to get out of running so many accounts and statements and just have more like, hey, you come in, you use your credit card and you leave sort of deal just so I can shrink my AR a bit.
+Tyson Gordon: Is that something that we could somehow.
+Rob Hole: Word in and 1 million percent?
+Rob Hole: Yes.
+Rob Hole: Do you currently accept credit cards?
+Tyson Gordon: Yes, I do.
+Rob Hole: Okay.
+Rob Hole: Who you set up through Square?
+Tyson Gordon: Square.
+Rob Hole: Okay.
+Rob Hole: The.
+Rob Hole: The CRM does have an integration for Square.
+Rob Hole: We also integrate with a company called Stripe.
+Rob Hole: So it goes both directions.
+Rob Hole: Like stripes got pretty fast deposits.
+Rob Hole: It can work either direction.
+Rob Hole: But things I'd have to see the.
+Rob Hole: The full integration with Square.
+Rob Hole: But.
+Rob Hole: But yeah.
+Rob Hole: Do you store your inventory on square or are you just doing like a custom sale every time?
+Tyson Gordon: Just the custom sale every time on Square and then everything.
+Tyson Gordon: And then it's integrated with QuickBooks.
+Rob Hole: Now the way that you have your inventory is it just like you kind of just know where it is when you're like looking and you're in your like back.
+Rob Hole: Right?
+Tyson Gordon: Yeah.
+Tyson Gordon: Like right now it's a clusterfuck.
+Tyson Gordon: Like last.
+Tyson Gordon: Every year end, I. I try to update it in QuickBooks and, and do
+Tyson Gordon: that, but it just.
+Tyson Gordon: It does.
+Tyson Gordon: It.
+Tyson Gordon: It's not pretty much like I've pretty much.
+Tyson Gordon: Right now I'm only worrying about it at year end, which is really throwing off my ordering throughout the year.
+Tyson Gordon: Because if I was disciplined enough and
+Tyson Gordon: can actually run a proper system, it would save me a lot of money
+Rob Hole: right over ordering I could look into as like a potential like AI suggestion for you to have it guide you or walk you through or just do it for you.
+Rob Hole: I mean, there's going to be a human intervention there.
+Rob Hole: Like you're obviously going to have to have somebody physically count or physically look at things.
+Rob Hole: But do you keep a spreadsheet or anything?
+Rob Hole: Or like, do you have like the invoices that have part numbers on them or anything like that?
+Tyson Gordon: Yeah, all my invoices have a.
+Tyson Gordon: A part number which corresponds with QuickBooks.
+Tyson Gordon: And then I have my cost and all that in there.
+Tyson Gordon: So it is, it's.
+Tyson Gordon: It's.
+Tyson Gordon: I'm not completely behind the eight ball.
+Tyson Gordon: Like, it's set up properly.
+Tyson Gordon: It's just not implemented properly is my.
+Tyson Gordon: Is my biggest problem right now.
+Rob Hole: And that's.
+Rob Hole: So when you're selling, you have the specifics.
+Rob Hole: What about receiving?
+Rob Hole: Do you keep the specifics on receiving or, like, how do you order stuff?
+Tyson Gordon: No, no, Generally when I order stuff,
+Tyson Gordon: I'll go through the bins.
+Tyson Gordon: I know what I sold in the last two weeks.
+Tyson Gordon: I reorder it.
+Tyson Gordon: Maybe I'll add a couple extra just in case.
+Tyson Gordon: And then.
+Tyson Gordon: And that's.
+Tyson Gordon: And that's where my problem is, I
+Tyson Gordon: think, with the order.
+Rob Hole: Okay.
+Rob Hole: There's solutions for that.
+Rob Hole: Do you get.
+Rob Hole: Is it coming you make it, or is there like, certain sizes and things that you order from your suppliers?
+Tyson Gordon: Yeah, like, I, I have my setup,
+Tyson Gordon: and then it's just if I'm short
+Tyson Gordon: on something, I just, I try to make my orders as small as possible
+Tyson Gordon: just so I don't over.
+Tyson Gordon: Don't have to sit on something you
+Rob Hole: don't want to overstock.
+Tyson Gordon: Yeah.
+Tyson Gordon: Especially in this.
+Tyson Gordon: It's crazy.
+Tyson Gordon: All those fittings can be 200 bucks.
+Tyson Gordon: Yeah.
+Tyson Gordon: You can sit on it for 12
+Tyson Gordon: months or 24 months.
+Tyson Gordon: Yeah, you don't see it right away, that's for sure.
+Rob Hole: Well, you could, you could do.
+Rob Hole: I know, but you could probably even leverage your own, like, application or something.
+Rob Hole: Like, I can look into it for you.
+Rob Hole: But there's like, aging inventory.
+Rob Hole: I would send it back.
+Rob Hole: Do your suppliers period of time or do they charge you percentages or anything like that?
+Tyson Gordon: Oh, no.
+Tyson Gordon: There's no restocking fees or anything?
+Tyson Gordon: No, no.
+Tyson Gordon: I have a pretty good relationship with them.
+Rob Hole: Well, that works out pretty well.
+Rob Hole: So if you were able to track your aging inventory a little bit better and have it flag you to say, hey, this, this particular inventory piece is like getting old.
+Rob Hole: You should probably send it back and only order it again if you need it, would that be helpful?
+Tyson Gordon: Yeah, yeah.
+Tyson Gordon: No, that would probably.
+Tyson Gordon: Yeah, that would help.
+Rob Hole: I'm driving my parts management experience.
+Tyson Gordon: Yeah.
+Rob Hole: I used to do inventory management, warehouse management, and like, what would I need to stock for Ford cars in the past 12 years kind of thing.
+Tyson Gordon: Right.
+Rob Hole: So.
+Rob Hole: And things like that.
+Tyson Gordon: Okay.
+Rob Hole: Yeah, there's certainly a match, especially if there's, like, comment like, if I had, like, a year or two years worth of, like, supplier invoices to input and Then if I have like a year or two years worth of like, like your sales history with QuickBooks.
+Tyson Gordon: Yeah.
+Rob Hole: There's going to be a way to match that up.
+Rob Hole: It's going to give you some ideas, trends, perspectives and help you with your aging inventory.
+Rob Hole: But also implementing a process that makes it way for you to receive so that you're receiving.
+Rob Hole: Then you, then you set the focus on how you're in your back warehouse or how you store it, even if it's not a warehouse, bunch of storage bins.
+Rob Hole: Then you focus on that, but the actual technical ordering and sending outside.
+Rob Hole: That's an easy solution that I can.
+Tyson Gordon: Yeah, like it'd be nice if I could just, you know, once a week walk up to the computer, see what I need, put and then just print it out.
+Tyson Gordon: Think I'm ordering this, order that, and then I know it's exact, I know it's what it's sold.
+Tyson Gordon: It's just nice, clean, no over ordering.
+Tyson Gordon: Yeah.
+Tyson Gordon: Just replacement.
+Rob Hole: Right now as far as it goes for inventory tracking, I don't know if that's going to be something that's going to be spreadsheet based or I don't know if it's something that's QuickBooks based.
+Rob Hole: I don't know if it's something CRM based, but I can at least get you an answer that'll probably help you with your inventory, which will also.
+Tyson Gordon: I'm trying to get it off QuickBooks, my inventory.
+Tyson Gordon: Like I'm trying to mark everything just as non inventory because their inventory is
+Rob Hole: to me, the system on QuickBooks sucks for that.
+Tyson Gordon: It really does.
+Tyson Gordon: Yeah.
+Rob Hole: But they charge a fortune for like tracking that stuff.
+Tyson Gordon: They do, they do.
+Tyson Gordon: So I want to try to get.
+Tyson Gordon: Rick, get that off of there.
+Rob Hole: I'll see if I can find a better solution for you or at least look into what a custom solution would look like that would be beneficial but not like ruin you in the process.
+Rob Hole: Here's a solution that can work that's built on spreadsheets or something and follow this every week, do this every week or do this after every sale.
+Rob Hole: Input here, type in this form because you can make forms on manipulated.
+Rob Hole: So it works with your backend process as well.
+Rob Hole: Like something a client will see but only you do kind of thing.
+Rob Hole: Okay, I'll see what I can do to figure that one out for you.
+Rob Hole: Because I would love to solve just like something that you didn't think was solvable.
+Tyson Gordon: Yeah, well, that would be excellent.
+Rob Hole: Okay, let's see.
+Rob Hole: So you built this business on your skills, obviously, but do you have certain things that you're trying to, you know, offload?
+Rob Hole: Like are you, are you finding yourself like taking care of your own schedule?
+Rob Hole: Are you being playing receptionist as well?
+Rob Hole: Like what?
+Tyson Gordon: Oh, I do.
+Tyson Gordon: Every day I do, I do it all that, and that's, that's the bottleneck, right?
+Tyson Gordon: Like I just, I have one sub who's on the road.
+Tyson Gordon: Well, he's probably 40, 50 hours a week.
+Tyson Gordon: And then I have one part time employee that I just brought back two weeks ago now.
+Tyson Gordon: So I'm hoping that'll change things a little bit.
+Tyson Gordon: But yeah, I know I was, I was, you know, wearing a bunch of
+Tyson Gordon: different hats, so trying to, trying to focus less on that.
+Rob Hole: Cool.
+Rob Hole: So would you say if I were to work with you and maybe spend like another half hour building out a system that would probably fix some of your cash flow issues, maybe help you with your back end administrative, not miss any leads, like even like taking care of pretty much everybody that comes in so it gives you a chance to keep working but then still follow up and close the sale at the same time.
+Rob Hole: Would you find that beneficial?
+Tyson Gordon: Yeah, yeah, I think so.
+Tyson Gordon: I think so.
+Tyson Gordon: I mean, just the only part I don't fully understand is idea.
+Tyson Gordon: It's not the clothes.
+Tyson Gordon: As long as I can get a hold of the person and they know I'm here, I'm in good shape.
+Tyson Gordon: Or if they can get a hold of me, I don't know how much closing the sale would be just, just
+Tyson Gordon: because they don't necessarily know what they have.
+Tyson Gordon: But we can try it.
+Tyson Gordon: I, we can definitely.
+Rob Hole: Sometimes it's the first person to answer because if you don't answer, like let's say you're busy, they're on to the next one, right?
+Rob Hole: Or they're on next, like whatever.
+Rob Hole: Or even if like you miss an email and you don't answer it in like I don't know, 10 minutes, right?
+Rob Hole: Then they're on.
+Rob Hole: If you had something that texting them back and then interacting with them and then saying, yeah, got, I got your information, check my inventory, I'll be in touch with you within the hour, for example.
+Rob Hole: And so like it's pretending to be like, it's just engaging differently now is there like, I know they might not always know what they need, but is there like ballparks or ranges or something that you give over the phone saying it needs to be more specific or is there something that they always call and ask about that you know, needs more detail or needs to have a better answer?
+Tyson Gordon: What I like, if they were gonna, if I was going to ask them the questions over the phone, it's generally any markings that are on the hose and then I get them to send
+Tyson Gordon: me a picture of the fittings that
+Tyson Gordon: are on, on the end of it
+Tyson Gordon: and then I can kind of take the best guess at it if I can from a picture.
+Tyson Gordon: Right.
+Tyson Gordon: I mean, if they have a mic there, it's a hell of a lot easier.
+Tyson Gordon: They can actually measure it.
+Tyson Gordon: But that's not unju the case.
+Tyson Gordon: But yeah, markings on the hose or ID ODs pictures always help.
+Rob Hole: So what, walk me through the sequence of questions that you would ask then.
+Rob Hole: So that's part of it.
+Rob Hole: So let's say somebody calls and say like, my line's busted.
+Rob Hole: What do you do next?
+Rob Hole: Are you asking the machine?
+Rob Hole: Are you asking them?
+Tyson Gordon: Yeah, like generally what machine it's off of Because I have enough experience now that if you say machine, then I kind of know what fittings generally go with that brand.
+Tyson Gordon: So machine application on the machine,
+Tyson Gordon: the
+Tyson Gordon: type, like I can try to explain the different types of fittings and then they can kind of tell me which one it looks like.
+Tyson Gordon: 90 straights, 45s, 22s, all the different angles.
+Tyson Gordon: Yeah, that's.
+Tyson Gordon: That's pretty much all the questions I can ask over the phone.
+Rob Hole: Okay.
+Rob Hole: So if I were to leverage AI to act like you ask the questions that you would typically ask and then ask it to text a number or say, I'm going to send you a text message, just reply to it with the picture, would that be helpful for speeding up your process internally?
+Tyson Gordon: Yeah, yeah, that would help.
+Rob Hole: Sweet.
+Rob Hole: It could probably even go further, but that's kind of a starting point that I'm imagining.
+Rob Hole: Like, this sounds crazy, but it's totally doable.
+Rob Hole: And it might even help you close the sale faster that you could have lost to the next person on Google, right?
+Tyson Gordon: Yeah.
+Rob Hole: Especially if it's 24 7.
+Rob Hole: I'm assuming you don't mind it being 24 7, answering the phone, text, email while you're sleeping.
+Tyson Gordon: Yeah, it'd be perfect.
+Tyson Gordon: Yeah, actually, yeah.
+Rob Hole: Okay, cool.
+Rob Hole: So I think, I think I can easily put that together like right off the get go for some of the goals that you've mentioned.
+Rob Hole: Just to kind of summarize it back, you're looking to rank better online.
+Rob Hole: You're looking to.
+Rob Hole: Oh, you can still see me, right, Jeremy?
+Tyson Gordon: Yeah, one sec, I just got.
+Tyson Gordon: Oh, no, now you're going.
+Tyson Gordon: Oh, now we're back.
+Tyson Gordon: All right, we're good, we're good.
+Rob Hole: I can see it starting to stall.
+Rob Hole: So just to summarize, you're looking to have something that looks a lot better than what you currently have.
+Rob Hole: That's using your own words.
+Rob Hole: You're looking to rank better on Google, show up better.
+Rob Hole: You're looking to have something that gets you more reviews or ask your clients on your behalf, but in your words to ask for more reviews.
+Rob Hole: You're looking to show up more often.
+Rob Hole: Answer pretty much every call, even if it's not you answering, but still able to solve or get the majority of the information so you can get back faster with quotes.
+Rob Hole: And you want the website to everything that you're doing to the best possible means to hit on all your audiences that could possibly outreach.
+Tyson Gordon: Yeah, no, that's pretty much it.
+Tyson Gordon: And then obviously there's.
+Tyson Gordon: I, I prefer.
+Tyson Gordon: I don't know if this is just the lazy side of me or not, but just.
+Tyson Gordon: No, it's not.
+Tyson Gordon: But because the amount of employees I have right now, my main focus is I want to get foot traffic in because I, I also supply.
+Tyson Gordon: I'm a Klondike oil dealer as well.
+Tyson Gordon: So I have a lot of oil
+Tyson Gordon: going in and out.
+Tyson Gordon: But that's another one that I really want to get out there because I don't really have any other competition out here for that as well.
+Tyson Gordon: Which it's been going well.
+Tyson Gordon: But yeah, foot traffic into the shop
+Tyson Gordon: is the big one for me for sure.
+Rob Hole: Foot traffic into the shop, that shouldn't be a problem especially with having a Google business listing.
+Rob Hole: Is it 247 that people can access the shop?
+Rob Hole: Is it calling it best by appointment?
+Tyson Gordon: Yeah, I live here.
+Tyson Gordon: I live here.
+Tyson Gordon: So as long as they give me a. I need a call obviously after hours because I'll probably be asleep or in the house.
+Tyson Gordon: But yeah, no, it's.
+Tyson Gordon: The shop is open 24 7.
+Rob Hole: What is the main business hours that you would typically allow somebody to just walk up?
+Tyson Gordon: Ah, probably 8 in the morning till 6:00 clock at night.
+Tyson Gordon: 6:30, 7:00 clock at night.
+Tyson Gordon: Generally I would know they're here.
+Tyson Gordon: I mean I have the reason why.
+Rob Hole: The reason why that's important is because you'll want to program your Google business profile to match whatever that is.
+Rob Hole: And then you can still say you have to be specific with Google saying it's like my appointment after this time.
+Rob Hole: And it's just the thing on your website, let's say like is open at this time but appointments are.
+Rob Hole: Yes.
+Tyson Gordon: Yeah, I just want to make sure that people like get it that hey it's, it's open like don't, don't call reels or somebody else.
+Tyson Gordon: That's a 24 hour service.
+Tyson Gordon: Like you can, you can come here.
+Tyson Gordon: So as long as that's very, very prominent.
+Rob Hole: Inventory.
+Rob Hole: Okay, so now with inventory.
+Rob Hole: Oh, I had a good one.
+Rob Hole: How many different suppliers do you work with?
+Rob Hole: Not, not clients, but suppliers.
+Tyson Gordon: For my hose, it's easy.
+Tyson Gordon: Like if you go on to Greenline's website and then look at their 5000 series crimp fittings, that's pretty much what
+Tyson Gordon: I carry for, for hydraulic, for hydraulic clothes.
+Rob Hole: Okay, so Green Line hose and fittings.
+Tyson Gordon: Green Line hose and fittings, they're.
+Tyson Gordon: They're five.
+Tyson Gordon: 5000 series?
+Tyson Gordon: Yeah.
+Rob Hole: Okay.
+Rob Hole: I think so.
+Rob Hole: You said the 5000 series?
+Tyson Gordon: Yeah.
+Rob Hole: Okay.
+Tyson Gordon: And then I pretty much base, base all my prices off them as well.
+Tyson Gordon: So I'm still competitive and they have their prices online, so it's easy.
+Rob Hole: Okay, so whatever their posted price that you're charging.
+Tyson Gordon: Yeah, pretty much.
+Rob Hole: Is that a Canadian site, American site, or is it counts for both.
+Tyson Gordon: It should be Canadian.
+Rob Hole: Okay, so then the price, as long as it's finding the pricing based on Green Line, we can always keep your pricing up to date.
+Rob Hole: Roughly, yeah.
+Rob Hole: So in that case, if somebody knew length, hose fittings, whatever they had, could you.
+Rob Hole: Would you want the AI, the pricing from Greenline?
+Tyson Gordon: Sorry, what was that?
+Tyson Gordon: You.
+Tyson Gordon: I lost you there for a second.
+Rob Hole: So if Greenline keeps us all up to date, would you want your website or AI agents in this case as well to just.
+Rob Hole: If they, if somebody texted the picture or gave all the dimensions, measurement, part number of what they exactly needed and referenced it from Green Line the same way you would, and it knows.
+Rob Hole: Do you want it to quote them the pricing?
+Rob Hole: Let's say I'll start to proof it and I'll be.
+Tyson Gordon: Yeah, I mean, I don't see why not.
+Tyson Gordon: Because that is, that is the price that it's gonna be.
+Tyson Gordon: Right?
+Tyson Gordon: Like, that's, that's generally so.
+Tyson Gordon: I mean, it's going to be the exact price.
+Tyson Gordon: I don't see.
+Tyson Gordon: I don't see why not.
+Rob Hole: Do you charge any freight or handling charges or anything like that for anything you don't see?
+Tyson Gordon: There's a 15.25 assembly fee just for me making the hose, but then after
+Tyson Gordon: that it's all just parts.
+Rob Hole: Okay, cool.
+Rob Hole: Is it always bulk holes or do you have like.
+Rob Hole: So is it like just the fittings that you're throwing onto a hose and it's bulk or is there like certain lengths that are preset that are already buil.
+Tyson Gordon: No, it's all bulk.
+Tyson Gordon: It's all bulk.
+Tyson Gordon: Those.
+Tyson Gordon: It's all custom made.
+Rob Hole: Okay.
+Rob Hole: It's all custom made.
+Rob Hole: Okay, cool.
+Rob Hole: No, that gives me a hell of a lot to work with.
+Rob Hole: Now.
+Rob Hole: I, I mean I can easily let you know kind of budgets, ranges and things like that so that you're aware.
+Tyson Gordon: Yeah.
+Rob Hole: And then just see if it falls within your spec.
+Rob Hole: You can let me know.
+Rob Hole: But I'm extremely confident that you can do a lot better online.
+Rob Hole: But I can also fix and back office processes, hopefully help you achieve your goal 600 this year.
+Rob Hole: Because that would make me happy too.
+Rob Hole: Right.
+Tyson Gordon: So.
+Tyson Gordon: Yeah, exactly, exactly.
+Rob Hole: Especially if I can get something that would help you with your handling your leads or even help you with your prospecting if you want it to do that for you.
+Tyson Gordon: Yeah.
+Rob Hole: So in this case there's a.
+Rob Hole: Usually when I build out kind of like blueprint and then I put it into my CRM, the cost of that for the blueprinting.
+Rob Hole: Basically I take everything that we talked about today.
+Rob Hole: I do a ton of deep research on it and then I put together like here's an outline of how to make the best success out of this.
+Rob Hole: And that particular process is about five grand.
+Rob Hole: And I can give you a website in that total.
+Rob Hole: So it's all inclusive in one price.
+Rob Hole: So you get the blueprint, you get the action plan out of it and then we put it into our CRM.
+Rob Hole: The CRM cost is about 295 per month and then that's fully supported, hosted, trained.
+Rob Hole: Anytime you need help, you just let us know.
+Rob Hole: There's no limitations on that and then we implement the entire scoped with you into the CRM.
+Rob Hole: So you've got everything deployed.
+Tyson Gordon: Okay.
+Tyson Gordon: Okay.
+Tyson Gordon: And then what would.
+Tyson Gordon: So sorry.
+Tyson Gordon: So if it, if I did what if I didn't go with the CRM and then just wanted the, the website, that would be 5,000.
+Rob Hole: No, if you want just the website and you're just looking for something super basic but you don't care about the business processes enhancing all the stuff, it would be kind of like.
+Rob Hole: It would be a very simplified site.
+Rob Hole: So it'd be like home about service, contact, similar to what you got, but looking a lot better and more on point.
+Tyson Gordon: So like more similar to Owens then kind of.
+Tyson Gordon: Or is that a little bit more.
+Rob Hole: Yeah, well like his might be have a couple more pages but similar to Owens, something like that.
+Rob Hole: You'd be looking about a thousand bucks and 99.
+Rob Hole: But it doesn't have any of the extra goodies.
+Rob Hole: So it's not going to fix any processes or Anything like that.
+Rob Hole: It'll be pretty basic as far as it goes for getting yourself online, but it will look a hell of a lot better and it will be on point with your target audiences.
+Rob Hole: It'll still have contact forms and things like that, but it's not going to have a, it's not going to have a bunch of automation built into it.
+Tyson Gordon: It's the biggest thing.
+Tyson Gordon: So you would need the CRM program to, to run it off of the Green Line website then, correct?
+Rob Hole: Yeah.
+Rob Hole: So what I'm looking at doing, or what I'd be looking at doing is educating it on Green Line.
+Rob Hole: And then I would give you a process of how you update the AI like every once in a while where you tell it to like go retrieve.
+Rob Hole: You push a button and it retrieves the current pricing kind of thing and you don't have to do work beyond that.
+Rob Hole: So we'll just educate it on the Greenlight website.
+Rob Hole: And then so you have like a little robot that pops up on your website and it'll say, hey, it's Tyson.
+Rob Hole: Right.
+Rob Hole: So it'll pop up your little headshot like hey, how can I help you?
+Rob Hole: Right.
+Rob Hole: And do the stuff that you would do.
+Rob Hole: Like it will really do it very good.
+Rob Hole: But then to take it a step further, we can implement that same thing over the phone and have an AI agent type.
+Rob Hole: So yeah, yeah, just as much as you do.
+Rob Hole: Maybe not on the hands on.
+Rob Hole: Well, it'll be pretty good with what it can guesstimate, but it will hand it off to you at the end it'll just say like send me a text, you text me back a picture and right back in touch with a proper quote.
+Rob Hole: But here's roughly the range based on what I know, right.
+Rob Hole: And I'll be back in touch.
+Rob Hole: You could even have it where for you and has it ready for you to send and then you can also have it where it automatically has it ready set up as an invoice to send out.
+Tyson Gordon: Right.
+Rob Hole: So it's, it's, it can be intuitive.
+Rob Hole: We want to sit down, do a further session, but there's a lot of automation work that you can implement to make your back office stuff a lot easier.
+Rob Hole: So you can just focus on.
+Tyson Gordon: Okay, yeah, yeah, let me think about that.
+Tyson Gordon: I wasn't planning on spending that much money, so let me just kind of think about it.
+Tyson Gordon: And then I mean the website I'm definitely interested in, like I definitely, I definitely need a new website, but I just need to, I need to do a little bit of research in that
+Tyson Gordon: CRM and just decide if I want to bite that bullet or not.
+Tyson Gordon: So.
+Tyson Gordon: And then with like with the website, I know you said they thought it would be fairly simple, but is there a way?
+Tyson Gordon: Like if you go on Greenline's website, they kind of have the fittings and
+Tyson Gordon: stuff that they're listed.
+Tyson Gordon: Is it stealing if you just kind of take that section from the 5000 and put it on another website?
+Tyson Gordon: Is there a way to do that or.
+Rob Hole: No, there's a way to skim it so you're not really like, as I'm assuming you're an approved vendor of them.
+Rob Hole: So I couldn't imagine them saying, yeah, you know, I could imagine them saying, you can't steal our stuff.
+Rob Hole: Like, because I'd be just.
+Rob Hole: It's their catalog.
+Rob Hole: So.
+Tyson Gordon: Yeah, it's just making them money, right?
+Tyson Gordon: Yeah.
+Tyson Gordon: Yeah.
+Tyson Gordon: Okay.
+Tyson Gordon: So there's a way to get that
+Rob Hole: website to kind of push it out there.
+Rob Hole: Like, I'm sure there's a way that we can skim that info or there's a certain period of time that we have to get it to go in and update, but there's certain things that we could do to kind of make that happen for sure.
+Tyson Gordon: Okay.
+Tyson Gordon: Okay.
+Tyson Gordon: Yeah.
+Tyson Gordon: Perfect.
+Rob Hole: So long story short, to summarize, I've got the kind of like really pretty up the brand, making it more effective towards your target audiences.
+Rob Hole: Not a crazy ass website, but certainly like to the extent that kind of Owen has where it hits on the key points.
+Rob Hole: But it's not anything crazy advanced.
+Rob Hole: It's just like mostly it looks really good.
+Rob Hole: It's more searchable, it's more AI and SEO friendly.
+Rob Hole: Something like that.
+Rob Hole: Like I say a thousand bucks and then 100 bucks a month, we can always do that too.
+Rob Hole: And if you decide, you know what, Rob, I want to go up later on, then I'll just factor that into the difference and then up we go.
+Rob Hole: So I don't think you pay another like 5k later on or whatever.
+Rob Hole: I'll say no, you're already 1 in 4 more to go.
+Rob Hole: Right.
+Tyson Gordon: So I appreciate that.
+Tyson Gordon: Okay.
+Tyson Gordon: Yeah, that'll work out.
+Tyson Gordon: Good.
+Rob Hole: And we can also do that on a plan where we put that over five months for that as well.
+Rob Hole: Because we know not everybody has a cash at the get go, especially as an owner operator.
+Tyson Gordon: Yeah.
+Rob Hole: So you know, so that can be something that we can also look into as well.
+Rob Hole: Okay.
+Rob Hole: But that is out there if you do want to automate.
+Rob Hole: If we've already started on the project, that's no problem.
+Rob Hole: We can always add that later.
+Rob Hole: On that wouldn't take away from the core.
+Rob Hole: The only thing it will take away from is I might not have like specific product pages and things that I probably would have the information about our catalog and maybe pull a little bit in.
+Rob Hole: But it's going to be like a 30 or 40 page website or anything like that.
+Rob Hole: It'd be like.
+Tyson Gordon: Yeah, absolutely.
+Rob Hole: I would, I would estimate out the get go like seven, eight pages.
+Rob Hole: Right, okay.
+Rob Hole: And kind of like what you got now, like maybe 10.
+Rob Hole: On the high side, if we were going more advanced, then I'm probably sitting more at like 17 to 20 pages.
+Rob Hole: And then it would have like higher ranks because we have more specific pages.
+Rob Hole: So the more specific problems that people are searching, where it dives deeper.
+Tyson Gordon: Yeah, no, I, I just, yeah, I just want to start out with this and then just see.
+Tyson Gordon: And just see if that makes sense.
+Tyson Gordon: If I can see a little bump and then we'll just kind of keep going and keep going.
+Tyson Gordon: And then I think, I think that's,
+Tyson Gordon: that's where I kind of feel comfortable right now, so.
+Rob Hole: Totally, totally.
+Rob Hole: I will put that together into like a proposal bit for you.
+Rob Hole: It'll have options that you can just decide.
+Rob Hole: When would you be looking to take action?
+Tyson Gordon: Sorry, what was that?
+Rob Hole: When would you be looking at taking action on the website stuff?
+Rob Hole: Are you thinking like yesterday?
+Rob Hole: Are you thinking next week?
+Tyson Gordon: You know what, man?
+Tyson Gordon: I've gone this long without a proper one.
+Tyson Gordon: Like when.
+Tyson Gordon: Whenever works.
+Tyson Gordon: Whenever you can get her done.
+Tyson Gordon: I'm not, I'm not biting at the
+Tyson Gordon: fighting to go here.
+Tyson Gordon: So I'm not new.
+Rob Hole: Okay.
+Rob Hole: Do you have like any like staff photos, site photos, shop photos, anything like that?
+Tyson Gordon: I can send you a bunch of that.
+Tyson Gordon: I have some, I have some.
+Tyson Gordon: A whole bunch of different logos.
+Tyson Gordon: We had a guy from the states
+Tyson Gordon: design and stuff I can send over to you.
+Tyson Gordon: So whatever you think would look the best.
+Tyson Gordon: And yeah, I can take.
+Tyson Gordon: Take a bunch of that.
+Rob Hole: I would certainly take a dump of that for sure.
+Rob Hole: If we did start on the website, I could probably have that done in less than, well, a few days to a week.
+Rob Hole: We're pretty efficient when it comes to the content marketing side of it, so we drop the content.
+Rob Hole: We would then draft probably a page or two to share with you to see if you like the style of where we're going.
+Tyson Gordon: Okay.
+Rob Hole: Hopefully you just kind of like you with hoses.
+Rob Hole: I'll have no idea what I'm wearing.
+Rob Hole: I just don't.
+Rob Hole: You'd be like, I have no idea what the design's gonna be most impactful for my, my audience.
+Rob Hole: But like, can you just do it?
+Rob Hole: So usually we hit it pretty well.
+Rob Hole: I've never had anybody come back, so.
+Rob Hole: Yeah, yeah.
+Rob Hole: So if you're game on that first tier, I can, I'll send you, I'll send you a proposal that covers both.
+Rob Hole: But if you're game on that first one, I can get you in as early as later this week to start on it and probably done by next week at the latest.
+Tyson Gordon: Okay, perfect.
+Tyson Gordon: No, that sounds good.
+Tyson Gordon: Yeah.
+Tyson Gordon: No, absolutely, yeah, send me an email.
+Tyson Gordon: I'll just go over them real quick.
+Tyson Gordon: I'll give you a thumbs up and
+Tyson Gordon: then away we go.
+Rob Hole: Perfect.
+Rob Hole: Great.
+Rob Hole: I will put this together.
+Rob Hole: I just have a meeting coming up right now, so I'll probably give it to you, probably an hour or two for that follow up email and then, yeah, I'll send that off to you.
+Rob Hole: And just let me know whenever you're good to go, we can take action.
+Rob Hole: It'll be fairly quick for us to implement.
+Tyson Gordon: Perfect.
+Tyson Gordon: Thanks, Rob.
+Tyson Gordon: I appreciate it.
+Tyson Gordon: Awesome.
+Rob Hole: Thank you, Tyson.
+Rob Hole: We'll chat soon.
+Tyson Gordon: You betcha.
+Rob Hole: Take care.
+Rob Hole: Bye.
+Title: Consult w/Rob from Octopus Creative <> Terrastone Hydraulic Hose & Repair LTD / Tyson Gordon
+Host Email: rob@octopuscreative.ca
+Organizer Email: rob@octopuscreative.ca
+Calendar Id: slldt2f2lhr28c8ufqcpbu4598
+Fireflies Users: rob@octopuscreative.ca
+Participants: tyson@terrastoneltd.com,rob@octopuscreative.ca, tyson@terrastoneltd.com
+Date: 1771955100000
+Transcript Url: https://app.fireflies.ai/view/01KHYA14K5FP1FGKV02ZPDA2A8
+Audio Url: https://cdn.fireflies.ai/01KHYA14K5FP1FGKV02ZPDA2A8/audio.mp3?Expires=1773229218&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZG4uZmlyZWZsaWVzLmFpLzAxS0hZQTE0SzVGUDFGR0tWMDJaUERBMkE4L2F1ZGlvLm1wMyIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3MzIyOTIxOH19fV19&Signature=ZAilljbjLnPSU305l5uXKsuOlaKqC2FialxZyQMEEF95GHvKFS1UsZWvnflGhH6njPa9ig8ffhD98sO9Hq5hpamlLs8oEaSUjOf9pL2X3O6qtI41-5Z8MVLDKjH-m2d1~3JJzw4SzyPIM0uKJFYXvN~pkdss16-JRR0MLTZavuioabdGJ~FmLwRYxTeSLDDXF2wRJLqzHkqhsJHyeb5G6dCRdXD2thUrbcJJIqwOELjbOuHdqzHMMPrU6JppQdEsXVlDyDVvd7BflBUs1PyKO0TV13p8f3qvd9~vlFpDeD~MvyNfl9SYiHAcOlepCtFnJCV2SVSadzYSMNvNrj7U-g__&Key-Pair-Id=K25ZJR0UZVF4CM
+Video Url: https://cdn.fireflies.ai/01KHYA14K5FP1FGKV02ZPDA2A8/video.mp4?Expires=1773229218&Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9jZG4uZmlyZWZsaWVzLmFpLzAxS0hZQTE0SzVGUDFGR0tWMDJaUERBMkE4L3ZpZGVvLm1wNCIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc3MzIyOTIxOH19fV19&Signature=gVkrctj96i0WkEY3CYbW0O6y707vnK6AgfkxC6eTMEX4Wu89sm9f7SwA8pLavd8Mk0neoaWYGgFRaKreA9eh1Jeu5tcJJf5Hf4m8T8MRTZNU5qjvDcKi8NAQtgkaCTQHO0YHNguRbGeW1bGzepoTxEJUHap~ZcQ8tnxXR6CRWQr06oZ82cCbKCiqImIpNBtpis~vC8fnCzUAHdaYB0l774T1jZVavwmlYigBlu6R~RcoHJ8PFLhV7dSKbHmlw46Y3X3Vm12EGP5ptTLwLW0Bsapk3M2VNTToooAoj~TTApuL8kvZWyt4DOK9qzrOk5n8eOYwQLWG5FlJwDCfhEyk2g__&Key-Pair-Id=K25ZJR0UZVF4CM
+Duration: 41.54999923706055
+Meeting Attendees: tyson@terrastoneltd.com, rob@octopuscreative.ca
+Cal Id: slldt2f2lhr28c8ufqcpbu4598
+Calendar Type: google
+Meeting Link: https://meet.google.com/bxv-gxwn-jfd
+Is Live: false

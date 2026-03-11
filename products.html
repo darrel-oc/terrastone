@@ -1,0 +1,848 @@
+<!--
+=================================================================
+TERRASTONE — PRODUCTS & BRANDS
+Designer Handoff Notes
+=================================================================
+FINAL PLATFORM: CrewRM (HighLevel) Page Builder
+FONTS: Barlow Condensed 700, 800 | Inter 400, 500
+COLOURS:
+  Near-Black: #1A1A18  (bg — dominant)
+  Surface:    #222220
+  Border:     #3A3A36
+  Amber:      #C8860A  (all accents)
+  Amber Light: #E8A020
+  Text:       #FFFFFF
+  Muted:      #7A7A74
+SECTIONS ON THIS PAGE:
+  01. Header (sticky)
+  02. Page Hero — headline, inventory intro
+  03. Product Category Grid — 4 category cards
+  04. Typical Inventory — 3-col hose sizes, fitting types, ends/adapters
+  05. Hose Grades — SAE 100R1/R2/R4/R17 reference
+  06. Fitting Types — JIC, ORFS, BSP, NPT, SAE explained
+  07. Brands We Carry — Greenline (hose + fittings), Klondike
+  08. Greenline Reference — open catalog CTA
+  09. Availability CTA Band
+  10. Footer
+CUSTOM HTML REQUIRED: Mobile sticky CTA bar
+FORMS: None
+SCHEMA: JSON-LD LocalBusiness in <head>
+=================================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Hydraulic Fittings & Hose Products | Terrastone Deroche BC</title>
+  <meta name="description" content="Terrastone carries a large inventory of hydraulic fittings, Greenline hose, and Klondike oil products. Serving the Fraser Valley. Call (604) 302-9525 to check availability.">
+  <link rel="canonical" href="https://www.terrastoneltd.ca/products">
+
+  <meta property="og:title" content="Hydraulic Fittings & Hose Products | Terrastone Deroche BC">
+  <meta property="og:description" content="Large inventory of hydraulic fittings and Greenline hose. Klondike oil distributor. Fraser Valley BC. Call (604) 302-9525.">
+  <meta property="og:image" content="https://www.terrastoneltd.ca/references/Pictures/1F3A9908.jpg">
+  <meta property="og:url" content="https://www.terrastoneltd.ca/products">
+  <meta property="og:type" content="website">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hydraulic Fittings & Hose Products | Terrastone Deroche BC">
+  <meta name="twitter:description" content="Large inventory of hydraulic fittings and Greenline hose in Deroche BC. Call (604) 302-9525.">
+
+  <!-- GA4 Placeholder -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+
+  <!-- HL CUSTOM CODE: JSON-LD → Page Settings > Header Tracking Code -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Terrastone Hydraulic Hose & Repair LTD",
+    "description": "Custom hydraulic hose manufacturing and repair, hydraulic hoses for farm equipment, Klondike oil distribution, and mobile hydraulic repair. Serving the Fraser Valley 24/7.",
+    "url": "https://www.terrastoneltd.ca",
+    "telephone": "+16043029525",
+    "email": "tyson@terrastoneltd.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "41600 Dyke Rd",
+      "addressLocality": "Deroche",
+      "addressRegion": "BC",
+      "postalCode": "V0M 1G0",
+      "addressCountry": "CA"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 49.2167, "longitude": -121.9833 },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "08:00", "closes": "17:00"
+    }],
+    "areaServed": ["Mission","Deroche","Agassiz","Harrison Hot Springs","Hope","Maple Ridge","Chilliwack"],
+    "priceRange": "$$",
+    "sameAs": ["https://www.facebook.com/Terrastonehydraulics/", "https://www.instagram.com/terrastonehydraulic"]
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'raw':      '#1A1A18',
+            'raw2':     '#222220',
+            'raw3':     '#2A2A27',
+            'rawbord':  '#3A3A36',
+            'orange':   '#C8860A',
+            'orangeLt': '#E8A020',
+            'off':      '#FFFFFF',
+            'dim':      '#7A7A74',
+          },
+          fontFamily: {
+            'condensed': ['"Barlow Condensed"', 'sans-serif'],
+            'body':      ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- HL CUSTOM CSS: Copy the CSS inside this <style> block (everything between the tags,
+       not the tags themselves) into Page Settings > Custom CSS in HighLevel.
+       IMPORTANT: This is NOT the same as Header Tracking Code.
+         - Header Tracking Code = JSON-LD schema + GA4 script only
+         - Custom CSS field = all the CSS below
+       The designer can find Custom CSS at: HL Page Builder > Page Settings > Custom CSS -->
+  <style>
+    :root {
+      --raw:     #1A1A18;
+      --raw2:    #222220;
+      --raw3:    #2A2A27;
+      --bord:    #3A3A36;
+      --orange:  #C8860A;
+      --orlit:   #E8A020;
+      --white:   #FFFFFF;
+      --dim:     #7A7A74;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body { background: var(--raw); color: var(--white); font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+
+    .reveal { opacity: 0; transform: translateY(20px); transition: opacity 0.55s cubic-bezier(0.4,0,0.2,1), transform 0.55s cubic-bezier(0.4,0,0.2,1); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .r1 { transition-delay: 0.08s; }
+    .r2 { transition-delay: 0.16s; }
+    .r3 { transition-delay: 0.24s; }
+    .r4 { transition-delay: 0.32s; }
+
+    @keyframes orange-pulse {
+      0%,100% { box-shadow: 0 0 0 0 rgba(200,134,10,0.55); }
+      50%      { box-shadow: 0 0 0 16px rgba(200,134,10,0); }
+    }
+    .cta-pulse { animation: orange-pulse 2.5s ease-in-out infinite; }
+
+    .site-header { position: sticky; top: 0; z-index: 100; background: var(--raw); border-bottom: 1px solid var(--bord); }
+
+    .nav-link { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 13px; letter-spacing: 0.05em; text-transform: uppercase; color: var(--dim); text-decoration: none; transition: color 0.15s; }
+    .nav-link:hover { color: var(--white); }
+    .nav-link.active { color: var(--orange); }
+
+    #mob-menu { display: none; position: fixed; inset: 0; z-index: 200; background: var(--raw); flex-direction: column; align-items: center; justify-content: center; gap: 28px; }
+    #mob-menu.open { display: flex; }
+    .mob-link { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 42px; text-transform: uppercase; color: var(--white); text-decoration: none; }
+    .mob-link:hover { color: var(--orange); }
+
+    .ft-link { color: var(--dim); text-decoration: none; font-size: 14px; transition: color 0.15s; }
+    .ft-link:hover { color: var(--white); }
+
+    .svc-label { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--orange); }
+
+    /* Product category cards */
+    .prod-card {
+      background: var(--raw2);
+      border: 1px solid var(--bord);
+      padding: 32px 28px 36px;
+      transition: border-color 0.2s, transform 0.25s;
+    }
+    .prod-card:hover { border-color: var(--orange); transform: translateY(-3px); }
+    .prod-card-icon { width: 48px; height: 48px; background: rgba(200,134,10,0.12); border: 1px solid rgba(200,134,10,0.25); border-radius: 4px; display: flex; align-items: center; justify-content: center; margin-bottom: 18px; color: var(--orange); }
+    .prod-card-num { font-family: 'Inter', sans-serif; font-weight: 500; font-size: 11px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--orange); margin-bottom: 10px; }
+    .prod-card-title { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 26px; text-transform: uppercase; color: var(--white); margin-bottom: 10px; line-height: 1.1; }
+    .prod-card-body { font-family: 'Inter', sans-serif; font-size: 14px; color: var(--dim); line-height: 1.65; margin-bottom: 18px; }
+    .prod-card-items { list-style: none; }
+    .prod-card-items li { font-family: 'Inter', sans-serif; font-size: 13px; color: var(--dim); padding: 6px 0; border-top: 1px solid var(--bord); display: flex; align-items: center; gap: 8px; }
+    .prod-card-items li::before { content: ''; width: 4px; height: 4px; background: var(--orange); border-radius: 50%; flex-shrink: 0; }
+
+    /* Brand row */
+    .brand-row { display: flex; flex-direction: column; gap: 0; }
+    .brand-item { display: flex; flex-direction: column; gap: 0; padding: 28px 0; border-bottom: 1px solid var(--bord); }
+    @media (min-width: 768px) {
+      .brand-item { flex-direction: row; align-items: center; gap: 40px; }
+      .brand-item-name { width: 220px; flex-shrink: 0; }
+    }
+    .brand-name { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 28px; text-transform: uppercase; color: var(--white); letter-spacing: -0.01em; margin-bottom: 4px; }
+    .brand-role { font-family: 'Inter', sans-serif; font-size: 11px; color: var(--orange); letter-spacing: 0.12em; text-transform: uppercase; }
+    .brand-desc { font-family: 'Inter', sans-serif; font-size: 15px; color: var(--dim); line-height: 1.65; margin-top: 10px; }
+    @media (min-width: 768px) { .brand-desc { margin-top: 0; } }
+
+    @media (max-width: 768px) { .site-footer { padding-bottom: 58px; } }
+  </style>
+</head>
+
+<body class="pb-16 md:pb-0">
+
+<!-- HL NAV -->
+<!-- SECTION: Header | Layout: Full-width sticky | Purpose: Navigation -->
+<header class="site-header">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between h-16">
+    <a href="index.html" class="flex-shrink-0">
+      <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png" alt="Terrastone Hydraulic Hose & Repair" class="h-9 w-auto" style="filter: invert(1) opacity(0.88);">
+    </a>
+    <nav class="hidden lg:flex items-center gap-8">
+      <a href="services.html"      class="nav-link">Services</a>
+      <a href="products.html"      class="nav-link active">Products</a>
+      <a href="about.html"         class="nav-link">About</a>
+      <a href="service-areas.html" class="nav-link">Service Areas</a>
+      <a href="klondike-oil.html"  class="nav-link">Klondike Oil</a>
+      <a href="contact.html"       class="nav-link">Contact</a>
+    </nav>
+    <a href="tel:+16043029525" class="hidden lg:inline-flex items-center gap-2 font-condensed font-black uppercase tracking-wide rounded-sm" style="font-size: 17px; padding: 10px 22px; background: #C8860A; color: #1A1A18; font-family: 'Barlow Condensed', sans-serif; text-decoration: none;">
+      <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 7V5z"/></svg>
+      (604) 302-9525
+    </a>
+    <button id="ham-btn" class="lg:hidden p-2" onclick="toggleMob()" style="color: #FFFFFF;">
+      <svg id="ico-o" class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg id="ico-c" class="w-7 h-7 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </div>
+</header>
+
+<div id="mob-menu" role="dialog">
+  <button onclick="toggleMob()" class="absolute top-5 right-5 p-2" style="color: #FFFFFF;">
+    <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+  </button>
+  <a href="services.html"      class="mob-link">Services</a>
+  <a href="products.html"      class="mob-link" style="color: #C8860A;">Products</a>
+  <a href="about.html"         class="mob-link">About</a>
+  <a href="service-areas.html" class="mob-link">Service Areas</a>
+  <a href="klondike-oil.html"  class="mob-link">Klondike Oil</a>
+  <a href="contact.html"       class="mob-link">Contact</a>
+  <a href="tel:+16043029525" class="font-condensed font-black uppercase tracking-wide px-10 py-4 rounded-sm mt-4" style="font-size: 24px; background: #C8860A; color: #1A1A18; font-family: 'Barlow Condensed', sans-serif; text-decoration: none;">
+    Call (604) 302-9525
+  </a>
+</div>
+
+
+<!-- SECTION: Page Hero | Layout: Half-viewport | Purpose: Page orientation -->
+<section style="background: #1A1A18; border-bottom: 1px solid #3A3A36; padding: 80px 24px 72px;">
+  <div class="max-w-5xl mx-auto">
+
+    <div class="mb-4 reveal">
+      <span class="inline-block font-body font-medium uppercase tracking-widest text-xs px-3 py-1.5"
+            style="background: rgba(200,134,10,0.15); color: #C8860A; border: 1px solid rgba(200,134,10,0.3); font-size: 10px; letter-spacing: 0.18em;">
+        Fittings In Stock &nbsp;·&nbsp; Greenline Hose &amp; Fittings &nbsp;·&nbsp; Klondike Oil
+      </span>
+    </div>
+
+    <h1 class="font-condensed font-black uppercase leading-none mb-6 reveal r1"
+        style="font-size: clamp(48px, 7.5vw, 100px); font-family: 'Barlow Condensed', sans-serif; letter-spacing: -0.01em;">
+      What We<br>
+      <span style="color: #C8860A;">Keep in Stock.</span>
+    </h1>
+
+    <p class="leading-relaxed reveal r2"
+       style="color: #7A7A74; font-size: 18px; font-family: 'Inter', sans-serif; max-width: 560px; line-height: 1.7;">
+      Large inventory of fittings and hose on hand. Most common sizes on the shelf. If you're not sure what you need, bring the hose. We'll figure it out.
+    </p>
+
+  </div>
+</section>
+
+
+<!-- SECTION: Product Categories | Layout: 2-col grid (desktop), 1-col (mobile) | Purpose: Inventory overview -->
+<section style="background: #1A1A18;">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 py-20 lg:py-28">
+
+    <div class="mb-14 reveal">
+      <div class="svc-label mb-4">Product Categories</div>
+      <h2 class="font-condensed font-black uppercase leading-none"
+          style="font-size: clamp(36px, 4.5vw, 58px); color: #FFFFFF; font-family: 'Barlow Condensed', sans-serif; letter-spacing: -0.01em;">
+        Stocked. Ready.<br>
+        <span style="color: #7A7A74;">No ordering. No waiting.</span>
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+
+      <!-- Category 1: Hydraulic Hose -->
+      <div class="prod-card reveal">
+        <div class="prod-card-icon">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
+        </div>
+        <div class="prod-card-num">01</div>
+        <div class="prod-card-title">Hydraulic Hose</div>
+        <p class="prod-card-body">Hydraulic hose sourced through Greenline, cut and crimped to length in the shop. SAE 100R1, R2, R4, and R17 in stock across most common ID sizes. Flat $15.25 assembly fee per hose. Parts priced to Greenline's catalog. No surprises.</p>
+        <ul class="prod-card-items">
+          <li>SAE 100R1 — single-wire, 1/4" to 3/4" ID</li>
+          <li>SAE 100R2 — double-wire, 1/4" to 1" ID</li>
+          <li>SAE 100R4 — suction and return line</li>
+          <li>SAE 100R17 — compact high-pressure</li>
+          <li>Agricultural and heavy equipment hose</li>
+          <li>Cut to length, crimped in shop — $15.25 assembly fee</li>
+        </ul>
+      </div>
+
+      <!-- Category 2: Hydraulic Fittings -->
+      <div class="prod-card reveal r1">
+        <div class="prod-card-icon">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        </div>
+        <div class="prod-card-num">02</div>
+        <div class="prod-card-title">Hydraulic Fittings</div>
+        <p class="prod-card-body">500+ fittings in stock from Greenline's 5000 series crimp fitting catalog. Most standard sizes on the shelf so we can make your hose while you wait. No ordering, no delays.</p>
+        <ul class="prod-card-items">
+          <li>BSP, NPT, JIC, ORFS, SAE, most types in stock</li>
+          <li>Carbon steel and stainless options</li>
+          <li>Agricultural and industrial sizes</li>
+          <li>Greenline 5000 series crimp fittings, full catalog at greenlinehose.com</li>
+        </ul>
+      </div>
+
+      <!-- Category 3: Klondike Oil -->
+      <div class="prod-card reveal r2">
+        <div class="prod-card-icon">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+        </div>
+        <div class="prod-card-num">03</div>
+        <div class="prod-card-title">Klondike Oil Products</div>
+        <p class="prod-card-body">Authorized Klondike Oil distributor. Pails in stock at the shop. Drums and bulk orders available. Call for pricing and lead times.</p>
+        <ul class="prod-card-items">
+          <li>Klondike hydraulic oil, pails in stock</li>
+          <li>Engine oil, gear oil, grease products</li>
+          <li>Drums available to order</li>
+          <li>Bulk delivery. Call for pricing.</li>
+        </ul>
+      </div>
+
+      <!-- Category 4: Agricultural Hose -->
+      <div class="prod-card reveal r3">
+        <div class="prod-card-icon">
+          <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <div class="prod-card-num">04</div>
+        <div class="prod-card-title">Agricultural Hose &amp; Fittings</div>
+        <p class="prod-card-body">Hose and fittings for farm equipment: tractors, implements, harvesters. Specific sizes for agricultural hydraulic systems in stock.</p>
+        <ul class="prod-card-items">
+          <li>Tractor and implement hydraulic hose</li>
+          <li>Agricultural fittings, standard farm sizes</li>
+          <li>Return line, suction, and pressure hose</li>
+          <li>Not sure what you need? Bring the implement</li>
+        </ul>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SECTION: Typical Inventory | Layout: 3-col grid (desktop) | Purpose: Show inventory depth + density on stock items -->
+<section style="background: #222220; border-top: 1px solid #3A3A36; border-bottom: 1px solid #3A3A36;">
+  <div class="max-w-5xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
+
+    <div class="mb-12 reveal">
+      <div class="svc-label mb-4">Typical Inventory</div>
+      <h2 class="font-condensed font-black uppercase leading-none"
+          style="font-size: clamp(32px, 4vw, 52px); color: #FFFFFF; font-family: 'Barlow Condensed', sans-serif; letter-spacing: -0.01em;">
+        What's Usually on the Shelf.<br>
+        <span style="color: #C8860A;">Call First to Confirm.</span>
+      </h2>
+      <p class="mt-5" style="color: #9A9590; font-size: 16px; font-family: 'Inter', sans-serif; line-height: 1.7; max-width: 680px;">
+        Inventory changes. This is a general picture of what we typically carry. Call before you drive out to confirm we have your specific size and fitting type on hand.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 reveal r1">
+
+      <!-- Hose Sizes -->
+      <div class="p-6" style="background: #1A1A18; border: 1px solid #3A3A36; border-radius: 4px;">
+        <div class="mb-3 font-condensed font-bold uppercase" style="font-size: 11px; letter-spacing: 0.14em; color: #C8860A; font-family: 'Barlow Condensed', sans-serif;">
+          Hydraulic Hose
+        </div>
+        <h3 class="font-condensed font-bold uppercase mb-5" style="font-size: 20px; color: #F0EDE8; font-family: 'Barlow Condensed', sans-serif;">
+          Hose Sizes in Stock
+        </h3>
+        <ul style="list-style: none; padding: 0; margin: 0;">
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36; display: flex; justify-content: space-between; align-items: center;">
+            <span>1/4&quot; ID</span><span style="color: #C8860A; font-size: 11px; letter-spacing: 0.08em; font-weight: 500;">R1 · R2 · R17</span>
+          </li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36; display: flex; justify-content: space-between; align-items: center;">
+            <span>3/8&quot; ID</span><span style="color: #C8860A; font-size: 11px; letter-spacing: 0.08em; font-weight: 500;">R1 · R2 · R17</span>
+          </li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36; display: flex; justify-content: space-between; align-items: center;">
+            <span>1/2&quot; ID</span><span style="color: #C8860A; font-size: 11px; letter-spacing: 0.08em; font-weight: 500;">R1 · R2 · R17</span>
+          </li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36; display: flex; justify-content: space-between; align-items: center;">
+            <span>5/8&quot; ID</span><span style="color: #C8860A; font-size: 11px; letter-spacing: 0.08em; font-weight: 500;">R1 · R2</span>
+          </li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36; display: flex; justify-content: space-between; align-items: center;">
+            <span>3/4&quot; ID</span><span style="color: #C8860A; font-size: 11px; letter-spacing: 0.08em; font-weight: 500;">R1 · R2 · R4</span>
+          </li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; display: flex; justify-content: space-between; align-items: center;">
+            <span>1&quot; ID</span><span style="color: #C8860A; font-size: 11px; letter-spacing: 0.08em; font-weight: 500;">R2 · R4</span>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Fitting Types -->
+      <div class="p-6" style="background: #1A1A18; border: 1px solid #3A3A36; border-radius: 4px;">
+        <div class="mb-3 font-condensed font-bold uppercase" style="font-size: 11px; letter-spacing: 0.14em; color: #C8860A; font-family: 'Barlow Condensed', sans-serif;">
+          Crimp Fittings
+        </div>
+        <h3 class="font-condensed font-bold uppercase mb-5" style="font-size: 20px; color: #F0EDE8; font-family: 'Barlow Condensed', sans-serif;">
+          Fitting Types In Stock
+        </h3>
+        <ul style="list-style: none; padding: 0; margin: 0;">
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36;">JIC 37° — Male &amp; Female</li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36;">ORFS — Male &amp; Female Face Seal</li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36;">BSP — Male &amp; Female</li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36;">NPT — Male &amp; Female</li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36;">SAE Straight Thread O-Ring</li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0;">Tee &amp; Elbow adapters, common sizes</li>
+        </ul>
+      </div>
+
+      <!-- Ends, Adapters & Parts -->
+      <div class="p-6" style="background: #1A1A18; border: 1px solid #3A3A36; border-radius: 4px;">
+        <div class="mb-3 font-condensed font-bold uppercase" style="font-size: 11px; letter-spacing: 0.14em; color: #C8860A; font-family: 'Barlow Condensed', sans-serif;">
+          Hose Ends &amp; Adapters
+        </div>
+        <h3 class="font-condensed font-bold uppercase mb-5" style="font-size: 20px; color: #F0EDE8; font-family: 'Barlow Condensed', sans-serif;">
+          Ends, Adapters &amp; More
+        </h3>
+        <ul style="list-style: none; padding: 0; margin: 0;">
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36;">Straight, 45°, and 90° hose ends</li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36;">Swivel and fixed options</li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36;">Male &amp; female swivel adapters</li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36;">Thread-to-thread adapters</li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0; border-bottom: 1px solid #3A3A36;">Dust caps and plugs</li>
+          <li style="font-size: 14px; color: #9A9590; font-family: 'Inter', sans-serif; padding: 7px 0;">Carbon steel standard, stainless available</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="mt-8 p-5 reveal r2" style="background: rgba(200,134,10,0.08); border: 1px solid rgba(200,134,10,0.25); border-radius: 4px;">
+      <p style="color: #D4B483; font-size: 15px; font-family: 'Inter', sans-serif; line-height: 1.6;">
+        <strong style="color: #F0EDE8;">Not sure what size you need?</strong> That's fine. Bring the old hose or the old fitting and we'll match it. You don't need to know the spec. Just bring what's broken.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SECTION: Hose Grades Reference | Layout: 4-card grid | Purpose: SEO keyword density + customer education -->
+<section style="background: #222220; border-top: 1px solid #3A3A36; border-bottom: 1px solid #3A3A36;">
+  <div class="max-w-5xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
+
+    <div class="mb-12 reveal">
+      <div class="svc-label mb-4">Hose Grades</div>
+      <h2 class="font-condensed font-black uppercase leading-none"
+          style="font-size: clamp(32px, 4vw, 52px); color: #FFFFFF; font-family: 'Barlow Condensed', sans-serif; letter-spacing: -0.01em;">
+        Not All Hydraulic Hose Is the Same.<br>
+        <span style="color: #C8860A;">Here's What the Numbers Mean.</span>
+      </h2>
+      <p class="mt-5" style="color: #9A9590; font-size: 16px; font-family: 'Inter', sans-serif; line-height: 1.7; max-width: 680px;">
+        SAE ratings tell you what pressure and bending the hose can handle. You don't need to know this to bring a hose in, but if you do know it, it helps. We'll confirm the right grade for your application either way.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 reveal r1">
+
+      <!-- SAE 100R1 -->
+      <div class="p-7 rounded-xl card-lift" style="background: #1A1A18; border: 1px solid #3A3A36;">
+        <div class="mb-3 inline-flex items-center gap-2 px-3 py-1 rounded"
+             style="background: rgba(200,134,10,0.12); border: 1px solid rgba(200,134,10,0.3);">
+          <span class="font-condensed font-bold uppercase" style="font-size: 13px; color: #C8860A; letter-spacing: 0.08em; font-family: 'Barlow Condensed', sans-serif;">SAE 100R1</span>
+        </div>
+        <h3 class="font-condensed font-bold uppercase mb-2"
+            style="font-size: 20px; color: #F0EDE8; font-family: 'Barlow Condensed', sans-serif;">Single-Wire Braid</h3>
+        <p style="color: #9A9590; font-size: 15px; font-family: 'Inter', sans-serif; line-height: 1.7;">
+          The standard working-pressure hose. One layer of steel braid reinforcement. Good for general hydraulic lines on tractors, farm equipment, and light to medium industrial applications. Most common hose in the shop.
+        </p>
+      </div>
+
+      <!-- SAE 100R2 -->
+      <div class="p-7 rounded-xl card-lift" style="background: #1A1A18; border: 1px solid #3A3A36;">
+        <div class="mb-3 inline-flex items-center gap-2 px-3 py-1 rounded"
+             style="background: rgba(200,134,10,0.12); border: 1px solid rgba(200,134,10,0.3);">
+          <span class="font-condensed font-bold uppercase" style="font-size: 13px; color: #C8860A; letter-spacing: 0.08em; font-family: 'Barlow Condensed', sans-serif;">SAE 100R2</span>
+        </div>
+        <h3 class="font-condensed font-bold uppercase mb-2"
+            style="font-size: 20px; color: #F0EDE8; font-family: 'Barlow Condensed', sans-serif;">Double-Wire Braid</h3>
+        <p style="color: #9A9590; font-size: 15px; font-family: 'Inter', sans-serif; line-height: 1.7;">
+          Two layers of steel braid for higher pressure applications. Common on excavators, loaders, logging equipment, and anything running higher system pressures. If your machine works hard, it likely uses R2.
+        </p>
+      </div>
+
+      <!-- SAE 100R4 -->
+      <div class="p-7 rounded-xl card-lift" style="background: #1A1A18; border: 1px solid #3A3A36;">
+        <div class="mb-3 inline-flex items-center gap-2 px-3 py-1 rounded"
+             style="background: rgba(200,134,10,0.12); border: 1px solid rgba(200,134,10,0.3);">
+          <span class="font-condensed font-bold uppercase" style="font-size: 13px; color: #C8860A; letter-spacing: 0.08em; font-family: 'Barlow Condensed', sans-serif;">SAE 100R4</span>
+        </div>
+        <h3 class="font-condensed font-bold uppercase mb-2"
+            style="font-size: 20px; color: #F0EDE8; font-family: 'Barlow Condensed', sans-serif;">Suction & Return Line</h3>
+        <p style="color: #9A9590; font-size: 15px; font-family: 'Inter', sans-serif; line-height: 1.7;">
+          Low-pressure hose for suction and return lines — moving fluid back to the tank, not under working pressure. Larger diameter, more flexible. Common on hydraulic reservoirs, coolers, and low-pressure circuits.
+        </p>
+      </div>
+
+      <!-- SAE 100R17 -->
+      <div class="p-7 rounded-xl card-lift" style="background: #1A1A18; border: 1px solid #3A3A36;">
+        <div class="mb-3 inline-flex items-center gap-2 px-3 py-1 rounded"
+             style="background: rgba(200,134,10,0.12); border: 1px solid rgba(200,134,10,0.3);">
+          <span class="font-condensed font-bold uppercase" style="font-size: 13px; color: #C8860A; letter-spacing: 0.08em; font-family: 'Barlow Condensed', sans-serif;">SAE 100R17</span>
+        </div>
+        <h3 class="font-condensed font-bold uppercase mb-2"
+            style="font-size: 20px; color: #F0EDE8; font-family: 'Barlow Condensed', sans-serif;">Compact High-Pressure</h3>
+        <p style="color: #9A9590; font-size: 15px; font-family: 'Inter', sans-serif; line-height: 1.7;">
+          High-pressure rating in a compact, tight-radius hose. Used where space is tight but pressure is high — newer equipment designs, compact excavators, and tight routing situations. Smaller bend radius than R2.
+        </p>
+      </div>
+
+    </div>
+
+    <div class="mt-8 p-5 rounded-xl reveal r2" style="background: rgba(200,134,10,0.08); border: 1px solid rgba(200,134,10,0.25);">
+      <p style="color: #D4B483; font-size: 15px; font-family: 'Inter', sans-serif; line-height: 1.6;">
+        <strong style="color: #F0EDE8;">Not sure which grade you need?</strong> Bring the old hose. We'll read the SAE rating off the existing hose and match it exactly. No guesswork, no wrong grade.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SECTION: Fitting Types Reference | Layout: 5-item list | Purpose: SEO keyword density + customer education -->
+<section style="background: #1A1A18; border-bottom: 1px solid #3A3A36;">
+  <div class="max-w-5xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
+
+    <div class="mb-12 reveal">
+      <div class="svc-label mb-4">Fitting Types</div>
+      <h2 class="font-condensed font-black uppercase leading-none"
+          style="font-size: clamp(32px, 4vw, 52px); color: #FFFFFF; font-family: 'Barlow Condensed', sans-serif; letter-spacing: -0.01em;">
+        The Five Fittings We Work With Most.<br>
+        <span style="color: #C8860A;">Plain English.</span>
+      </h2>
+      <p class="mt-5" style="color: #9A9590; font-size: 16px; font-family: 'Inter', sans-serif; line-height: 1.7; max-width: 680px;">
+        You don't need to know the fitting standard to get a hose made. But if you do know it, it speeds things up. Here's what each one means in plain terms.
+      </p>
+    </div>
+
+    <div class="space-y-4 reveal r1">
+
+      <!-- JIC -->
+      <div class="flex items-start gap-6 p-6 rounded-xl card-lift" style="background: #2A2A27; border: 1px solid #3A3A36;">
+        <div class="flex-shrink-0 w-14 h-14 rounded-lg flex items-center justify-center font-condensed font-black"
+             style="background: rgba(200,134,10,0.15); border: 1px solid rgba(200,134,10,0.3); color: #C8860A; font-size: 15px; letter-spacing: 0.04em; font-family: 'Barlow Condensed', sans-serif;">JIC</div>
+        <div>
+          <h3 class="font-condensed font-bold uppercase mb-1" style="font-size: 19px; color: #F0EDE8; font-family: 'Barlow Condensed', sans-serif;">
+            JIC — 37° Flare
+          </h3>
+          <p style="color: #9A9590; font-size: 15px; font-family: 'Inter', sans-serif; line-height: 1.6;">
+            The most common hydraulic fitting in North America. The seat is a 37° angled flare — you can usually see the cone shape when you look at the end. Found on most North American equipment: skid steers, loaders, farm machinery. If you don't know what fitting you have, there's a good chance it's JIC.
+          </p>
+        </div>
+      </div>
+
+      <!-- ORFS -->
+      <div class="flex items-start gap-6 p-6 rounded-xl card-lift" style="background: #2A2A27; border: 1px solid #3A3A36;">
+        <div class="flex-shrink-0 w-14 h-14 rounded-lg flex items-center justify-center font-condensed font-black"
+             style="background: rgba(200,134,10,0.15); border: 1px solid rgba(200,134,10,0.3); color: #C8860A; font-size: 14px; letter-spacing: 0.03em; font-family: 'Barlow Condensed', sans-serif;">ORFS</div>
+        <div>
+          <h3 class="font-condensed font-bold uppercase mb-1" style="font-size: 19px; color: #F0EDE8; font-family: 'Barlow Condensed', sans-serif;">
+            ORFS — O-Ring Face Seal
+          </h3>
+          <p style="color: #9A9590; font-size: 15px; font-family: 'Inter', sans-serif; line-height: 1.6;">
+            Flat face with an o-ring seated in a groove. Zero-leak standard. Increasingly common on newer equipment where a drip isn't acceptable — forestry, food-grade, or any application with environmental concerns. The flat face makes it easy to identify.
+          </p>
+        </div>
+      </div>
+
+      <!-- BSP -->
+      <div class="flex items-start gap-6 p-6 rounded-xl card-lift" style="background: #2A2A27; border: 1px solid #3A3A36;">
+        <div class="flex-shrink-0 w-14 h-14 rounded-lg flex items-center justify-center font-condensed font-black"
+             style="background: rgba(200,134,10,0.15); border: 1px solid rgba(200,134,10,0.3); color: #C8860A; font-size: 15px; letter-spacing: 0.04em; font-family: 'Barlow Condensed', sans-serif;">BSP</div>
+        <div>
+          <h3 class="font-condensed font-bold uppercase mb-1" style="font-size: 19px; color: #F0EDE8; font-family: 'Barlow Condensed', sans-serif;">
+            BSP — British Standard Pipe
+          </h3>
+          <p style="color: #9A9590; font-size: 15px; font-family: 'Inter', sans-serif; line-height: 1.6;">
+            Parallel or tapered thread. Common on European and older British-made equipment — Case, JCB, older Massey Ferguson implements. Often confused with NPT but the thread pitch is different. Bring the fitting if you're not sure. We can identify it.
+          </p>
+        </div>
+      </div>
+
+      <!-- NPT -->
+      <div class="flex items-start gap-6 p-6 rounded-xl card-lift" style="background: #2A2A27; border: 1px solid #3A3A36;">
+        <div class="flex-shrink-0 w-14 h-14 rounded-lg flex items-center justify-center font-condensed font-black"
+             style="background: rgba(200,134,10,0.15); border: 1px solid rgba(200,134,10,0.3); color: #C8860A; font-size: 15px; letter-spacing: 0.04em; font-family: 'Barlow Condensed', sans-serif;">NPT</div>
+        <div>
+          <h3 class="font-condensed font-bold uppercase mb-1" style="font-size: 19px; color: #F0EDE8; font-family: 'Barlow Condensed', sans-serif;">
+            NPT — National Pipe Tapered
+          </h3>
+          <p style="color: #9A9590; font-size: 15px; font-family: 'Inter', sans-serif; line-height: 1.6;">
+            North American tapered thread standard. Seals by thread interference — gets tighter as you turn it in. Common in plumbing and general fluid fittings, and on some North American hydraulic components. Wrench flats visible, tapered thread profile.
+          </p>
+        </div>
+      </div>
+
+      <!-- SAE -->
+      <div class="flex items-start gap-6 p-6 rounded-xl card-lift" style="background: #2A2A27; border: 1px solid #3A3A36;">
+        <div class="flex-shrink-0 w-14 h-14 rounded-lg flex items-center justify-center font-condensed font-black"
+             style="background: rgba(200,134,10,0.15); border: 1px solid rgba(200,134,10,0.3); color: #C8860A; font-size: 15px; letter-spacing: 0.04em; font-family: 'Barlow Condensed', sans-serif;">SAE</div>
+        <div>
+          <h3 class="font-condensed font-bold uppercase mb-1" style="font-size: 19px; color: #F0EDE8; font-family: 'Barlow Condensed', sans-serif;">
+            SAE — Straight Thread O-Ring
+          </h3>
+          <p style="color: #9A9590; font-size: 15px; font-family: 'Inter', sans-serif; line-height: 1.6;">
+            Straight (non-tapered) thread with an o-ring that does the sealing. Standard on most hydraulic components and ports. Common on manifold connections, cylinder ports, and pump inlets and outlets. Reliable, reusable, and easy to swap.
+          </p>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="mt-10 text-center reveal r2">
+      <p style="color: #9A9590; font-size: 15px; font-family: 'Inter', sans-serif; line-height: 1.7; margin-bottom: 20px;">
+        Still not sure? That's fine. Bring the hose and the fitting, or just the hose. We'll sort it out.
+      </p>
+      <a href="tel:+16043029525"
+         class="inline-flex items-center gap-3 font-condensed font-bold uppercase cta-pulse"
+         style="background: #C8860A; color: #1A1A18; padding: 14px 32px; border-radius: 6px; font-size: 17px; letter-spacing: 0.06em; text-decoration: none; font-family: 'Barlow Condensed', sans-serif;">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.948V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 7V5z"/></svg>
+        Call — (604) 302-9525
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SECTION: Brands We Carry | Layout: Single-column brand list | Purpose: Brand trust + SEO -->
+<section style="background: #222220; border-top: 1px solid #3A3A36; border-bottom: 1px solid #3A3A36;">
+  <div class="max-w-5xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
+
+    <div class="mb-12 reveal">
+      <div class="svc-label mb-4">Brands</div>
+      <h2 class="font-condensed font-black uppercase leading-none"
+          style="font-size: clamp(36px, 4.5vw, 58px); color: #FFFFFF; font-family: 'Barlow Condensed', sans-serif; letter-spacing: -0.01em;">
+        What We Use.<br>
+        <span style="color: #C8860A;">Who We Source From.</span>
+      </h2>
+    </div>
+
+    <div class="brand-row reveal r1">
+
+      <!-- Greenline Hose -->
+      <div class="brand-item">
+        <div class="brand-item-name">
+          <div class="brand-name">Greenline</div>
+          <div class="brand-role">Hose &amp; Fitting Supplier</div>
+        </div>
+        <p class="brand-desc">All hydraulic hose and crimp fittings are sourced through Greenline. We stock the 5000 series crimp fittings covering most standard hydraulic applications — agricultural, heavy equipment, logging, and industrial. Parts are priced to Greenline's posted catalog pricing. For the full catalog, visit <a href="https://www.greenlinehose.com" target="_blank" rel="noopener noreferrer" style="color: #C8860A; text-decoration: none;">greenlinehose.com</a>. If you see the part number you need, call to confirm it's on the shelf before you drive out.</p>
+      </div>
+
+      <!-- Klondike Oil -->
+      <div class="brand-item" style="border-bottom: none;">
+        <div class="brand-item-name">
+          <div class="brand-name">Klondike</div>
+          <div class="brand-role">Authorized Oil Distributor</div>
+        </div>
+        <p class="brand-desc">Authorized Klondike Oil distributor. Canadian oil brand built for heavy-duty applications: hydraulic oil, engine oil, gear lube, and grease. Pails in stock, drums and bulk to order.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SECTION: Greenline Reference | Layout: 2-col text + CTA | Purpose: Catalog reference, reduce friction -->
+<section style="background: #1A1A18; border-bottom: 1px solid #3A3A36;">
+  <div class="max-w-5xl mx-auto px-6 lg:px-8 py-16 lg:py-20">
+    <div class="flex flex-col lg:flex-row items-start lg:items-center gap-8 lg:gap-16 reveal">
+
+      <div class="lg:flex-1">
+        <div class="svc-label mb-3">Full Fitting Catalog</div>
+        <h3 class="font-condensed font-black uppercase leading-none mb-3"
+            style="font-size: clamp(28px, 3.5vw, 46px); color: #FFFFFF; font-family: 'Barlow Condensed', sans-serif; letter-spacing: -0.01em;">
+          Need a Specific Fitting?
+        </h3>
+        <p style="color: #7A7A74; font-size: 16px; font-family: 'Inter', sans-serif; line-height: 1.7;">
+          We stock Greenline's 5000 series crimp fittings. For the complete fitting catalog, visit Greenline's website. If you see the part number you need, call us first. We likely have it on the shelf and you can skip the wait.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-4 flex-shrink-0">
+        <a href="https://www.greenlinehose.com" target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 font-condensed font-bold uppercase"
+           style="font-size: 16px; padding: 13px 26px; border: 1px solid #3A3A36; color: #FFFFFF; font-family: 'Barlow Condensed', sans-serif; text-decoration: none; border-radius: 2px; transition: border-color 0.2s;"
+           onmouseover="this.style.borderColor='#C8860A'" onmouseout="this.style.borderColor='#3A3A36'">
+          View Greenline Catalog →
+        </a>
+        <a href="tel:+16043029525"
+           class="inline-flex items-center gap-2 font-condensed font-black uppercase"
+           style="font-size: 16px; padding: 13px 26px; background: #C8860A; color: #1A1A18; font-family: 'Barlow Condensed', sans-serif; text-decoration: none; border-radius: 2px;">
+          <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 7V5z"/></svg>
+          Check Availability: (604) 302-9525
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- SECTION: Availability CTA | Layout: Full amber band | Purpose: Terminal conversion -->
+<section style="background: #C8860A;">
+  <div class="max-w-4xl mx-auto px-6 lg:px-8 py-16 text-center">
+    <div class="reveal">
+      <h2 class="font-condensed font-black uppercase leading-tight mb-4"
+          style="font-size: clamp(36px, 5vw, 66px); color: #1A1A18; font-family: 'Barlow Condensed', sans-serif; letter-spacing: -0.01em;">
+        Not Sure If We Have Your Fitting?
+      </h2>
+      <p style="color: rgba(0,0,0,0.65); font-size: 17px; font-family: 'Inter', sans-serif; max-width: 420px; margin: 0 auto 28px; line-height: 1.6;">
+        Call before you drive out. We'll tell you if it's on the shelf right now.
+      </p>
+      <a href="tel:+16043029525"
+         class="cta-pulse inline-flex items-center gap-2.5 font-condensed font-black uppercase tracking-wide"
+         style="font-size: 22px; padding: 16px 40px; background: #1A1A18; color: #FFFFFF; font-family: 'Barlow Condensed', sans-serif; border-radius: 2px; text-decoration: none;">
+        <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 7V5z"/></svg>
+        Call (604) 302-9525
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- SECTION: Footer -->
+<footer class="site-footer" style="background: #070705; border-top: 1px solid #3A3A36;">
+  <div style="border-bottom: 1px solid #3A3A36;">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-10 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-condensed font-bold uppercase" style="font-size: 22px; color: #FFFFFF; font-family: 'Barlow Condensed', sans-serif;">
+        Need a hose made? <span style="color: #C8860A;">Call Terrastone.</span>
+      </p>
+      <a href="tel:+16043029525" class="font-condensed font-black uppercase tracking-wide px-8 py-3 rounded-sm" style="font-size: 17px; background: #C8860A; color: #1A1A18; font-family: 'Barlow Condensed', sans-serif; text-decoration: none;">(604) 302-9525</a>
+    </div>
+  </div>
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 py-16">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+      <div>
+        <a href="index.html" class="inline-block mb-5">
+          <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png" alt="Terrastone Hydraulic Hose & Repair" class="h-11 w-auto" style="filter: invert(1) opacity(0.80);">
+        </a>
+        <p style="color: #7A7A74; font-size: 14px; line-height: 1.7; font-family: 'Inter', sans-serif; margin-bottom: 20px;">Your 24/7 hydraulic and equipment repair shop. Deroche, BC.</p>
+        <a href="https://www.facebook.com/Terrastonehydraulics/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 ft-link" style="font-size: 13px;">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+          Facebook
+        </a>
+        <a href="https://www.instagram.com/terrastonehydraulic"
+           target="_blank" rel="noopener noreferrer"
+           class="inline-flex items-center gap-2 ft-link" style="font-size: 13px;">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Instagram
+        </a>
+      </div>
+      <div>
+        <h4 class="font-condensed font-bold uppercase mb-5" style="font-size: 12px; color: #FFFFFF; letter-spacing: 0.13em; font-family: 'Barlow Condensed', sans-serif;">Services</h4>
+        <ul class="space-y-2.5">
+          <li><a href="services.html#hydraulic" class="ft-link">Hydraulic Hose & Fittings</a></li>
+          <li><a href="services.html#farm" class="ft-link">Farm Equipment Repairs</a></li>
+          <li><a href="services.html#oil" class="ft-link">Klondike Oil Distribution</a></li>
+          <li><a href="services.html#mobile" class="ft-link">Mobile Hydraulic Repair</a></li>
+          <li><a href="klondike-oil.html" class="ft-link" style="color: #C8860A;">Klondike Oil →</a></li>
+          <li><a href="products.html" class="ft-link" style="color: #C8860A;">Products & Brands</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-condensed font-bold uppercase mb-5" style="font-size: 12px; color: #FFFFFF; letter-spacing: 0.13em; font-family: 'Barlow Condensed', sans-serif;">Quick Links</h4>
+        <ul class="space-y-2.5">
+          <li><a href="index.html" class="ft-link">Home</a></li>
+          <li><a href="about.html" class="ft-link">About</a></li>
+          <li><a href="service-areas.html" class="ft-link">Service Areas</a></li>
+          <li><a href="faq.html" class="ft-link">FAQ</a></li>
+          <li><a href="contact.html" class="ft-link">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 class="font-condensed font-bold uppercase mb-5" style="font-size: 12px; color: #FFFFFF; letter-spacing: 0.13em; font-family: 'Barlow Condensed', sans-serif;">Contact</h4>
+        <ul class="space-y-3">
+          <li><a href="tel:+16043029525" class="ft-link flex items-start gap-2"><svg class="w-4 h-4 mt-0.5 flex-shrink-0" style="color: #C8860A;" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 7V5z"/></svg>(604) 302-9525</a></li>
+          <li><a href="contact.html" class="ft-link flex items-start gap-2"><svg class="w-4 h-4 mt-0.5 flex-shrink-0" style="color: #C8860A;" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>Send a Message</a></li>
+          <li><a href="https://maps.google.com/?q=41600+Dyke+Rd+Deroche+BC" target="_blank" rel="noopener noreferrer" class="ft-link flex items-start gap-2"><svg class="w-4 h-4 mt-0.5 flex-shrink-0" style="color: #C8860A;" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>41600 Dyke Rd, Deroche BC</a></li>
+          <li style="padding-left: 22px; color: #7A7A74; font-size: 13px; font-family: 'Inter', sans-serif;">Mon–Fri: 8:00 AM – 5:00 PM<br>Emergency: 24/7</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div style="border-top: 1px solid #3A3A36;">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p style="color: #7A7A74; font-size: 12px; font-family: 'Inter', sans-serif;">© 2026 Terrastone Hydraulic Hose & Repair LTD. All Rights Reserved.</p>
+      <div class="flex gap-4 flex-wrap justify-center sm:justify-end">
+        <a href="privacy-policy.html" class="ft-link" style="font-size: 12px;">Privacy Policy</a>
+        <span style="color: #7A7A74; font-size: 12px;">·</span>
+        <a href="terms.html" class="ft-link" style="font-size: 12px;">Terms of Use</a>
+        <span style="color: #7A7A74; font-size: 12px;">·</span>
+        <a href="disclaimer.html" class="ft-link" style="font-size: 12px;">Disclaimer</a>
+        <span style="color: #7A7A74; font-size: 12px;">·</span>
+        <a href="cookie-policy.html" class="ft-link" style="font-size: 12px;">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!--
+  HL CUSTOM HTML: Mobile Sticky CTA Bar
+  =======================================
+  In HighLevel page builder:
+  1. Add a "Custom HTML" element at the very bottom of EVERY page (after the footer section).
+  2. Paste the full HTML block below (the <div> and everything inside it).
+  3. This bar is hidden on desktop (md:hidden = display:none above 768px) and visible on mobile only.
+  4. Must be added to ALL 7 pages — it's the most important mobile element on the site.
+  5. No additional CSS needed — all styles are inline.
+
+  Copy from <div> to </div> below:
+-->
+<!-- SECTION: Mobile Sticky CTA | Layout: Fixed bottom | Purpose: Always-visible tap-to-call -->
+<div class="fixed bottom-0 left-0 right-0 z-[9999] md:hidden">
+  <a href="tel:+16043029525" class="flex items-center justify-center gap-3 w-full font-condensed font-black uppercase tracking-wide" style="height: 58px; font-size: 20px; background: #C8860A; color: #1A1A18; font-family: 'Barlow Condensed', sans-serif; text-decoration: none;">
+    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 7V5z"/></svg>
+    Call Terrastone Now: (604) 302-9525
+  </a>
+</div>
+
+
+<script>
+  function toggleMob() {
+    const m = document.getElementById('mob-menu');
+    const io = document.getElementById('ico-o');
+    const ic = document.getElementById('ico-c');
+    const open = m.classList.contains('open');
+    if (open) { m.classList.remove('open'); io.classList.remove('hidden'); ic.classList.add('hidden'); document.body.style.overflow = ''; }
+    else { m.classList.add('open'); io.classList.add('hidden'); ic.classList.remove('hidden'); document.body.style.overflow = 'hidden'; }
+  }
+  const obs = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => obs.observe(el));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,223 @@
+Id: 01KJRPS1CEGWVSZ74NF5DGNAZC
+Title: OC Crew Weekly Catch Up :)
+DateString: 2026-03-04T23:00:00.000Z
+Organizer Email: rob@octopuscreative.ca
+Summary: Keywords: AI Platform Development, Crew RM, Claude Code, OpenClaw, Email Delivery Issues, Domain & Google Workspace Management, Action Items: 
+**Sheila Opulencia**
+Reach out to Tara Stone for domain transfer and Google Workspace clarification (13:15)
+Clean up duplicated logos and photos in shared drive (13:54)
+Configure Tara Stone’s account in Crew RM, including Mailgun or Lead Connector setup (17:10)
+Investigate and resolve Mailgun email delivery errors post-call (19:19)
+Rename Tara Stone account in Crew RM from Titan Gordon to correct business name (21:44)
+Notify Heather that the tourism page is almost ready (24:53)
+Schedule Travel Lakeland meeting for March 12, confirm 30-minute duration (25:00)
+Circle back to Grow RM email custom values and sending configuration setup (29:34)
+Update Anchora clients with staging link availability expected early next week (31:34)
+
+**Rob Hole**
+Share new apps and AI-driven solutions and propose updates on Claude-based developments (11:10)
+Continue refining Crew RM theming and fix CSS issues with Darrel’s assistance (32:00)
+Build out AI employees platform integrated with High Level for multi-user access and billing (42:49)
+Finalize OpenClaw AI agent platform features including lead analysis, SEO audits, project workflow automation (39:02)
+Resume Terra Stone website concept and planning pending AI credit availability (01:02:08)
+Monitor and improve email delivery systems integrating Mailgun, Lead Connector, and High Level (19:03)
+Continue R&D on events calendar and membership apps built on custom infrastructure (48:14)
+
+**Darrel Nato**
+Complete tourism page development with Contentful CMS, prepare handoff materials for client training (22:15)
+Assist Rob with CSS fixes for Crew RM platform UI inconsistencies (32:00)
+, Shorthand Bullet: 💻 **Rob's AI Tools Usage** (11:10 - 11:30)
+Rob discussed his extensive use of Claude Max AI tools for problem-solving and app-building.
+Usage limits reset on Saturday at 11:59am.
+📈 **Tara Stone Project Update** (13:15 - 13:45)
+Sheila updated on Tara Stone project: logos and photos uploaded to drive.
+Will reach out for domain and Google Workspace clarifications.
+📧 **Email Domain Concerns** (14:18 - 14:45)
+Concern raised about email MX records and domain prioritization for Tara Stone.
+Recommendation for domains reflecting business activity rather than just the name.
+🔧 **Crew RM Account Management** (17:10 - 17:50)
+Discussion about managing Crew RM account for Tara Stone.
+Configuring Mailgun for email handling and options for integrating with Lead Connector.
+🚫 **Mailgun Email Errors** (19:03 - 19:30)
+Noted ongoing Mailgun email sending errors impacting multiple clients.
+Emphasis on tracking and prioritizing fixing the email delivery issues.
+🔄 **Account Naming Correction** (21:31 - 21:50)
+Correction of incorrect account naming for Tara Stone in Crew RM.
+Likely a SaaS configuration issue to be resolved.
+🌍 **Tourism Page Development** (22:15 - 22:45)
+Darrel reported tourism page development is almost complete using Contentful CMS.
+It's free, manageable, and suitable for limited updates by clients.
+📅 **Travel Lakeland Meeting** (25:00 - 25:30)
+Sheila confirmed scheduling Travel Lakeland meeting on the 12th due to staff unavailability.
+Clarifying half an hour is adequate for overview.
+📅 **County Meeting Scheduled** (26:15 - 26:30)
+County of St. Paul public works meeting booked for next day with Rob.
+🌐 **Grow RM Website Launch** (28:22 - 28:50)
+Rob shared that Grow RM website launched but email custom values setup and email sending configuration remain outstanding.
+🎨 **Octopus Website Design** (29:40 - 30:10)
+Discussion about Octopus website color scheme options between pink and teal themes.
+Preference for pink with appropriate logo adjustments.
+⏳ **Anchora Content Delay** (31:21 - 31:45)
+Sheila followed up on Anchora content delivery delay due to developer availability.
+Staging link expected by early next week.
+🛠️ **Crew RM Theming Updates** (32:00 - 32:30)
+Rob presented developments on Crew RM theming and noted UI inconsistencies.
+Requested Darrel to assist with CSS fixes.
+🔄 **Crew RM Platform Overview** (34:33 - 35:00)
+Overview of Crew RM platform UI changes and new features like AI agents and conversation workflow.
+🤖 **OpenClaw AI Infrastructure** (36:17 - 36:50)
+Detailed explanation of Rob’s independent AI infrastructure integrating Claude code, GitHub, Vercel, Supabase.
+Offering multi-tenant management for AI agents.
+📊 **AI Agents Automation** (39:02 - 39:30)
+OpenClaw system supports voice agents, approval workflows for client content, and automation for SEO audits.
+🖥️ **AI Employees Interface** (42:49 - 43:15)
+Rob intends to create a simpler AI employees interface integrated within Crew RM.
+Allowing team-wide access without third-party platforms.
+📈 **AI Business Models** (44:23 - 44:50)
+Explained distinction between AI employees and AI agents, outlining different business models.
+Scalability and resale options to other agencies.
+🔍 **Lead Automation Features** (45:52 - 46:20)
+AI agents can automate from lead capture through proposal and website creation.
+Including retrieving transcripts, competitor research, and project briefs.
+📅 **Events Calendar Development** (48:14 - 48:45)
+Rob is working on supplementary tools like an events calendar system with ticketing and registration.
+Mimicking WordPress features but fully customizable.
+🔑 **Membership Application Integration** (50:43 - 51:10)
+Other projects include membership application integration with tag-based controls and paywalls.
+Inspired by past work using ActiveCampaign.
+🏗️ **Multi-Tenancy Design** (52:05 - 52:30)
+Rob stressed multi-tenancy design to facilitate potential resale and hosting for clients.
+Emphasizing management fees and hosting complexity.
+⚙️ **Automated AI Testing** (54:15 - 54:45)
+AI testing is largely automated by Claude code running 24/7.
+Reducing Rob’s workload but exhausting usage credits.
+💰 **High Level Integrations** (55:57 - 56:30)
+High Level integrations for email and wallet billing primarily via Open Router backend.
+Improving cost efficiency and reducing service interruptions.
+🗳️ **Political Climate Discussion** (58:45 - 59:15)
+Rob and Sheila discussed political climate briefly, reflecting personal perspectives on recent events.
+🔚 **Meeting Summary** (01:02:08 - 01:02:30)
+Meeting closed with Rob summarizing his work focus on AI projects.
+Limitations due to API credits and planning to resume website development for Terra Stone.
+, Notes: ## **Domain and Email Setup for Tara Stone**
+
+The team is focusing on clarifying domain and email configurations to improve client communication and brand clarity.
+
+- **Domain and Email Alias Strategy Discussed** (14:18)  
+    - Tara Stone’s current email uses a different domain than his website, causing potential confusion.  
+    - Rob suggested aliasing domains in Google Workspace to unify emails and web presence.  
+    - They plan to investigate better domain name options related to his hydraulic hose business.  
+    - Sheila will research domain availability and set up the client on Crew RM, including email integration.
+
+- **Email Delivery Issues and Monitoring Prioritized** (20:48)  
+    - Rob highlighted ongoing Mailgun email errors affecting deliverability for multiple clients.  
+    - The cause may be related to outdated triggers sending excessive emails, causing blacklisting risks.  
+    - They agreed to track email performance via Lead Connector and High Level to diagnose and fix issues quickly.  
+    - Sheila committed to investigating and addressing these errors immediately after the call.
+
+## **Content Management and Client Website Updates**
+
+The team is making client website content easier to manage and refining launch processes.
+
+- **Tourism Page Near Completion with Contentful Integration** (22:27)  
+    - Darrel reported the Enderby Chamber tourism page is almost done using Contentful, a free content management tool.  
+    - Rob emphasized creating user guides for clients to handle infrequent content updates themselves.  
+    - Sheila will inform the client when the page is ready and provide documentation and video tutorials.  
+    - The system resembles WordPress for ease of use and minimal upkeep.
+
+- **CRM and Booking System Deployment Updates** (26:00)  
+    - The new CRM system is launched, and clients are using a Google booking link for scheduling consults.  
+    - Rob noted the simplicity and cost-effectiveness of Google’s calendar compared to paid tools like Calendly.  
+    - Sheila confirmed scheduled meetings, including one with the County of St. Paul public works group.  
+    - The team will monitor usage to ensure smooth calendar integration and client experience.
+
+## **AI Infrastructure Development and Automation Vision**
+
+Rob is heavily investing in AI-driven automation platforms to transform client workflows and internal processes.
+
+- **OpenClaw Multi-Tenant AI Platform Progress** (36:17)  
+    - Rob demonstrated a custom-built AI infrastructure platform integrating Claude code, GitHub, Vercel, and Supabase.  
+    - The platform supports agency, SaaS, and client multi-tenancy with wallet and token-based billing.  
+    - It automates tasks like SEO audits, lead research, proposal generation, and project setup for website leads.  
+    - The system includes a planned approval workflow for client content sign-offs, improving efficiency.
+
+- **AI Employees and Agents as Future Product Lines** (42:55)  
+    - Rob explained plans to embed AI employees directly into Crew RM, eliminating the need for external AI tools.  
+    - AI employees will use templated workflows for marketing content, blogs, and client interactions, branded per client.  
+    - Separate AI agents operate outside High Level, with potential to resell the platform to other agencies.  
+    - Hosting, billing, and ongoing management of these AI services are key revenue and operational considerations.
+
+- **Automation of Sales and Project Management** (46:18)  
+    - The AI system (Kai) handles lead capture, research, transcription review, and proposal creation autonomously.  
+    - Once a proposal is accepted, the AI sets up projects automatically, reducing manual workload.  
+    - Rob envisions further automation in content publishing, including blog drafting with SEO and image optimization.  
+    - This approach aims to increase speed and quality of deliverables while minimizing human effort.
+
+## **Technical Challenges and Resource Management**
+
+Several technical hurdles and resource constraints are affecting AI platform development and email systems.
+
+- **AI Platform Credit Limits and Cost Management** (31:06)  
+    - Rob has spent about **$400** on Claude AI credits this week due to extensive testing and coding sessions.  
+    - He reached session limits on Claude Max and plans to open new accounts to continue development.  
+    - Switching to Open Router reduced API costs significantly, spending only around **$2** for millions of token calls.  
+    - Managing AI credit consumption and balancing costs remain critical for ongoing R&D.
+
+- **Email System Errors and Delivery Monitoring** (19:25)  
+    - Triggered email campaigns caused by glitches are flooding recipients, raising spam flag risks.  
+    - Rob emphasized the urgency of tracking bounce rates and delivery errors via Mailgun and other platforms.  
+    - The team is investigating systemic issues that could affect client email reliability and reputation.  
+    - Sheila is tasked with following up on these fixes immediately after the meeting.
+
+- **UI/UX and CSS Fixes for Crew RM** (32:00)  
+    - Rob noted minor UI issues with buttons and outlines generated by Claude code’s 3,000-line CSS output.  
+    - Some styling inconsistencies and new interface elements require manual fixes for client usability.  
+    - Darrel was asked to assist with these cosmetic fixes to improve the system’s polish.  
+    - The infrastructure updates include new features like multi-select and interface brightening affecting internal users.
+
+## **Client Coordination and Scheduling**
+
+The team is managing client communications and scheduling with flexibility while adjusting to client availability.
+
+- **Client Meeting Scheduling and Time Management** (25:15)  
+    - Travel Lakeland requested to reschedule due to staff absence and full calendars; new date set for the 12th.  
+    - Rob advised one-hour meetings are sufficient for overview purposes, with follow-ups as needed.  
+    - Sheila confirmed the County of St. Paul booked a one-hour consult with Rob for the public works group.  
+    - The team is maintaining open communication to accommodate client staffing and timing constraints.
+
+- **Content Delivery and Client Follow-Up** (31:21)  
+    - Sheila updated that Anchora’s content delivery is delayed because their developer is out; staging link expected next week.  
+    - Rob noted the client’s responsiveness has been slow but kept the project on his radar.  
+    - Continued monitoring of client replies and prompt communication remain priorities.  
+    - Sheila and Rob coordinate next steps for content handoff and deployment timing.
+
+## **Strategic Outlook on AI and Market Position**
+
+Rob sees AI as a key growth area and plans to lead in AI consulting and platform innovation.
+
+- **AI as Core Business Transformation** (57:09)  
+    - Rob views AI employee systems as the future of client engagement and internal efficiency.  
+    - Hosting AI platforms in-house will secure recurring revenue and market differentiation.  
+    - He anticipates major SaaS providers will eventually offer similar tools but aims to lead with tailored solutions.  
+    - Rob is building supporting sales documents, help guides, and marketing materials concurrently with feature development.
+
+- **Long-Term Vision for Multi-Tenant AI SaaS** (53:23)  
+    - All new tools and platforms are designed for agency multi-tenancy to allow resale and broad deployment.  
+    - Rob highlighted client onboarding ease and long-term retention as critical for SaaS success.  
+    - Pricing models include setup fees plus monthly management, reflecting ongoing operational costs.  
+    - The vision includes scalable AI agents customized to various business needs, expanding market reach., Overview: - **Domain and Email Strategy:** Align Tara Stone’s email domain with his website to reduce client confusion; explore better domain options.
+
+- **Email Monitoring:** Ongoing Mailgun errors demand attention; investigate delivery issues to prevent blacklisting risks and track performance.
+
+- **Content Management Updates:** Enderby Chamber tourism page nearly complete with Contentful; create user guides for client content management.
+
+- **AI Platform Development:** Custom AI infrastructure integrates multiple technologies, automating tasks like SEO audits and project setups, enhancing efficiency.
+
+- **Email System Challenges:** Email glitches must be resolved urgently to avoid risks; monitoring and fixes are prioritized for client email reliability.
+
+- **AI and SaaS Growth Vision:** AI will transform operations; focusing on multi-tenant systems to differentiate offerings and ensure recurring revenue., Bullet Gist: 🌐 Domain and Email Strategy: Align Tara Stone’s email domain with his website to reduce client confusion; explore better domain options.
+📩 Email Monitoring: Ongoing Mailgun errors demand attention; investigate delivery issues to prevent blacklisting risks and track performance.
+📝 Content Management Updates: Enderby Chamber tourism page nearly complete with Contentful; create user guides for client content management.
+🤖 AI Platform Development: Custom AI infrastructure integrates multiple technologies, automating tasks like SEO audits and project setups, enhancing efficiency.
+⚙️ Email System Challenges: Email glitches must be resolved urgently to avoid risks; monitoring and fixes are prioritized for client email reliability.
+🚀 AI and SaaS Growth Vision: AI will transform operations; focusing on multi-tenant systems to differentiate offerings and ensure recurring revenue., Gist: The meeting aimed to address domain and email setup, client website content management, and AI infrastructure development to enhance efficiency and communication., Short Summary: The team discussed improvements in domain and email configurations to unify Tara Stone's email domain with his website, addressing potential confusion for clients. They focused on email monitoring due to ongoing Mailgun issues that risked deliverability and blacklisting. Additionally, the progress of the Enderby Chamber tourism page using Contentful was reported, emphasizing the importance of user guides for client content management. Rob shared insights on a new custom AI platform designed to automate key tasks such as SEO audits and project setups for greater efficiency. The conversation also highlighted technical challenges with email systems and the need for urgent fixes to ensure reliable client communications, alongside a strategic vision for leveraging AI in client engagement and operational transformation., Transcript Chapters: No transcript chapters

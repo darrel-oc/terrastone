@@ -1,0 +1,1081 @@
+<!--
+=================================================================
+TERRASTONE — HOMEPAGE (OPTION G: WARM INDUSTRIAL / DAYLIGHT WORKSHOP)
+Designer Handoff Notes
+=================================================================
+FINAL PLATFORM: CrewRM (HighLevel) Page Builder
+FONTS: Barlow Condensed (700, 800), Barlow (400, 600), Inter (400, 500)
+COLOURS:
+  --cream:       #EDE8DE  (dominant page background)
+  --cream-alt:   #E4DDD0  (alternating sections)
+  --warm-white:  #FAF8F4  (header background)
+  --forge:       #1A1815  (dark sections + footer)
+  --rust:        #B87318  (primary accent — CTAs, highlights, hover)
+  --rust-light:  #CA8A28  (hover state)
+  --sand:        #C9A464  (secondary accent)
+  --text-dark:   #1A1815  (primary text on light bg)
+  --text-mid:    #3D3830  (body text)
+  --text-muted:  #7A7268  (secondary text, captions)
+  --text-light:  #EDE8DE  (text on dark bg)
+
+CONCEPT: Light is the default. Warm cream backgrounds dominate.
+One dark section (Knife Twist) hits harder because it's unexpected.
+Service cards are white on cream — clean and breathable.
+The hero splits 58/42 (copy left / raw photo right) — editorial magazine style.
+
+SECTIONS ON THIS PAGE (in order):
+  1. Navigation (sticky, warm-white bg, rust phone CTA)
+  2. Hero (58/42 split — copy left + photo right)
+  3. Trust Strip (cream-alt bg, 5 badges)
+  4. Knife Twist (DARK bg — #1A1815 — one dramatic moment)
+  5. Services Overview (cream bg, 4 white cards)
+  6. Transformation Before/After (cream-alt bg)
+  7. Brands We Work With (cream bg)
+  8. Service Area Teaser (dark bg — #1A1815)
+  9. Final CTA Band (rust bg — #B87318)
+  10. Footer (dark bg — #1A1815)
+  11. Mobile Sticky CTA Bar (rust bg, fixed bottom)
+
+CUSTOM HTML REQUIRED:
+  - Mobile Sticky CTA Bar (fixed position bottom bar)
+  - Schema JSON-LD (in head)
+
+FORMS: None on this page — contact form on contact.html
+
+SCHEMA: LocalBusiness JSON-LD in <head> — paste into HL Header Tracking Code
+
+PHOTO USED:
+  - Hero right panel: references/Pictures/1F3A9884.jpg
+=================================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- HL CUSTOM CODE: Paste this JSON-LD into Page Settings > Header Tracking Code in HL. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Terrastone Hydraulic Hose & Repair LTD",
+    "description": "Custom hydraulic hose manufacturing and repair, farm equipment repairs, Klondike oil distribution, and millwright services. Serving the Fraser Valley 24/7.",
+    "url": "https://www.terrastoneltd.ca",
+    "telephone": "+16043029525",
+    "email": "tyson@terrastoneltd.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "41600 Dyke Rd",
+      "addressLocality": "Deroche",
+      "addressRegion": "BC",
+      "postalCode": "V0M 1G0",
+      "addressCountry": "CA"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 49.2167, "longitude": -121.9833 },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+      "opens": "08:00",
+      "closes": "17:00"
+    }],
+    "areaServed": ["Mission","Deroche","Agassiz","Harrison Hot Springs","Hope","Maple Ridge","Chilliwack"],
+    "priceRange": "$$",
+    "sameAs": ["https://www.facebook.com/Terrastonehydraulics/"]
+  }
+  </script>
+
+  <title>24/7 Hydraulic Hose Repair — Fraser Valley | Terrastone</title>
+  <meta name="description" content="Blown hose? Terrastone has the fitting in stock. Custom hydraulic hose manufacturing, farm equipment repair, and 24/7 emergency service across the Fraser Valley. Call (604) 302-9525.">
+  <link rel="canonical" href="https://www.terrastoneltd.ca/">
+  <meta property="og:title" content="24/7 Hydraulic Hose Repair — Fraser Valley | Terrastone">
+  <meta property="og:description" content="Blown hose? Terrastone has the fitting in stock. Custom hydraulic hose manufacturing, farm equipment repair, and 24/7 emergency service. Call (604) 302-9525.">
+  <meta property="og:url" content="https://www.terrastoneltd.ca/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="24/7 Hydraulic Hose Repair — Fraser Valley | Terrastone">
+  <meta name="twitter:description" content="Blown hose? Terrastone has the fitting in stock. Large inventory, 24/7 availability, Fraser Valley.">
+
+  <!-- GA4 Placeholder — Rob to add tracking ID -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* =============================================
+       OPTION G — WARM INDUSTRIAL / DAYLIGHT WORKSHOP
+       Light-dominant with one dark dramatic moment.
+       ============================================= */
+    :root {
+      --cream:         #EDE8DE;
+      --cream-alt:     #E4DDD0;
+      --cream-light:   #F5F1EA;
+      --warm-white:    #FAF8F4;
+      --forge:         #1A1815;
+      --forge-mid:     #2A2520;
+      --rust:          #B87318;
+      --rust-light:    #CA8A28;
+      --rust-dark:     #9A6010;
+      --sand:          #C9A464;
+      --text-dark:     #1A1815;
+      --text-mid:      #3D3830;
+      --text-muted:    #7A7268;
+      --text-light:    #EDE8DE;
+      --text-lt-muted: #A09890;
+      --border-light:  #D4C9B4;
+      --border-dark:   #2E2A26;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    body {
+      background-color: var(--cream);
+      color: var(--text-dark);
+      font-family: 'Inter', sans-serif;
+      margin: 0; padding: 0;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3 { font-family: 'Barlow Condensed', sans-serif; margin: 0; line-height: 1.05; }
+    h1 { font-weight: 800; text-transform: uppercase; letter-spacing: -0.02em; }
+    h2 { font-weight: 700; text-transform: uppercase; letter-spacing: -0.01em; }
+    h3 { font-weight: 700; }
+    p { font-family: 'Inter', sans-serif; line-height: 1.7; margin: 0; }
+    a { text-decoration: none; color: inherit; }
+    img { display: block; max-width: 100%; }
+
+    /* ── Animations ── */
+    @keyframes rust-pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(184,115,24,0.45); }
+      50%       { box-shadow: 0 0 0 14px rgba(184,115,24,0); }
+    }
+    .cta-pulse { animation: rust-pulse 2.8s ease-in-out infinite; }
+
+    /* ── Scroll Reveal ── */
+    .reveal { opacity: 0; transform: translateY(26px); transition: opacity 0.8s cubic-bezier(0.4,0,0.2,1), transform 0.8s cubic-bezier(0.4,0,0.2,1); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .r1 { transition-delay: 0.1s; }
+    .r2 { transition-delay: 0.2s; }
+    .r3 { transition-delay: 0.3s; }
+    .r4 { transition-delay: 0.4s; }
+
+    /* ── Container ── */
+    .container { max-width: 1280px; margin: 0 auto; padding: 0 40px; }
+
+    /* ── Shared buttons ── */
+    .btn-rust {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+      font-size: 18px; text-transform: uppercase; letter-spacing: 0.05em;
+      background: var(--rust); color: #fff;
+      padding: 15px 28px; border-radius: 4px; min-height: 52px;
+      transition: background 0.25s ease;
+    }
+    .btn-rust:hover { background: var(--rust-light); }
+
+    .btn-outline {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+      font-size: 18px; text-transform: uppercase; letter-spacing: 0.05em;
+      background: transparent; color: var(--text-dark);
+      border: 2px solid var(--text-dark);
+      padding: 13px 28px; border-radius: 4px; min-height: 52px;
+      transition: all 0.25s ease;
+    }
+    .btn-outline:hover { background: var(--text-dark); color: var(--cream-light); }
+
+    /* ── Header ── */
+    #site-header {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      background: var(--warm-white);
+      border-bottom: 1px solid var(--border-light);
+      transition: box-shadow 0.3s ease;
+    }
+    #site-header.scrolled { box-shadow: 0 2px 24px rgba(26,24,21,0.1); }
+    .header-inner {
+      max-width: 1280px; margin: 0 auto; padding: 0 40px;
+      height: 72px; display: flex; align-items: center;
+      justify-content: space-between; gap: 24px;
+    }
+    .logo-wrap { display: flex; flex-direction: column; line-height: 1; }
+    .logo-name {
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 800;
+      font-size: 22px; text-transform: uppercase; letter-spacing: 0.02em;
+      color: var(--text-dark);
+    }
+    .logo-name span { color: var(--rust); }
+    .logo-sub {
+      font-family: 'Barlow', sans-serif; font-size: 10px; font-weight: 600;
+      letter-spacing: 0.12em; text-transform: uppercase; color: var(--text-muted);
+      margin-top: 2px;
+    }
+    .header-nav {
+      display: flex; align-items: center; gap: 28px;
+      list-style: none; margin: 0; padding: 0;
+    }
+    .header-nav a {
+      font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 13px;
+      letter-spacing: 0.06em; text-transform: uppercase; color: var(--text-mid);
+      transition: color 0.2s;
+    }
+    .header-nav a:hover, .header-nav a.active { color: var(--rust); }
+    .header-phone {
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+      font-size: 16px; text-transform: uppercase; letter-spacing: 0.05em;
+      background: var(--rust); color: #fff;
+      padding: 10px 20px; border-radius: 4px; flex-shrink: 0;
+      transition: background 0.2s;
+    }
+    .header-phone:hover { background: var(--rust-light); }
+
+    /* ── Hamburger ── */
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      cursor: pointer; padding: 8px; background: none; border: none;
+    }
+    .hamburger span {
+      display: block; width: 24px; height: 2px;
+      background: var(--text-dark); border-radius: 2px; transition: all 0.3s;
+    }
+
+    /* ── Mobile Nav ── */
+    #mobile-nav {
+      display: none; position: fixed; inset: 0; z-index: 999;
+      background: var(--warm-white); flex-direction: column;
+      align-items: center; justify-content: center; gap: 28px;
+    }
+    #mobile-nav.open { display: flex; }
+    #mobile-nav a {
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+      font-size: 36px; text-transform: uppercase; color: var(--text-dark);
+      letter-spacing: 0.02em;
+    }
+    #mobile-nav a:hover { color: var(--rust); }
+    #mobile-nav .mob-phone {
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 800;
+      font-size: 28px; color: var(--rust); letter-spacing: 0.02em; margin-top: 8px;
+    }
+    #mobile-nav .mob-close {
+      position: absolute; top: 20px; right: 24px;
+      font-size: 32px; color: var(--text-dark); cursor: pointer;
+      background: none; border: none; line-height: 1;
+    }
+
+    /* ── Hero Split ── */
+    .hero-split {
+      display: flex; min-height: 100vh; padding-top: 72px;
+    }
+    .hero-copy {
+      flex: 0 0 58%; background: var(--cream);
+      display: flex; align-items: center;
+      padding: 80px 64px 80px 80px;
+    }
+    .hero-copy-inner { max-width: 580px; }
+    .hero-eyebrow {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: 'Barlow', sans-serif; font-weight: 600;
+      font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--rust); margin-bottom: 24px;
+    }
+    .hero-eyebrow::before {
+      content: ''; display: block; width: 28px; height: 2px;
+      background: var(--rust);
+    }
+    .hero-h1 {
+      font-size: clamp(52px, 6.5vw, 84px);
+      color: var(--text-dark); margin-bottom: 24px; line-height: 1.0;
+    }
+    .hero-h1 .rust { color: var(--rust); }
+    .hero-sub {
+      font-size: 17px; line-height: 1.7; color: var(--text-mid);
+      margin-bottom: 36px; max-width: 460px;
+    }
+    .hero-ctas { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 44px; }
+    .hero-stats {
+      display: flex; gap: 36px; flex-wrap: wrap;
+      padding-top: 32px; border-top: 1px solid var(--border-light);
+    }
+    .stat-num {
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 800;
+      font-size: 38px; color: var(--rust); line-height: 1;
+    }
+    .stat-label {
+      font-family: 'Barlow', sans-serif; font-size: 11px; font-weight: 600;
+      letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-muted);
+      margin-top: 4px;
+    }
+
+    /* ── Hero Photo Panel ── */
+    .hero-photo {
+      flex: 1; position: relative; overflow: hidden; min-height: 300px;
+    }
+    .hero-photo img {
+      position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+      object-position: center;
+    }
+    .hero-photo::before {
+      content: ''; position: absolute; left: 0; top: 10%; bottom: 10%;
+      width: 4px; background: var(--rust); z-index: 2;
+    }
+
+    /* ── Trust Strip ── */
+    .trust-strip {
+      background: var(--cream-alt);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+      padding: 24px 0;
+    }
+    .trust-inner {
+      max-width: 1280px; margin: 0 auto; padding: 0 40px;
+      display: flex; justify-content: center;
+      flex-wrap: wrap; gap: 8px 36px;
+    }
+    .trust-badge {
+      display: flex; align-items: center; gap: 9px;
+      font-family: 'Barlow', sans-serif; font-weight: 600;
+      font-size: 12px; letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--text-mid); white-space: nowrap;
+    }
+    .trust-badge svg { color: var(--rust); flex-shrink: 0; }
+
+    /* ── Knife Twist (Dark) ── */
+    .knife-section { background: var(--forge); padding: 96px 40px; }
+    .knife-inner { max-width: 840px; margin: 0 auto; text-align: center; }
+    .knife-tag {
+      font-family: 'Barlow', sans-serif; font-size: 11px; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--rust); margin-bottom: 36px;
+    }
+    .knife-copy {
+      font-size: clamp(17px, 2.2vw, 21px); line-height: 1.8;
+      color: var(--text-light); margin-bottom: 28px;
+    }
+    .knife-copy strong { color: var(--sand); font-weight: 500; }
+    .knife-hl {
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 800;
+      font-size: clamp(30px, 4.5vw, 52px); text-transform: uppercase;
+      color: var(--text-light); margin: 36px 0; letter-spacing: -0.01em;
+    }
+    .knife-hl span { color: var(--rust); }
+    .knife-resolve {
+      font-size: 17px; line-height: 1.75; color: var(--text-lt-muted);
+      margin-bottom: 40px;
+    }
+    .knife-resolve strong { color: var(--text-light); font-weight: 500; }
+    .knife-cta { display: flex; justify-content: center; }
+
+    /* ── Services ── */
+    .services-section { background: var(--cream); padding: 96px 40px; }
+    .section-label {
+      font-family: 'Barlow', sans-serif; font-size: 11px; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--rust); margin-bottom: 12px;
+    }
+    .section-h2 {
+      font-size: clamp(30px, 3.8vw, 46px); color: var(--text-dark); margin-bottom: 14px;
+    }
+    .section-sub {
+      font-size: 17px; color: var(--text-muted); max-width: 500px;
+      margin: 0 auto; line-height: 1.65;
+    }
+    .section-header { text-align: center; margin-bottom: 60px; }
+
+    .services-grid {
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px;
+    }
+    .svc-card {
+      background: #fff; border: 1px solid var(--border-light);
+      border-radius: 6px; padding: 32px 26px;
+      position: relative; overflow: hidden;
+      transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+    }
+    .svc-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: var(--rust); transform: scaleX(0); transform-origin: left;
+      transition: transform 0.35s cubic-bezier(0.4,0,0.2,1);
+    }
+    .svc-card:hover::before { transform: scaleX(1); }
+    .svc-card:hover {
+      box-shadow: 0 16px 48px rgba(26,24,21,0.1); transform: translateY(-4px);
+    }
+    .svc-icon {
+      width: 50px; height: 50px; background: rgba(184,115,24,0.1);
+      border-radius: 6px; display: flex; align-items: center;
+      justify-content: center; margin-bottom: 18px;
+    }
+    .svc-icon svg { color: var(--rust); }
+    .svc-card h3 {
+      font-family: 'Barlow Condensed', sans-serif; font-size: 21px;
+      font-weight: 700; text-transform: uppercase; color: var(--text-dark);
+      margin-bottom: 10px; letter-spacing: 0.01em;
+    }
+    .svc-card p { font-size: 14px; color: var(--text-muted); line-height: 1.65; margin-bottom: 18px; }
+    .svc-link {
+      font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 12px;
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--rust);
+      display: inline-flex; align-items: center; gap: 6px;
+      transition: gap 0.2s;
+    }
+    .svc-link:hover { gap: 10px; }
+
+    /* ── Transformation ── */
+    .transform-section { background: var(--cream-alt); padding: 96px 40px; }
+    .transform-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 28px;
+      margin-top: 60px;
+    }
+    .card-before {
+      background: var(--forge); border-radius: 6px; padding: 44px 40px;
+    }
+    .card-before-label {
+      font-family: 'Barlow', sans-serif; font-size: 11px; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--text-lt-muted); margin-bottom: 20px;
+    }
+    .card-before h3 {
+      font-size: 26px; font-weight: 700; text-transform: uppercase;
+      color: var(--text-light); margin-bottom: 20px;
+    }
+    .before-list { list-style: none; margin: 0; padding: 0; }
+    .before-list li {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: 14px; color: var(--text-lt-muted); line-height: 1.55; margin-bottom: 10px;
+    }
+    .before-list li::before { content: '—'; color: #555; flex-shrink: 0; margin-top: 1px; }
+
+    .card-after {
+      background: rgba(184,115,24,0.07); border: 1px solid rgba(184,115,24,0.2);
+      border-radius: 6px; padding: 44px 40px; position: relative; overflow: hidden;
+    }
+    .card-after::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px;
+      background: var(--rust);
+    }
+    .card-after-label {
+      font-family: 'Barlow', sans-serif; font-size: 11px; font-weight: 600;
+      letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--rust); margin-bottom: 20px;
+    }
+    .card-after h3 {
+      font-size: 26px; font-weight: 700; text-transform: uppercase;
+      color: var(--text-dark); margin-bottom: 20px;
+    }
+    .after-list { list-style: none; margin: 0; padding: 0; }
+    .after-list li {
+      display: flex; align-items: flex-start; gap: 10px;
+      font-size: 14px; color: var(--text-mid); line-height: 1.55; margin-bottom: 10px;
+    }
+    .check-dot {
+      width: 20px; height: 20px; background: var(--rust); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; margin-top: 0;
+    }
+    .check-dot svg { color: #fff; }
+    .after-cta { margin-top: 28px; }
+
+    /* ── Brands ── */
+    .brands-section {
+      background: var(--cream); padding: 56px 40px;
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+    .brands-label {
+      text-align: center; font-family: 'Barlow', sans-serif;
+      font-size: 10px; font-weight: 600; letter-spacing: 0.18em;
+      text-transform: uppercase; color: var(--text-muted); margin-bottom: 28px;
+    }
+    .brands-row {
+      max-width: 800px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: center;
+      gap: 52px; flex-wrap: wrap;
+    }
+    .brand-name {
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+      font-size: 20px; text-transform: uppercase; letter-spacing: 0.05em;
+      color: var(--text-muted); opacity: 0.6;
+      transition: opacity 0.2s, color 0.2s;
+    }
+    .brand-name:hover { opacity: 1; color: var(--rust); }
+
+    /* ── Service Areas ── */
+    .areas-section { background: var(--forge); padding: 80px 40px; }
+    .areas-row {
+      display: flex; gap: 64px; align-items: flex-start;
+      max-width: 1100px; margin: 0 auto;
+    }
+    .areas-copy { flex: 1; }
+    .areas-copy .section-label { margin-bottom: 14px; }
+    .areas-h2 {
+      font-size: clamp(26px, 3.5vw, 42px); color: var(--text-light); margin-bottom: 18px;
+    }
+    .areas-body { font-size: 16px; line-height: 1.7; color: var(--text-lt-muted); margin-bottom: 28px; }
+    .areas-link {
+      font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 13px;
+      letter-spacing: 0.08em; text-transform: uppercase; color: var(--rust);
+      display: inline-flex; align-items: center; gap: 8px; transition: gap 0.2s;
+    }
+    .areas-link:hover { gap: 12px; }
+    .areas-grid-wrap { flex: 0 0 360px; }
+    .areas-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .area-chip {
+      background: rgba(255,255,255,0.06); border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 4px; padding: 11px 14px;
+      font-family: 'Barlow', sans-serif; font-weight: 600;
+      font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em;
+      color: var(--text-lt-muted); transition: all 0.2s;
+    }
+    .area-chip:hover {
+      background: rgba(184,115,24,0.12); border-color: rgba(184,115,24,0.3);
+      color: var(--text-light);
+    }
+
+    /* ── CTA Band ── */
+    .cta-band { background: var(--rust); padding: 72px 40px; }
+    .cta-band-inner { max-width: 820px; margin: 0 auto; text-align: center; }
+    .cta-band h2 { font-size: clamp(30px, 5vw, 58px); color: #fff; margin-bottom: 14px; }
+    .cta-band p { font-size: 17px; color: rgba(255,255,255,0.82); margin-bottom: 36px; line-height: 1.65; }
+    .cta-band-btns { display: flex; gap: 16px; justify-content: center; flex-wrap: wrap; }
+    .btn-band-white {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+      font-size: 20px; text-transform: uppercase; letter-spacing: 0.05em;
+      background: #fff; color: var(--rust);
+      padding: 15px 32px; border-radius: 4px; min-height: 54px;
+      transition: background 0.2s;
+    }
+    .btn-band-white:hover { background: var(--cream-light); }
+    .btn-band-ghost {
+      display: inline-flex; align-items: center; gap: 10px;
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+      font-size: 20px; text-transform: uppercase; letter-spacing: 0.05em;
+      background: transparent; color: #fff;
+      border: 2px solid rgba(255,255,255,0.6);
+      padding: 13px 32px; border-radius: 4px; min-height: 54px;
+      transition: all 0.2s;
+    }
+    .btn-band-ghost:hover { border-color: #fff; background: rgba(255,255,255,0.1); }
+
+    /* ── Footer ── */
+    .site-footer { background: var(--forge); border-top: 3px solid var(--rust); }
+    .footer-pre {
+      background: var(--forge-mid); padding: 44px 40px;
+    }
+    .footer-pre-inner {
+      max-width: 1280px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 24px; flex-wrap: wrap;
+    }
+    .footer-pre-text {
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+      font-size: 26px; text-transform: uppercase; color: var(--text-light);
+    }
+    .footer-pre-text span { color: var(--rust); }
+    .btn-footer-call {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+      font-size: 18px; text-transform: uppercase; letter-spacing: 0.05em;
+      background: var(--rust); color: #fff;
+      padding: 13px 26px; border-radius: 4px; flex-shrink: 0;
+      transition: background 0.2s;
+    }
+    .btn-footer-call:hover { background: var(--rust-light); }
+    .footer-grid {
+      max-width: 1280px; margin: 0 auto; padding: 60px 40px 44px;
+      display: grid; grid-template-columns: 1.6fr 1fr 1fr 1.2fr; gap: 48px;
+    }
+    .footer-logo-name {
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 800;
+      font-size: 24px; text-transform: uppercase; color: var(--text-light);
+      line-height: 1; margin-bottom: 2px;
+    }
+    .footer-logo-name span { color: var(--rust); }
+    .footer-logo-sub {
+      font-family: 'Barlow', sans-serif; font-size: 10px; font-weight: 600;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--text-lt-muted); margin-bottom: 14px;
+    }
+    .footer-tagline { font-size: 13px; color: var(--text-lt-muted); line-height: 1.65; max-width: 240px; margin-bottom: 20px; }
+    .footer-fb {
+      display: inline-flex; align-items: center; gap: 7px;
+      font-family: 'Barlow', sans-serif; font-weight: 600; font-size: 11px;
+      letter-spacing: 0.08em; text-transform: uppercase;
+      color: var(--text-lt-muted); transition: color 0.2s;
+    }
+    .footer-fb:hover { color: var(--rust); }
+    .footer-col-title {
+      font-family: 'Barlow', sans-serif; font-size: 10px; font-weight: 600;
+      letter-spacing: 0.14em; text-transform: uppercase;
+      color: var(--rust); margin-bottom: 18px;
+    }
+    .footer-links { list-style: none; margin: 0; padding: 0; }
+    .footer-links li { margin-bottom: 9px; }
+    .footer-links a { font-size: 13px; color: var(--text-lt-muted); transition: color 0.2s; }
+    .footer-links a:hover { color: var(--text-light); }
+    .footer-contact-row {
+      display: flex; align-items: flex-start; gap: 9px; margin-bottom: 12px;
+    }
+    .footer-contact-row svg { color: var(--rust); flex-shrink: 0; margin-top: 2px; }
+    .footer-contact-row a, .footer-contact-row span {
+      font-size: 13px; color: var(--text-lt-muted); line-height: 1.55;
+    }
+    .footer-contact-row a:hover { color: var(--text-light); }
+    .footer-bottom {
+      border-top: 1px solid var(--border-dark); padding: 18px 40px;
+      max-width: 1280px; margin: 0 auto;
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 16px; flex-wrap: wrap;
+    }
+    .footer-copy { font-size: 12px; color: var(--text-lt-muted); }
+    .footer-legal { display: flex; gap: 20px; }
+    .footer-legal a { font-size: 12px; color: var(--text-lt-muted); transition: color 0.2s; }
+    .footer-legal a:hover { color: var(--text-light); }
+
+    /* ── Mobile Sticky CTA ── */
+    .mob-cta {
+      display: none; position: fixed; bottom: 0; left: 0; right: 0;
+      z-index: 9999; background: var(--rust); height: 58px;
+      align-items: center; justify-content: center;
+    }
+    .mob-cta a {
+      display: flex; align-items: center; justify-content: center; gap: 10px;
+      font-family: 'Barlow Condensed', sans-serif; font-weight: 700;
+      font-size: 20px; text-transform: uppercase; letter-spacing: 0.05em;
+      color: #fff; width: 100%; height: 100%;
+    }
+
+    /* ── Responsive ── */
+    @media (max-width: 1100px) {
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+      .areas-row { flex-direction: column; gap: 40px; }
+      .areas-grid-wrap { flex: none; width: 100%; }
+    }
+    @media (max-width: 768px) {
+      .header-nav, .header-phone { display: none; }
+      .hamburger { display: flex; }
+      /* Hero stacks vertically — photo on top */
+      .hero-split { flex-direction: column; min-height: auto; }
+      .hero-copy { flex: none; padding: 48px 24px 44px; order: 2; }
+      .hero-copy-inner { max-width: 100%; }
+      .hero-photo { flex: none; height: 240px; order: 1; }
+      .hero-photo::before { display: none; }
+      .hero-h1 { font-size: 50px; }
+      .hero-stats { gap: 24px; }
+      /* Section padding */
+      .services-section, .transform-section, .areas-section, .knife-section { padding: 64px 24px; }
+      .brands-section, .cta-band { padding: 48px 24px; }
+      .trust-strip { padding: 20px 0; }
+      .trust-inner { padding: 0 24px; gap: 12px 24px; }
+      /* Grids */
+      .services-grid { grid-template-columns: 1fr; gap: 16px; }
+      .transform-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 28px; padding: 44px 24px 32px; }
+      .footer-pre { padding: 32px 24px; }
+      .footer-pre-inner { flex-direction: column; align-items: flex-start; }
+      .footer-bottom { flex-direction: column; align-items: flex-start; padding: 14px 24px; }
+      .container { padding: 0 24px; }
+      /* Mobile sticky */
+      .mob-cta { display: flex; }
+      .site-footer { padding-bottom: 58px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- HL NAV: Rebuild as a native HL navigation element. Sticky. Phone number as CTA button. -->
+<header id="site-header">
+  <div class="header-inner">
+    <a href="index-option-g.html" aria-label="Terrastone Home">
+      <div class="logo-wrap">
+        <div class="logo-name"><span>Terrastone</span> Hydraulic</div>
+        <div class="logo-sub">Hose &amp; Repair · Deroche, BC</div>
+      </div>
+    </a>
+    <ul class="header-nav">
+      <li><a href="index-option-g.html" class="active">Home</a></li>
+      <li><a href="services-option-d.html">Services</a></li>
+      <li><a href="about-option-d.html">About</a></li>
+      <li><a href="service-areas.html">Service Areas</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <a href="tel:+16043029525" class="header-phone">📞 (604) 302-9525</a>
+    <button class="hamburger" id="ham-btn" aria-label="Open menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<nav id="mobile-nav" role="navigation" aria-label="Mobile navigation">
+  <button class="mob-close" id="mob-close-btn" aria-label="Close menu">✕</button>
+  <a href="index-option-g.html">Home</a>
+  <a href="services-option-d.html">Services</a>
+  <a href="about-option-d.html">About</a>
+  <a href="service-areas.html">Service Areas</a>
+  <a href="contact.html">Contact</a>
+  <a href="tel:+16043029525" class="mob-phone">📞 (604) 302-9525</a>
+</nav>
+
+<main>
+
+  <!-- SECTION: Hero | Layout: 58/42 split — copy left, photo right | Purpose: Emergency capture + first impression -->
+  <section class="hero-split" aria-label="Hero">
+
+    <!-- Left: Copy Panel -->
+    <div class="hero-copy">
+      <div class="hero-copy-inner">
+        <div class="hero-eyebrow reveal">Deroche, BC · Fraser Valley · Available 24/7</div>
+        <h1 class="hero-h1 reveal r1">
+          Blown Hose.<br>
+          <span class="rust">Call Tyson.</span><br>
+          Done.
+        </h1>
+        <p class="hero-sub reveal r2">
+          Custom hydraulic hose manufacturing and repair. Farm equipment. Oil sales. Serving Mission to Hope — day or night.
+        </p>
+        <div class="hero-ctas reveal r3">
+          <a href="tel:+16043029525" class="btn-rust cta-pulse" aria-label="Call Tyson at 604-302-9525">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1.07h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+            Call (604) 302-9525
+          </a>
+          <a href="contact.html" class="btn-outline">Send a Message</a>
+        </div>
+        <div class="hero-stats reveal r4">
+          <div>
+            <div class="stat-num">500+</div>
+            <div class="stat-label">Fittings in Stock</div>
+          </div>
+          <div>
+            <div class="stat-num">&lt;1hr</div>
+            <div class="stat-label">Avg. Turnaround</div>
+          </div>
+          <div>
+            <div class="stat-num">24/7</div>
+            <div class="stat-label">Emergency Line</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Right: Photo Panel -->
+    <!-- ASSUMPTION: Using references/Pictures/1F3A9884.jpg — close-up shop/hose shot. Replace with best available. -->
+    <div class="hero-photo" aria-hidden="true">
+      <img src="references/Pictures/1F3A9884.jpg" alt="Hydraulic hose repair at Terrastone — Deroche BC Fraser Valley">
+    </div>
+
+  </section>
+
+  <!-- SECTION: Trust Strip | Layout: 5 horizontal badges | Purpose: Immediate credibility -->
+  <section class="trust-strip" aria-label="Trust signals">
+    <div class="trust-inner">
+      <div class="trust-badge reveal">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        24/7 Emergency Availability
+      </div>
+      <div class="trust-badge reveal r1">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+        Large Inventory — Fittings in Stock
+      </div>
+      <div class="trust-badge reveal r2">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        Family Owned &amp; Operated
+      </div>
+      <div class="trust-badge reveal r3">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        Same-Day Hose Manufacturing
+      </div>
+      <div class="trust-badge reveal r4">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+        Serving the Fraser Valley
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Knife Twist | Layout: Centered editorial | Purpose: VSL pain sequence — one dark moment on a light page -->
+  <section class="knife-section" aria-label="Why Terrastone exists">
+    <div class="knife-inner">
+      <p class="knife-tag reveal">Why This Shop Exists</p>
+      <p class="knife-copy reveal r1">
+        Your machine is down. Blown hose. Crew standing around watching the clock.<br>
+        You called two shops. One didn't answer. The other said they'd have to <strong>order the fitting</strong> — maybe tomorrow, maybe the day after.
+      </p>
+      <p class="knife-copy reveal r2" style="opacity:0.75;">
+        Meanwhile, your job isn't getting done. Your day is bleeding out.
+      </p>
+      <div class="knife-hl reveal r2">That's Why <span>Terrastone</span> Exists.</div>
+      <p class="knife-resolve reveal r3">
+        I keep a large inventory of fittings on the shelf. <strong>Most of the time, I can make your hose while you wait.</strong> Bring it in, or call me first — I'll tell you if I have the fitting before you drive out here.
+      </p>
+      <div class="knife-cta reveal r4">
+        <a href="tel:+16043029525" class="btn-rust cta-pulse" aria-label="Call Tyson">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1.07h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          Call Tyson — (604) 302-9525
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Services Overview | Layout: 4-col card grid on cream | Purpose: Full service menu -->
+  <section class="services-section" aria-label="Our services">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal">What We Do</p>
+        <h2 class="section-h2 reveal r1">Built for the Work That Matters</h2>
+        <p class="section-sub reveal r2">Four core services. One shop. One guy who answers the phone.</p>
+      </div>
+      <div class="services-grid">
+
+        <div class="svc-card reveal">
+          <div class="svc-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+          </div>
+          <h3>Hydraulic Hose Manufacturing</h3>
+          <p>Don't know the fitting spec? Bring the hose. I'll identify it and make the replacement — usually while you wait.</p>
+          <a href="services-option-d.html" class="svc-link">Learn More <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+
+        <div class="svc-card reveal r1">
+          <div class="svc-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg>
+          </div>
+          <h3>Farm Equipment Repairs</h3>
+          <p>Planting season doesn't wait. Scrapers, rakes, tedders, ploughs, power harrows — barn repairs and mobile callouts.</p>
+          <a href="services-option-d.html" class="svc-link">Learn More <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+
+        <div class="svc-card reveal r2">
+          <div class="svc-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+          </div>
+          <h3>Klondike Oil Distribution</h3>
+          <p>Authorized Klondike Oil distributor. Pails on the shelf. Drums and bulk available to order. Call for current pricing.</p>
+          <a href="services-option-d.html" class="svc-link">Learn More <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+
+        <div class="svc-card reveal r3">
+          <div class="svc-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93a10 10 0 010 14.14M4.93 4.93a10 10 0 000 14.14"/></svg>
+          </div>
+          <h3>Millwright &amp; Gravel Pit Work</h3>
+          <p>General millwright duties and gravel pit work. Every project is different — give me a call and we'll talk through it.</p>
+          <a href="services-option-d.html" class="svc-link">Learn More <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Transformation | Layout: 2-col before/after | Purpose: Visualize the customer journey -->
+  <section class="transform-section" aria-label="Before and after calling Terrastone">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-label reveal">The Terrastone Difference</p>
+        <h2 class="section-h2 reveal r1">One Call Changes the Day</h2>
+      </div>
+      <div class="transform-grid">
+
+        <div class="card-before reveal">
+          <p class="card-before-label">Before You Call</p>
+          <h3>Machine Down. Day Stopped.</h3>
+          <ul class="before-list">
+            <li>Blown hose. Equipment parked. Crew standing around.</li>
+            <li>Two shops called. One no answer. One: "We'll have to order it."</li>
+            <li>No idea what fitting you need — just know it's blown.</li>
+            <li>Half a day gone. Job behind. Money bleeding.</li>
+          </ul>
+        </div>
+
+        <div class="card-after reveal r1">
+          <p class="card-after-label">After One Call to Tyson</p>
+          <h3>Hose Made. Machine Running.</h3>
+          <ul class="after-list">
+            <li>
+              <span class="check-dot"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+              Fitting identified from your hose — no spec needed.
+            </li>
+            <li>
+              <span class="check-dot"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+              Hose made on the spot — usually within the hour.
+            </li>
+            <li>
+              <span class="check-dot"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+              Machine back up. Crew back to work.
+            </li>
+            <li>
+              <span class="check-dot"><svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></span>
+              Back to making money instead of losing it.
+            </li>
+          </ul>
+          <div class="after-cta">
+            <a href="tel:+16043029525" class="btn-rust cta-pulse" aria-label="Call Tyson">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1.07h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+              Call Tyson — (604) 302-9525
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Brands | Layout: Horizontal strip | Purpose: Trust through brand association -->
+  <section class="brands-section" aria-label="Brands we work with">
+    <p class="brands-label">Brands We Work With</p>
+    <div class="brands-row">
+      <span class="brand-name">Pulsar Hydraulics</span>
+      <span style="color:var(--border-light);font-size:22px;">·</span>
+      <span class="brand-name">Klondike Oil</span>
+      <span style="color:var(--border-light);font-size:22px;">·</span>
+      <span class="brand-name">Greenline Hose</span>
+    </div>
+  </section>
+
+  <!-- SECTION: Service Areas | Layout: 2-col copy + area grid | Purpose: Local SEO + coverage reassurance -->
+  <section class="areas-section" aria-label="Service areas">
+    <div class="areas-row">
+      <div class="areas-copy reveal">
+        <p class="section-label">Service Area</p>
+        <h2 class="areas-h2">Maple Ridge to Hope. We're Here.</h2>
+        <p class="areas-body">Our shop is in Deroche, but we cover the whole Fraser Valley corridor. If your machine is down and you're within range, give us a call.</p>
+        <a href="service-areas.html" class="areas-link">
+          View Full Service Area
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+        </a>
+      </div>
+      <div class="areas-grid-wrap reveal r1">
+        <div class="areas-grid">
+          <div class="area-chip">Mission</div>
+          <div class="area-chip">Mission East</div>
+          <div class="area-chip">Dewdney</div>
+          <div class="area-chip">Deroche</div>
+          <div class="area-chip">Agassiz</div>
+          <div class="area-chip">Harrison</div>
+          <div class="area-chip">Hope</div>
+          <div class="area-chip">Maple Ridge</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION: Final CTA | Layout: Centered rust band | Purpose: Last push to convert -->
+  <section class="cta-band" aria-label="Call to action">
+    <div class="cta-band-inner">
+      <h2 class="reveal">Ready to Get Your Machine Back Up?</h2>
+      <p class="reveal r1">Call Tyson. Tell him what you've got. He'll let you know if he has the fitting before you drive out. Most hoses are done same day.</p>
+      <div class="cta-band-btns reveal r2">
+        <a href="tel:+16043029525" class="btn-band-white cta-pulse" aria-label="Call Tyson">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1.07h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+          Call (604) 302-9525
+        </a>
+        <a href="contact.html" class="btn-band-ghost">Send a Message</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- SECTION: Footer | Layout: Pre-CTA row + 4-col grid + bottom bar -->
+<footer class="site-footer" aria-label="Site footer">
+
+  <div class="footer-pre">
+    <div class="footer-pre-inner">
+      <p class="footer-pre-text">Need a hose made? <span>Call Tyson.</span></p>
+      <a href="tel:+16043029525" class="btn-footer-call" aria-label="Call 604-302-9525">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1.07h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        (604) 302-9525
+      </a>
+    </div>
+  </div>
+
+  <div class="footer-grid">
+    <div>
+      <div class="footer-logo-name"><span>Terrastone</span> Hydraulic</div>
+      <div class="footer-logo-sub">Hose &amp; Repair LTD · Deroche, BC</div>
+      <p class="footer-tagline">Your 24/7 hydraulic hose and equipment repair shop. Serving the Fraser Valley from Maple Ridge to Hope.</p>
+      <a href="https://www.facebook.com/Terrastonehydraulics/" target="_blank" rel="noopener noreferrer" class="footer-fb" aria-label="Terrastone on Facebook">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        Facebook
+      </a>
+    </div>
+    <div>
+      <p class="footer-col-title">Services</p>
+      <ul class="footer-links">
+        <li><a href="services-option-d.html">Hydraulic Hose Manufacturing</a></li>
+        <li><a href="services-option-d.html">Farm Equipment Repairs</a></li>
+        <li><a href="services-option-d.html">Klondike Oil Sales</a></li>
+        <li><a href="services-option-d.html">Millwright &amp; Gravel Pit</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Quick Links</p>
+      <ul class="footer-links">
+        <li><a href="index-option-g.html">Home</a></li>
+        <li><a href="about-option-d.html">About Tyson</a></li>
+        <li><a href="service-areas.html">Service Areas</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Contact</p>
+      <div class="footer-contact-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1.07h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        <a href="tel:+16043029525">(604) 302-9525</a>
+      </div>
+      <div class="footer-contact-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <a href="mailto:tyson@terrastoneltd.com">tyson@terrastoneltd.com</a>
+      </div>
+      <div class="footer-contact-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <a href="https://maps.google.com/?q=41600+Dyke+Rd+Deroche+BC+V0M+1G0" target="_blank" rel="noopener noreferrer">41600 Dyke Rd, Deroche, BC V0M 1G0</a>
+      </div>
+      <div class="footer-contact-row">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <span>Mon–Fri 8:00am–5:00pm<br>Emergencies: 24/7</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p class="footer-copy">© 2026 Terrastone Hydraulic Hose &amp; Repair LTD. All Rights Reserved.</p>
+    <div class="footer-legal">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Use</a>
+    </div>
+  </div>
+
+</footer>
+
+<!-- HL CUSTOM HTML: This mobile sticky bar requires a Custom HTML element in HL with the CSS below. -->
+<div class="mob-cta" aria-label="Mobile emergency call" role="complementary">
+  <a href="tel:+16043029525" aria-label="Call Tyson at 604 302 9525">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 12a19.79 19.79 0 01-3.07-8.67A2 2 0 012 1.07h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.09 8.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+    Call Tyson Now — (604) 302-9525
+  </a>
+</div>
+
+<script>
+  // ── Scroll reveal
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+
+  // ── Header shadow on scroll
+  const hdr = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    hdr.classList.toggle('scrolled', window.scrollY > 20);
+  }, { passive: true });
+
+  // ── Mobile nav
+  const hamBtn = document.getElementById('ham-btn');
+  const mobNav = document.getElementById('mobile-nav');
+  const mobClose = document.getElementById('mob-close-btn');
+  hamBtn.addEventListener('click', () => mobNav.classList.add('open'));
+  mobClose.addEventListener('click', () => mobNav.classList.remove('open'));
+  mobNav.querySelectorAll('a').forEach(l => l.addEventListener('click', () => mobNav.classList.remove('open')));
+</script>
+
+</body>
+</html>

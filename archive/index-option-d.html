@@ -1,0 +1,851 @@
+<!--
+=================================================================
+TERRASTONE — HOME (OPTION D: DARK INDUSTRIAL — MAXIMUM IMPACT)
+Designer Handoff Notes
+=================================================================
+FINAL PLATFORM: CrewRM (HighLevel) Page Builder
+FONTS: Barlow Condensed (700, 800), Inter (400, 500)
+COLOURS:
+  - Forge Black (BG):      #1A1A18
+  - Charcoal (Alt BG):     #222220
+  - Dark Steel (Surface):  #2A2A27
+  - Iron (Border):         #3A3A36
+  - Terrastone Amber:      #C8860A
+  - Amber Light:           #E8A020
+  - Alert Red:             #C0392B
+  - Off-White (Text):      #F0EDE8
+  - Warm Grey (Muted):     #9A9590
+SECTIONS ON THIS PAGE:
+  1. Header (sticky)
+  2. Hero (full viewport — IMG_0246.jpg)
+  3. Trust Strip (5 badges)
+  4. Knife Twist (Jon Benson — 4 paragraphs)
+  5. Services Overview (2x2 photo cards)
+  6. The Tyson Difference (3 numbered points)
+  7. How It Works (3 steps)
+  8. Equipment Photo Strip (1F3A9884.jpg full-bleed)
+  9. Service Areas (tag cloud + copy)
+  10. Final CTA (full-width)
+  11. Footer
+  12. Mobile Sticky CTA Bar
+CUSTOM HTML REQUIRED:
+  - Mobile Sticky CTA Bar
+  - CTA pulse animation
+FORMS: None on homepage
+SCHEMA: JSON-LD LocalBusiness in <head> — paste into HL Header Tracking Code
+LOGO: Use DESIGN 3 BW 2.png with CSS filter: invert(1) for dark bg
+=================================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>24/7 Hydraulic Hose Repair — Fraser Valley | Terrastone</title>
+  <meta name="description" content="Blown hose? Terrastone has the fitting in stock. Custom hydraulic hose manufacturing, farm equipment repair, and 24/7 emergency service across the Fraser Valley. Call (604) 302-9525.">
+  <link rel="canonical" href="https://www.terrastoneltd.ca/">
+
+  <meta property="og:title" content="24/7 Hydraulic Hose Repair — Fraser Valley | Terrastone">
+  <meta property="og:description" content="Blown hose? Terrastone has the fitting in stock. Custom hydraulic hose manufacturing, farm equipment repair, and 24/7 emergency service. Call (604) 302-9525.">
+  <meta property="og:image" content="references/Pictures/IMG_0246.jpg">
+  <meta property="og:url" content="https://www.terrastoneltd.ca/">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- HL CUSTOM CODE: Paste JSON-LD into Page Settings > Header Tracking Code -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Terrastone Hydraulic Hose & Repair LTD",
+    "description": "Custom hydraulic hose manufacturing and repair, farm equipment repairs, Klondike oil distribution, and millwright services. Serving the Fraser Valley 24/7.",
+    "url": "https://www.terrastoneltd.ca",
+    "telephone": "+16043029525",
+    "email": "tyson@terrastoneltd.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "41600 Dyke Rd",
+      "addressLocality": "Deroche",
+      "addressRegion": "BC",
+      "postalCode": "V0M 1G0",
+      "addressCountry": "CA"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 49.2167, "longitude": -121.9833 },
+    "openingHoursSpecification": [{"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens": "08:00","closes": "17:00"}],
+    "areaServed": ["Mission","Deroche","Agassiz","Harrison Hot Springs","Hope","Maple Ridge","Chilliwack"],
+    "priceRange": "$$",
+    "sameAs": ["https://www.facebook.com/Terrastonehydraulics/"]
+  }
+  </script>
+
+  <!-- GA4 Placeholder — Rob adds tracking ID -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'forge': '#1A1A18', 'charcoal': '#222220', 'steel': '#2A2A27',
+            'iron': '#3A3A36', 'amber': '#C8860A', 'amber-light': '#E8A020',
+            'alert': '#C0392B', 'off-white': '#F0EDE8', 'warm-grey': '#9A9590',
+          },
+          fontFamily: {
+            'condensed': ['Barlow Condensed', 'sans-serif'],
+            'body': ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --amber: #C8860A;
+      --amber-light: #E8A020;
+      --forge: #1A1A18;
+      --off-white: #F0EDE8;
+    }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: #1A1A18; color: #F0EDE8; }
+
+    /* CTA Pulse */
+    @keyframes cta-pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(200, 134, 10, 0.5); }
+      50% { box-shadow: 0 0 0 16px rgba(200, 134, 10, 0); }
+    }
+    .cta-pulse { animation: cta-pulse 2.5s ease-in-out infinite; }
+
+    /* Scroll reveal — starts visible, animates down from slightly above */
+    .reveal {
+      opacity: 0;
+      transform: translateY(32px);
+      transition: opacity 0.75s cubic-bezier(0.4, 0, 0.2, 1), transform 0.75s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.1s; }
+    .reveal-delay-2 { transition-delay: 0.2s; }
+    .reveal-delay-3 { transition-delay: 0.3s; }
+    .reveal-delay-4 { transition-delay: 0.4s; }
+
+    /* Card hover */
+    .card-lift { transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1), box-shadow 0.3s ease; }
+    .card-lift:hover { transform: translateY(-6px); box-shadow: 0 24px 48px rgba(200, 134, 10, 0.15); }
+
+    /* Header scroll effect */
+    .header-solid { background: rgba(26,26,24,0.97) !important; backdrop-filter: blur(12px); box-shadow: 0 1px 0 rgba(200,134,10,0.12); }
+
+    /* Mobile menu */
+    .mobile-menu { transform: translateX(100%); transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1); }
+    .mobile-menu.open { transform: translateX(0); }
+
+    /* Section label */
+    .section-label {
+      font-family: 'Inter', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: #C8860A;
+    }
+
+    /* Gradient divider */
+    .amber-divider {
+      height: 1px;
+      background: linear-gradient(to right, transparent, rgba(200,134,10,0.3), transparent);
+    }
+
+    /* Photo card overlay */
+    .photo-card-overlay {
+      background: linear-gradient(to top, rgba(10,10,8,0.92) 0%, rgba(10,10,8,0.5) 50%, rgba(10,10,8,0.15) 100%);
+    }
+
+    /* Step connector */
+    .step-connector {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(to right, rgba(200,134,10,0.4), rgba(200,134,10,0.1));
+    }
+  </style>
+</head>
+
+<body class="bg-forge text-off-white antialiased">
+
+<!-- HL NAV: Rebuild as native HL navigation element. Sticky. Phone CTA always visible. -->
+<!-- SECTION: Header | Layout: Logo left, nav center, phone CTA right | Purpose: Persistent brand + conversion anchor -->
+<header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" style="background: rgba(26,26,24,0.15); backdrop-filter: blur(8px);">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 lg:h-20">
+
+      <!-- Logo -->
+      <a href="index.html" class="flex-shrink-0">
+        <!-- ASSUMPTION: Using BW 2 logo with CSS invert for white rendering on dark header. If a transparent-bg white logo is available, use that instead. -->
+        <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png"
+             alt="Terrastone Hydraulic Hose & Repair"
+             class="h-10 lg:h-12 w-auto"
+             style="filter: invert(1) opacity(0.92);">
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="index.html" class="text-amber font-body font-medium text-sm tracking-widest uppercase">Home</a>
+        <a href="services.html" class="text-off-white/70 hover:text-amber font-body font-medium text-sm tracking-widest uppercase transition-colors duration-200">Services</a>
+        <a href="about.html" class="text-off-white/70 hover:text-amber font-body font-medium text-sm tracking-widest uppercase transition-colors duration-200">About</a>
+        <a href="service-areas.html" class="text-off-white/70 hover:text-amber font-body font-medium text-sm tracking-widest uppercase transition-colors duration-200">Areas</a>
+        <a href="faq.html" class="text-off-white/70 hover:text-amber font-body font-medium text-sm tracking-widest uppercase transition-colors duration-200">FAQ</a>
+        <a href="contact.html" class="text-off-white/70 hover:text-amber font-body font-medium text-sm tracking-widest uppercase transition-colors duration-200">Contact</a>
+      </nav>
+
+      <!-- Phone CTA + Mobile Hamburger -->
+      <div class="flex items-center gap-3">
+        <a href="tel:+16043029525"
+           class="hidden lg:flex items-center gap-2 bg-amber hover:bg-amber-light text-forge font-condensed font-bold text-base uppercase tracking-wide px-5 py-2.5 transition-colors duration-200"
+           style="clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 100%, 8px 100%);">
+          <svg class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+          (604) 302-9525
+        </a>
+
+        <!-- Mobile phone icon -->
+        <a href="tel:+16043029525" class="lg:hidden flex items-center justify-center w-10 h-10 bg-amber text-forge">
+          <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+        </a>
+
+        <!-- Hamburger -->
+        <button id="menu-toggle" class="lg:hidden w-10 h-10 flex flex-col items-center justify-center gap-1.5" aria-label="Open menu">
+          <span class="block w-6 h-0.5 bg-off-white transition-all duration-300" id="bar1"></span>
+          <span class="block w-6 h-0.5 bg-off-white transition-all duration-300" id="bar2"></span>
+          <span class="block w-4 h-0.5 bg-off-white transition-all duration-300" id="bar3"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu" class="mobile-menu fixed inset-0 bg-forge z-[60] lg:hidden flex flex-col">
+  <div class="flex items-center justify-between px-4 h-16 border-b border-iron">
+    <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png" alt="Terrastone" class="h-10 w-auto" style="filter: invert(1) opacity(0.92);">
+    <button id="menu-close" class="w-10 h-10 flex items-center justify-center text-off-white" aria-label="Close menu">
+      <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <nav class="flex flex-col items-start justify-center flex-1 px-8 gap-2">
+    <a href="index.html" class="text-amber font-condensed font-bold text-4xl uppercase tracking-wide py-2 border-b border-iron/40 w-full">Home</a>
+    <a href="services.html" class="text-off-white font-condensed font-bold text-4xl uppercase tracking-wide py-2 border-b border-iron/40 w-full hover:text-amber transition-colors">Services</a>
+    <a href="about.html" class="text-off-white font-condensed font-bold text-4xl uppercase tracking-wide py-2 border-b border-iron/40 w-full hover:text-amber transition-colors">About</a>
+    <a href="service-areas.html" class="text-off-white font-condensed font-bold text-4xl uppercase tracking-wide py-2 border-b border-iron/40 w-full hover:text-amber transition-colors">Service Areas</a>
+    <a href="faq.html" class="text-off-white font-condensed font-bold text-4xl uppercase tracking-wide py-2 border-b border-iron/40 w-full hover:text-amber transition-colors">FAQ</a>
+    <a href="contact.html" class="text-off-white font-condensed font-bold text-4xl uppercase tracking-wide py-2 w-full hover:text-amber transition-colors">Contact</a>
+  </nav>
+  <div class="px-8 pb-8">
+    <a href="tel:+16043029525"
+       class="flex items-center justify-center gap-3 w-full bg-amber text-forge font-condensed font-bold text-2xl uppercase py-5 cta-pulse">
+      <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+      Call (604) 302-9525
+    </a>
+  </div>
+</div>
+
+<!-- SECTION: Hero | Layout: Full viewport, photo background, centered text | Purpose: Emergency capture + brand first impression -->
+<section class="relative min-h-screen flex flex-col items-center justify-center"
+         style="background-image: url('references/Pictures/IMG_0246.jpg'); background-size: cover; background-position: center 30%;">
+
+  <!-- Dark overlay — heavier at bottom -->
+  <div class="absolute inset-0" style="background: linear-gradient(160deg, rgba(10,10,8,0.55) 0%, rgba(10,10,8,0.72) 50%, rgba(10,10,8,0.93) 100%);"></div>
+
+  <!-- Amber accent line top -->
+  <div class="absolute top-0 left-0 right-0 h-1 bg-amber"></div>
+
+  <div class="relative z-10 w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center pt-24 pb-16">
+
+    <!-- Location badge -->
+    <div class="inline-flex items-center gap-2 mb-6">
+      <div class="w-4 h-px bg-amber"></div>
+      <span class="section-label">Deroche, BC · Serving the Fraser Valley</span>
+      <div class="w-4 h-px bg-amber"></div>
+    </div>
+
+    <!-- Main headline — Leary style: white line then amber line -->
+    <h1 class="font-condensed font-black uppercase leading-none tracking-tight mb-6">
+      <span class="block text-off-white" style="font-size: clamp(52px, 8vw, 88px); line-height: 0.95;">Blown Hose?</span>
+      <span class="block text-amber" style="font-size: clamp(58px, 9vw, 100px); line-height: 0.95; text-shadow: 0 0 60px rgba(200,134,10,0.3);">I Have the Fitting.</span>
+    </h1>
+
+    <p class="text-off-white/80 font-body text-base sm:text-lg max-w-xl mx-auto mb-10 leading-relaxed">
+      Custom hydraulic hose manufacturing. Farm equipment repairs. Klondike oil.
+      <strong class="text-off-white font-medium">Deroche, BC — Maple Ridge to Hope — day or night.</strong>
+    </p>
+
+    <!-- CTAs -->
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="tel:+16043029525"
+         class="flex items-center gap-3 bg-amber hover:bg-amber-light text-forge font-condensed font-bold text-xl uppercase tracking-wide px-8 py-4 cta-pulse transition-colors duration-200 w-full sm:w-auto justify-center">
+        <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+        Call Tyson Now
+      </a>
+      <a href="contact.html"
+         class="flex items-center gap-2 border border-off-white/40 hover:border-amber text-off-white hover:text-amber font-condensed font-bold text-xl uppercase tracking-wide px-8 py-4 transition-all duration-200 w-full sm:w-auto justify-center">
+        Get a Free Quote
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </a>
+    </div>
+
+    <!-- Scroll indicator -->
+    <div class="absolute bottom-8 left-1/2 -translate-x-1/2 flex flex-col items-center gap-1 opacity-40">
+      <span class="section-label text-[10px]">Scroll</span>
+      <svg class="w-4 h-4 text-off-white animate-bounce" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/></svg>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: Trust Strip | Layout: 5 badges horizontal | Purpose: Instant credibility anchoring -->
+<section class="bg-charcoal border-y border-iron py-5">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4 lg:gap-0">
+
+      <div class="flex items-center gap-3 lg:justify-center lg:border-r border-iron py-2">
+        <div class="w-8 h-8 bg-amber/10 flex items-center justify-center flex-shrink-0">
+          <svg class="w-4 h-4 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <div>
+          <div class="text-off-white font-body font-medium text-sm leading-tight">24/7 Emergency</div>
+          <div class="text-warm-grey text-xs">Always available</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3 lg:justify-center lg:border-r border-iron py-2">
+        <div class="w-8 h-8 bg-amber/10 flex items-center justify-center flex-shrink-0">
+          <svg class="w-4 h-4 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/></svg>
+        </div>
+        <div>
+          <div class="text-off-white font-body font-medium text-sm leading-tight">Large Inventory</div>
+          <div class="text-warm-grey text-xs">Fittings in stock</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3 lg:justify-center lg:border-r border-iron py-2">
+        <div class="w-8 h-8 bg-amber/10 flex items-center justify-center flex-shrink-0">
+          <svg class="w-4 h-4 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        </div>
+        <div>
+          <div class="text-off-white font-body font-medium text-sm leading-tight">Family Owned</div>
+          <div class="text-warm-grey text-xs">You deal with Tyson</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3 lg:justify-center lg:border-r border-iron py-2">
+        <div class="w-8 h-8 bg-amber/10 flex items-center justify-center flex-shrink-0">
+          <svg class="w-4 h-4 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <div>
+          <div class="text-off-white font-body font-medium text-sm leading-tight">Same-Day Service</div>
+          <div class="text-warm-grey text-xs">Usually while you wait</div>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-3 lg:justify-center py-2 col-span-2 sm:col-span-1">
+        <div class="w-8 h-8 bg-amber/10 flex items-center justify-center flex-shrink-0">
+          <svg class="w-4 h-4 text-amber" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        </div>
+        <div>
+          <div class="text-off-white font-body font-medium text-sm leading-tight">Fraser Valley</div>
+          <div class="text-warm-grey text-xs">Maple Ridge to Hope</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: Knife Twist | Layout: Full-width centered text, Jon Benson copy | Purpose: Emotional resonance + problem acknowledgment -->
+<section class="bg-forge py-20 lg:py-28">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="reveal">
+      <div class="section-label mb-4">Why Terrastone Exists</div>
+      <h2 class="font-condensed font-black uppercase leading-none tracking-tight mb-10"
+          style="font-size: clamp(36px, 5vw, 58px);">
+        Two Calls.<br>
+        <span class="text-amber">No Hose. No Help.</span>
+      </h2>
+    </div>
+
+    <div class="reveal reveal-delay-1 space-y-5 text-off-white/85 font-body leading-relaxed text-base lg:text-lg">
+      <p>Your excavator is sitting dead in the mud. Hose blew at 10 AM. You've got a crew standing around on your dollar.</p>
+
+      <p>You've called two shops. The first one rings out — no answer, no voicemail, nothing. The second one picks up, sounds promising, right up until they tell you they'd have to order the fitting. Could be tomorrow. Could be the day after. They're not sure.</p>
+
+      <p>That's your job behind schedule. That's another day you're not making money. Every hour that machine sits dead is costing you — and the shops that were supposed to help just made it worse.</p>
+
+      <p class="text-off-white font-medium">This is exactly why Tyson started Terrastone.</p>
+    </div>
+
+    <!-- Pull quote / bridge -->
+    <div class="reveal reveal-delay-2 mt-10 pl-6 border-l-4 border-amber">
+      <p class="font-condensed font-bold uppercase text-off-white leading-snug" style="font-size: clamp(22px, 3vw, 30px);">
+        "I keep a large inventory of fittings on the shelf. You don't need to know the spec — just bring the hose. I'll figure it out, make it while you wait, and you're back on the job the same day."
+      </p>
+      <p class="text-warm-grey font-body text-sm mt-3 tracking-widest uppercase">— Tyson Gordon, Owner · Terrastone</p>
+    </div>
+
+    <div class="reveal reveal-delay-3 mt-10 pt-10 border-t border-iron flex flex-col sm:flex-row items-start sm:items-center gap-4">
+      <a href="tel:+16043029525"
+         class="inline-flex items-center gap-3 bg-amber hover:bg-amber-light text-forge font-condensed font-bold text-xl uppercase tracking-wide px-8 py-4 cta-pulse transition-colors duration-200 whitespace-nowrap">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+        Call (604) 302-9525
+      </a>
+      <span class="text-warm-grey font-body text-sm">No waiting. Tell Tyson what you've got — he'll tell you if he has the fitting before you drive out.</span>
+    </div>
+
+  </div>
+</section>
+
+<div class="amber-divider"></div>
+
+<!-- SECTION: Services Overview | Layout: 2x2 photo cards | Purpose: Full service menu display -->
+<section class="bg-charcoal py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="reveal mb-12">
+      <div class="section-label mb-3">What We Do</div>
+      <h2 class="font-condensed font-black uppercase leading-none" style="font-size: clamp(40px, 5.5vw, 68px);">
+        What We Fix.<br>
+        <span class="text-amber">What We Make.</span><br>
+        What We Carry.
+      </h2>
+    </div>
+
+    <!-- 2x2 photo service cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-6">
+
+      <!-- Card 1: Hydraulic Hose -->
+      <div class="reveal reveal-delay-1 card-lift relative overflow-hidden group cursor-pointer border border-iron hover:border-amber transition-colors duration-300"
+           style="min-height: 340px; background-image: url('references/Pictures/1F3A9884.jpg'); background-size: cover; background-position: center;">
+        <div class="photo-card-overlay absolute inset-0"></div>
+        <div class="relative z-10 h-full flex flex-col justify-between p-6 lg:p-8" style="min-height: 340px;">
+          <div class="w-10 h-10 bg-amber flex items-center justify-center">
+            <svg class="w-5 h-5 text-forge" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M10.325 4.317c.426-1.756 2.924-1.756 3.35 0a1.724 1.724 0 002.573 1.066c1.543-.94 3.31.826 2.37 2.37a1.724 1.724 0 001.065 2.572c1.756.426 1.756 2.924 0 3.35a1.724 1.724 0 00-1.066 2.573c.94 1.543-.826 3.31-2.37 2.37a1.724 1.724 0 00-2.572 1.065c-.426 1.756-2.924 1.756-3.35 0a1.724 1.724 0 00-2.573-1.066c-1.543.94-3.31-.826-2.37-2.37a1.724 1.724 0 00-1.065-2.572c-1.756-.426-1.756-2.924 0-3.35a1.724 1.724 0 001.066-2.573c-.94-1.543.826-3.31 2.37-2.37.996.608 2.296.07 2.572-1.065z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-condensed font-bold uppercase text-off-white text-2xl lg:text-3xl leading-tight mb-2">Hydraulic Hose<br>Manufacturing & Repair</h3>
+            <p class="text-off-white/75 font-body text-sm leading-relaxed mb-4">Pulsar hydraulic hose. All standard fittings in stock. You don't need to know the spec — bring the hose, I'll figure it out. Most standard hoses: 30–60 minutes.</p>
+            <a href="services.html" class="inline-flex items-center gap-2 text-amber font-body font-medium text-sm tracking-wide hover:gap-3 transition-all duration-200">
+              Learn More <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2: Farm Equipment -->
+      <div class="reveal reveal-delay-2 card-lift relative overflow-hidden group cursor-pointer border border-iron hover:border-amber transition-colors duration-300"
+           style="min-height: 340px; background-image: url('references/Pictures/IMG_0246.jpg'); background-size: cover; background-position: center 40%;">
+        <div class="photo-card-overlay absolute inset-0"></div>
+        <div class="relative z-10 h-full flex flex-col justify-between p-6 lg:p-8" style="min-height: 340px;">
+          <div class="w-10 h-10 bg-amber flex items-center justify-center">
+            <svg class="w-5 h-5 text-forge" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 6V4m0 2a2 2 0 100 4m0-4a2 2 0 110 4m-6 8a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4m6 6v10m6-2a2 2 0 100-4m0 4a2 2 0 110-4m0 4v2m0-6V4"/></svg>
+          </div>
+          <div>
+            <h3 class="font-condensed font-bold uppercase text-off-white text-2xl lg:text-3xl leading-tight mb-2">Farm Equipment<br>Repairs</h3>
+            <p class="text-off-white/75 font-body text-sm leading-relaxed mb-4">Planting season doesn't care about your broken tedder. Barn and mobile repairs on scrapers, rakes, tedders, ploughs, and power harrows. When time is everything, call me.</p>
+            <a href="services.html" class="inline-flex items-center gap-2 text-amber font-body font-medium text-sm tracking-wide hover:gap-3 transition-all duration-200">
+              Learn More <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3: Klondike Oil -->
+      <div class="reveal reveal-delay-3 card-lift relative overflow-hidden group cursor-pointer border border-iron hover:border-amber transition-colors duration-300"
+           style="min-height: 280px; background-image: url('references/Pictures/1F3A9908.jpg'); background-size: cover; background-position: center;">
+        <div class="photo-card-overlay absolute inset-0"></div>
+        <div class="relative z-10 h-full flex flex-col justify-between p-6 lg:p-8" style="min-height: 280px;">
+          <div class="w-10 h-10 bg-amber flex items-center justify-center">
+            <svg class="w-5 h-5 text-forge" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-condensed font-bold uppercase text-off-white text-2xl lg:text-3xl leading-tight mb-2">Klondike Oil<br>Distribution</h3>
+            <p class="text-off-white/75 font-body text-sm leading-relaxed mb-4">Authorized Klondike Oil distributor. Pails in stock. Drums and bulk available to order. Call for pricing and availability.</p>
+            <a href="services.html" class="inline-flex items-center gap-2 text-amber font-body font-medium text-sm tracking-wide hover:gap-3 transition-all duration-200">
+              Call for Pricing <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4: Millwright -->
+      <div class="reveal reveal-delay-4 card-lift relative overflow-hidden group cursor-pointer border border-iron hover:border-amber transition-colors duration-300"
+           style="min-height: 280px; background-image: url('references/Pictures/1F3A9920.jpg'); background-size: cover; background-position: center;">
+        <div class="photo-card-overlay absolute inset-0"></div>
+        <!-- ASSUMPTION: 1F3A9920.jpg used as millwright/general work photo placeholder -->
+        <div class="relative z-10 h-full flex flex-col justify-between p-6 lg:p-8" style="min-height: 280px;">
+          <div class="w-10 h-10 bg-amber flex items-center justify-center">
+            <svg class="w-5 h-5 text-forge" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M11 4a2 2 0 114 0v1a1 1 0 001 1h3a1 1 0 011 1v3a1 1 0 01-1 1h-1a2 2 0 100 4h1a1 1 0 011 1v3a1 1 0 01-1 1h-3a1 1 0 01-1-1v-1a2 2 0 10-4 0v1a1 1 0 01-1 1H7a1 1 0 01-1-1v-3a1 1 0 00-1-1H4a2 2 0 110-4h1a1 1 0 001-1V7a1 1 0 011-1h3a1 1 0 001-1V4z"/></svg>
+          </div>
+          <div>
+            <h3 class="font-condensed font-bold uppercase text-off-white text-2xl lg:text-3xl leading-tight mb-2">Millwright &<br>Gravel Pit Work</h3>
+            <p class="text-off-white/75 font-body text-sm leading-relaxed mb-4">General millwright duties and gravel pit work. If you've got a specific project, give me a call and we'll talk it through.</p>
+            <a href="services.html" class="inline-flex items-center gap-2 text-amber font-body font-medium text-sm tracking-wide hover:gap-3 transition-all duration-200">
+              Get a Quote <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: The Tyson Difference | Layout: 3-col numbered points | Purpose: Competitive differentiation -->
+<section class="bg-forge py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="reveal mb-14">
+      <div class="section-label mb-3">Why Terrastone</div>
+      <h2 class="font-condensed font-black uppercase leading-none" style="font-size: clamp(40px, 5vw, 64px);">
+        Three Things That<br>
+        <span class="text-amber">Make the Difference.</span>
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-10">
+
+      <div class="reveal reveal-delay-1">
+        <div class="font-condensed font-black text-amber/20 leading-none mb-4" style="font-size: 80px; line-height: 1;">01</div>
+        <div class="w-12 h-px bg-amber mb-5"></div>
+        <h3 class="font-condensed font-bold uppercase text-off-white text-2xl mb-4">The Fitting<br>Is In Stock.</h3>
+        <p class="text-off-white/70 font-body text-base leading-relaxed">Most shops will tell you they can order it. Tyson keeps a large inventory of hydraulic fittings — the sizes loggers, farmers, and gravel pit operators actually blow. Bring the hose. Chances are what you need is on the shelf right now.</p>
+      </div>
+
+      <div class="reveal reveal-delay-2 lg:border-l lg:border-iron lg:pl-10">
+        <div class="font-condensed font-black text-amber/20 leading-none mb-4" style="font-size: 80px; line-height: 1;">02</div>
+        <div class="w-12 h-px bg-amber mb-5"></div>
+        <h3 class="font-condensed font-bold uppercase text-off-white text-2xl mb-4">I Answer<br>The Phone.</h3>
+        <p class="text-off-white/70 font-body text-base leading-relaxed">The shop is open Mon–Fri, 8 to 5. After that, call anyway. For emergencies I'm available 24/7 — I won't always pick up on the first ring, but I call back. You'll hear from me. That's the deal.</p>
+      </div>
+
+      <div class="reveal reveal-delay-3 lg:border-l lg:border-iron lg:pl-10">
+        <div class="font-condensed font-black text-amber/20 leading-none mb-4" style="font-size: 80px; line-height: 1;">03</div>
+        <div class="w-12 h-px bg-amber mb-5"></div>
+        <h3 class="font-condensed font-bold uppercase text-off-white text-2xl mb-4">You Deal<br>With Tyson.</h3>
+        <p class="text-off-white/70 font-body text-base leading-relaxed">Family-owned means I take the call, make the hose, and hand it back to you. There's no dispatcher, no ticketing system, no call centre. Just a guy who knows hydraulics and wants to get your machine running again.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: Full-width photo strip | Layout: Full bleed image | Purpose: Visual break + brand authenticity -->
+<section class="relative overflow-hidden" style="height: 320px; background-image: url('references/Pictures/1F3A9884.jpg'); background-size: cover; background-position: center; background-attachment: fixed;">
+  <div class="absolute inset-0" style="background: rgba(10,10,8,0.55);"></div>
+  <div class="relative z-10 h-full flex items-center justify-center">
+    <div class="text-center">
+      <p class="section-label mb-3">Pulsar Hydraulic Hose · Made in Italy</p>
+      <p class="font-condensed font-black uppercase text-off-white text-center leading-none" style="font-size: clamp(28px, 4vw, 52px);">
+        You Don't Need to Know the Spec.<br>
+        <span class="text-amber">Just Bring the Hose.</span>
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: How It Works | Layout: 3-step horizontal process | Purpose: Reduce friction + path to conversion -->
+<section class="bg-charcoal py-20 lg:py-28">
+  <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="reveal text-center mb-14">
+      <div class="section-label mb-3">Simple Process</div>
+      <h2 class="font-condensed font-black uppercase leading-none" style="font-size: clamp(36px, 5vw, 58px);">
+        Back to Work<br>
+        <span class="text-amber">in Three Steps.</span>
+      </h2>
+    </div>
+
+    <div class="flex flex-col lg:flex-row items-start lg:items-center gap-6 lg:gap-0">
+
+      <div class="reveal reveal-delay-1 flex-1 text-center lg:px-6">
+        <div class="w-16 h-16 bg-amber mx-auto mb-5 flex items-center justify-center">
+          <span class="font-condensed font-black text-forge text-2xl">01</span>
+        </div>
+        <h3 class="font-condensed font-bold uppercase text-off-white text-xl mb-3">Call or Text Tyson</h3>
+        <p class="text-off-white/65 font-body text-sm leading-relaxed">
+          <a href="tel:+16043029525" class="text-amber hover:underline">(604) 302-9525</a>. Tell him what you've got. He'll tell you if he has the fitting — before you drive out.
+        </p>
+      </div>
+
+      <!-- Arrow connector -->
+      <div class="hidden lg:block flex-shrink-0 text-amber/30">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </div>
+
+      <div class="reveal reveal-delay-2 flex-1 text-center lg:px-6">
+        <div class="w-16 h-16 bg-steel border border-amber mx-auto mb-5 flex items-center justify-center">
+          <span class="font-condensed font-black text-amber text-2xl">02</span>
+        </div>
+        <h3 class="font-condensed font-bold uppercase text-off-white text-xl mb-3">Bring the Hose</h3>
+        <p class="text-off-white/65 font-body text-sm leading-relaxed">No spec knowledge needed. No part numbers. Just the hose. Tyson identifies the fitting and gets to work.</p>
+      </div>
+
+      <!-- Arrow connector -->
+      <div class="hidden lg:block flex-shrink-0 text-amber/30">
+        <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </div>
+
+      <div class="reveal reveal-delay-3 flex-1 text-center lg:px-6">
+        <div class="w-16 h-16 bg-steel border border-amber mx-auto mb-5 flex items-center justify-center">
+          <span class="font-condensed font-black text-amber text-2xl">03</span>
+        </div>
+        <h3 class="font-condensed font-bold uppercase text-off-white text-xl mb-3">Pick It Up Running</h3>
+        <p class="text-off-white/65 font-body text-sm leading-relaxed">Most standard hoses are done same day — often while you wait. Your machine is back up and your crew is back to work.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="amber-divider"></div>
+
+<!-- SECTION: Service Areas | Layout: Text + tag pills | Purpose: Local SEO + coverage clarity -->
+<section class="bg-forge py-20 lg:py-28">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+
+    <div class="flex flex-col lg:flex-row gap-12 lg:gap-16 items-start">
+
+      <div class="reveal lg:w-1/2">
+        <div class="section-label mb-3">Service Coverage</div>
+        <h2 class="font-condensed font-black uppercase leading-none mb-6" style="font-size: clamp(36px, 4.5vw, 58px);">
+          We Cover<br>
+          <span class="text-amber">the Fraser Valley.</span>
+        </h2>
+        <p class="text-off-white/75 font-body text-base leading-relaxed mb-6">
+          Our shop is in Deroche — right in the middle of the corridor. If you're anywhere from Maple Ridge to Hope, you're in range. Call before you drive out and Tyson will confirm he's got your fitting.
+        </p>
+        <a href="service-areas.html" class="inline-flex items-center gap-2 text-amber font-body font-medium text-sm tracking-wide hover:gap-3 transition-all duration-200 border-b border-amber/40 pb-1">
+          See Full Coverage Map
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+      </div>
+
+      <div class="reveal reveal-delay-1 lg:w-1/2">
+        <div class="flex flex-wrap gap-3">
+          <span class="px-4 py-2 bg-amber text-forge font-condensed font-bold uppercase text-sm tracking-wide">Deroche</span>
+          <span class="px-4 py-2 bg-steel border border-iron text-off-white font-body text-sm">Mission</span>
+          <span class="px-4 py-2 bg-steel border border-iron text-off-white font-body text-sm">Mission East</span>
+          <span class="px-4 py-2 bg-steel border border-iron text-off-white font-body text-sm">Agassiz</span>
+          <span class="px-4 py-2 bg-steel border border-iron text-off-white font-body text-sm">Harrison Hot Springs</span>
+          <span class="px-4 py-2 bg-steel border border-iron text-off-white font-body text-sm">Hope</span>
+          <span class="px-4 py-2 bg-steel border border-iron text-off-white font-body text-sm">Maple Ridge</span>
+          <span class="px-4 py-2 bg-steel border border-iron text-off-white font-body text-sm">Dewdney</span>
+          <span class="px-4 py-2 bg-steel border border-iron text-off-white font-body text-sm">Chilliwack</span>
+        </div>
+        <p class="text-warm-grey font-body text-sm mt-6 leading-relaxed">
+          <span class="text-amber font-medium">Hydraulic hose repair Fraser Valley</span> — serving loggers, farmers, excavator operators, gravel pit crews, and equipment operators across the corridor since day one.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SECTION: Final CTA | Layout: Full-width dark with amber text | Purpose: Last-chance conversion -->
+<section class="py-20 lg:py-28" style="background: linear-gradient(135deg, #1A1A18 0%, #222220 50%, #1A1A18 100%); border-top: 1px solid rgba(200,134,10,0.2); border-bottom: 1px solid rgba(200,134,10,0.2);">
+  <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+
+    <div class="reveal">
+      <div class="section-label mb-4">Don't Wait</div>
+      <h2 class="font-condensed font-black uppercase leading-none mb-4" style="font-size: clamp(40px, 6vw, 80px);">
+        Your Machine<br>
+        <span class="text-amber">Isn't Going to</span><br>
+        Fix Itself.
+      </h2>
+      <p class="text-off-white/70 font-body text-lg mb-10 max-w-lg mx-auto">Give Tyson a call. He's probably got the fitting. If not, he'll tell you straight up before you make the drive.</p>
+    </div>
+
+    <div class="reveal reveal-delay-1 flex flex-col sm:flex-row items-center justify-center gap-5">
+      <a href="tel:+16043029525"
+         class="flex items-center gap-3 bg-amber hover:bg-amber-light text-forge font-condensed font-bold text-2xl uppercase tracking-wide px-10 py-5 cta-pulse transition-colors duration-200 w-full sm:w-auto justify-center">
+        <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+        (604) 302-9525
+      </a>
+      <a href="contact.html"
+         class="flex items-center gap-2 border border-off-white/30 hover:border-amber text-off-white hover:text-amber font-condensed font-bold text-xl uppercase tracking-wide px-8 py-5 transition-all duration-200 w-full sm:w-auto justify-center">
+        Send a Message
+      </a>
+    </div>
+
+    <p class="text-warm-grey font-body text-sm mt-8">Mon–Fri 8am–5pm · After hours for emergencies · 41600 Dyke Rd, Deroche BC</p>
+
+  </div>
+</section>
+
+<!-- SECTION: Footer | Layout: 4-column | Purpose: Navigation + contact info + legal -->
+<footer class="bg-forge border-t border-iron">
+
+  <!-- Footer CTA Row -->
+  <div class="border-b border-iron py-5 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-condensed font-bold uppercase text-off-white text-lg tracking-wide">Need a hose made? Call Tyson.</p>
+      <a href="tel:+16043029525"
+         class="flex items-center gap-2 bg-amber hover:bg-amber-light text-forge font-condensed font-bold text-lg uppercase tracking-wide px-6 py-3 transition-colors duration-200 flex-shrink-0">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+        (604) 302-9525
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer Columns -->
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+      <!-- Brand -->
+      <div class="sm:col-span-2 lg:col-span-1">
+        <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png" alt="Terrastone" class="h-14 w-auto mb-4" style="filter: invert(1) opacity(0.85);">
+        <p class="text-warm-grey font-body text-sm leading-relaxed">Your 24/7 hydraulic hose & equipment repair shop — Fraser Valley, BC.</p>
+        <div class="mt-5 flex items-center gap-3">
+          <a href="https://www.facebook.com/Terrastonehydraulics/" target="_blank" rel="noopener" class="w-8 h-8 bg-steel border border-iron hover:border-amber flex items-center justify-center transition-colors duration-200" aria-label="Facebook">
+            <svg class="w-4 h-4 text-off-white/70" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h4 class="font-condensed font-bold uppercase text-off-white text-base tracking-widest mb-5">Services</h4>
+        <ul class="space-y-3">
+          <li><a href="services.html" class="text-warm-grey hover:text-amber font-body text-sm transition-colors duration-200">Hydraulic Hose Manufacturing</a></li>
+          <li><a href="services.html" class="text-warm-grey hover:text-amber font-body text-sm transition-colors duration-200">Farm Equipment Repairs</a></li>
+          <li><a href="services.html" class="text-warm-grey hover:text-amber font-body text-sm transition-colors duration-200">Klondike Oil Distribution</a></li>
+          <li><a href="services.html" class="text-warm-grey hover:text-amber font-body text-sm transition-colors duration-200">Millwright & Gravel Pit</a></li>
+          <li><a href="products.html" class="text-warm-grey hover:text-amber font-body text-sm transition-colors duration-200">Products We Carry</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="font-condensed font-bold uppercase text-off-white text-base tracking-widest mb-5">Quick Links</h4>
+        <ul class="space-y-3">
+          <li><a href="index.html" class="text-warm-grey hover:text-amber font-body text-sm transition-colors duration-200">Home</a></li>
+          <li><a href="about.html" class="text-warm-grey hover:text-amber font-body text-sm transition-colors duration-200">About Tyson</a></li>
+          <li><a href="service-areas.html" class="text-warm-grey hover:text-amber font-body text-sm transition-colors duration-200">Service Areas</a></li>
+          <li><a href="faq.html" class="text-warm-grey hover:text-amber font-body text-sm transition-colors duration-200">FAQ</a></li>
+          <li><a href="contact.html" class="text-warm-grey hover:text-amber font-body text-sm transition-colors duration-200">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="font-condensed font-bold uppercase text-off-white text-base tracking-widest mb-5">Contact</h4>
+        <ul class="space-y-3">
+          <li>
+            <a href="tel:+16043029525" class="flex items-center gap-2 text-amber hover:text-amber-light font-body font-medium text-sm transition-colors duration-200">
+              <svg class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+              (604) 302-9525
+            </a>
+          </li>
+          <li>
+            <a href="mailto:tyson@terrastoneltd.com" class="flex items-start gap-2 text-warm-grey hover:text-amber font-body text-sm transition-colors duration-200">
+              <svg class="w-4 h-4 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              tyson@terrastoneltd.com
+            </a>
+          </li>
+          <li>
+            <a href="https://maps.google.com/?q=41600+Dyke+Rd+Deroche+BC" target="_blank" rel="noopener" class="flex items-start gap-2 text-warm-grey hover:text-amber font-body text-sm transition-colors duration-200">
+              <svg class="w-4 h-4 flex-shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              41600 Dyke Rd<br>Deroche, BC V0M 1G0
+            </a>
+          </li>
+          <li class="text-warm-grey font-body text-sm">Mon–Fri: 8am – 5pm<br>Emergencies: 24/7</li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Copyright -->
+  <div class="border-t border-iron py-5 px-4 sm:px-6 lg:px-8">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p class="text-warm-grey font-body text-xs">© 2026 Terrastone Hydraulic Hose & Repair LTD · All Rights Reserved</p>
+      <div class="flex items-center gap-4">
+        <a href="#" class="text-warm-grey hover:text-amber font-body text-xs transition-colors duration-200">Privacy Policy</a>
+        <a href="#" class="text-warm-grey hover:text-amber font-body text-xs transition-colors duration-200">Terms of Use</a>
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+<!-- HL CUSTOM HTML: Mobile sticky CTA bar. Requires Custom HTML element in HL with the CSS below. -->
+<!-- SECTION: Mobile Sticky CTA | Layout: Fixed bottom bar, mobile only | Purpose: Always-visible call CTA on mobile -->
+<div class="fixed bottom-0 left-0 right-0 z-[9999] md:hidden">
+  <a href="tel:+16043029525"
+     class="flex items-center justify-center gap-3 w-full bg-amber text-forge font-condensed font-black text-xl uppercase tracking-wide"
+     style="height: 58px;">
+    <svg class="w-5 h-5 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+    Call Tyson Now — (604) 302-9525
+  </a>
+</div>
+
+<script>
+  // Header scroll effect
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    if (window.scrollY > 60) {
+      header.classList.add('header-solid');
+    } else {
+      header.classList.remove('header-solid');
+    }
+  });
+
+  // Mobile menu
+  const toggle = document.getElementById('menu-toggle');
+  const close = document.getElementById('menu-close');
+  const menu = document.getElementById('mobile-menu');
+  const bar1 = document.getElementById('bar1');
+  const bar2 = document.getElementById('bar2');
+  const bar3 = document.getElementById('bar3');
+
+  toggle.addEventListener('click', () => {
+    menu.classList.add('open');
+    document.body.style.overflow = 'hidden';
+  });
+  close.addEventListener('click', () => {
+    menu.classList.remove('open');
+    document.body.style.overflow = '';
+  });
+
+  // Scroll reveal with reliable failsafe
+  function initReveal() {
+    const elements = document.querySelectorAll('.reveal');
+
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+          }
+        });
+      }, { threshold: 0.08, rootMargin: '0px 0px -40px 0px' });
+      elements.forEach(el => observer.observe(el));
+    } else {
+      elements.forEach(el => el.classList.add('visible'));
+    }
+
+    // Failsafe: ensure everything is visible after 600ms no matter what
+    setTimeout(() => {
+      elements.forEach(el => el.classList.add('visible'));
+    }, 600);
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', initReveal);
+  } else {
+    initReveal();
+  }
+</script>
+
+</body>
+</html>

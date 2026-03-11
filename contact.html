@@ -1,0 +1,954 @@
+<!--
+=================================================================
+TERRASTONE — CONTACT
+Designer Handoff Notes
+=================================================================
+FINAL PLATFORM: CrewRM (HighLevel) Page Builder
+FONTS: Barlow Condensed (700, 800) · Barlow (600) · Inter (400, 500)
+       Google Fonts import in <head>
+COLOURS:
+  --bg-primary:         #1A1A18  (Forge Black — page bg)
+  --bg-secondary:       #222220  (Charcoal — alt sections)
+  --surface:            #2A2A27  (Dark Steel — cards / panels)
+  --border:             #3A3A36  (Iron — dividers)
+  --accent-amber:       #C8860A  (Terrastone Amber — CTAs, accents)
+  --accent-amber-light: #E8A020  (Hover amber)
+  --accent-sand:        #D4B483  (Sand — secondary highlights)
+  --text-primary:       #F0EDE8  (Off-White — headlines, body)
+  --text-muted:         #9A9590  (Warm Grey — captions, labels)
+  --emergency-red:      #C0392B  (Alert Red — emergency callout)
+SECTIONS ON THIS PAGE:
+  01 · Sticky Header
+  02 · Page Hero
+  03 · Contact Method Cards (Call / Email / Visit)
+  04 · Contact Form + Hours (2-col)
+  05 · Google Maps Embed
+  06 · Emergency Callout Box
+  07 · Footer
+  08 · Mobile Sticky CTA Bar
+CUSTOM HTML REQUIRED:
+  - Mobile Sticky CTA Bar (fixed bottom bar — Custom HTML block in HL)
+  - Google Maps embed (use HL Map element or Custom HTML iframe)
+FORMS:
+  - Contact form below — replace with native CrewRM/HL form in page builder.
+    Match field names: name, phone, email, message, submit.
+    Connect to Tyson's CRM pipeline in HL.
+SCHEMA: ContactPage + LocalBusiness JSON-LD in <head> — paste into HL Header Tracking Code
+=================================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- HL CUSTOM CODE: JSON-LD schema below → Page Settings > Header Tracking Code in HL. GA4 script also goes here. CSS goes in Custom CSS field (see <style> block below). -->
+
+  <!-- Primary Meta -->
+  <title>Contact Terrastone — (604) 302-9525 | Deroche BC</title>
+  <meta name="description" content="Call, text, or email Terrastone Hydraulic Hose & Repair. Shop at 41600 Dyke Rd, Deroche BC. Available 24/7 for emergencies across the Fraser Valley.">
+  <link rel="canonical" href="https://www.terrastoneltd.ca/contact">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Contact Terrastone — (604) 302-9525 | Deroche BC">
+  <meta property="og:description" content="Call, text, or email Terrastone Hydraulic Hose & Repair. Shop at 41600 Dyke Rd, Deroche BC. Available 24/7 for emergencies.">
+  <meta property="og:image" content="https://www.terrastoneltd.ca/reference/assets/og-image.jpg">
+  <meta property="og:url" content="https://www.terrastoneltd.ca/contact">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Contact Terrastone — (604) 302-9525 | Deroche BC">
+  <meta name="twitter:description" content="Call, text, or email Terrastone Hydraulic Hose & Repair in Deroche BC. 24/7 emergency hydraulic repair across the Fraser Valley.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- GA4 Placeholder — Rob will add Tracking ID -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script> -->
+
+  <!-- ContactPage + LocalBusiness Schema -->
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "name": "Contact Terrastone Hydraulic Hose & Repair",
+      "description": "Contact Terrastone Hydraulic Hose & Repair in Deroche, BC for hydraulic hose repair, farm equipment service, Klondike oil, and mobile hydraulic repair across the Fraser Valley.",
+      "url": "https://www.terrastoneltd.ca/contact",
+      "mainEntity": {
+        "@type": "LocalBusiness",
+        "name": "Terrastone Hydraulic Hose & Repair LTD",
+        "telephone": "+16043029525",
+        "email": "tyson@terrastoneltd.com",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "41600 Dyke Rd",
+          "addressLocality": "Deroche",
+          "addressRegion": "BC",
+          "postalCode": "V0M 1G0",
+          "addressCountry": "CA"
+        }
+      }
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Terrastone Hydraulic Hose & Repair LTD",
+      "description": "Custom hydraulic hose manufacturing and repair, hydraulic hoses for farm equipment, Klondike oil distribution, and mobile hydraulic repair services. Serving the Fraser Valley 24/7.",
+      "url": "https://www.terrastoneltd.ca",
+      "telephone": "+16043029525",
+      "email": "tyson@terrastoneltd.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "41600 Dyke Rd",
+        "addressLocality": "Deroche",
+        "addressRegion": "BC",
+        "postalCode": "V0M 1G0",
+        "addressCountry": "CA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 49.2167,
+        "longitude": -121.9833
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      ],
+      "areaServed": ["Mission","Deroche","Agassiz","Harrison Hot Springs","Hope","Maple Ridge","Chilliwack"],
+      "priceRange": "$$",
+      "sameAs": ["https://www.facebook.com/Terrastonehydraulics/", "https://www.instagram.com/terrastonehydraulic"]
+    }
+  ]
+  </script>
+
+  <!-- HL CUSTOM CSS: Copy the CSS inside this <style> block (everything between the tags,
+       not the tags themselves) into Page Settings > Custom CSS in HighLevel.
+       IMPORTANT: This is NOT the same as Header Tracking Code.
+         - Header Tracking Code = JSON-LD schema + GA4 script only
+         - Custom CSS field = all the CSS below
+       The designer can find Custom CSS at: HL Page Builder > Page Settings > Custom CSS -->
+  <style>
+    /* =====================================================
+       TERRASTONE DESIGN SYSTEM — Option F + Option D Colours
+       ===================================================== */
+    :root {
+      --bg-primary:         #1A1A18;
+      --bg-secondary:       #222220;
+      --surface:            #2A2A27;
+      --border:             #3A3A36;
+      --orange:             #C8860A;
+      --orange-light:       #E8A020;
+      --sand:               #D4B483;
+      --text-primary:       #F0EDE8;
+      --text-muted:         #9A9590;
+      --red:                #C0392B;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Inter', sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    /* ---- Typography ---- */
+    .font-condensed { font-family: 'Barlow Condensed', sans-serif; }
+    .font-barlow     { font-family: 'Barlow', sans-serif; }
+    h1, h2, h3 { font-family: 'Barlow Condensed', sans-serif; color: var(--text-primary); margin: 0; }
+
+    /* ---- Header ---- */
+    .site-header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(26,26,24,0.97);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-link {
+      font-family: 'Barlow', sans-serif;
+      font-weight: 600; font-size: 13px; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--text-muted);
+      text-decoration: none; padding: 6px 2px; transition: color 0.25s;
+    }
+    .nav-link:hover, .nav-link.active { color: var(--orange); }
+    .header-phone {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 17px; letter-spacing: 0.02em;
+      color: var(--orange); text-decoration: none;
+      padding: 9px 22px; border: 1.5px solid var(--orange);
+      border-radius: 4px; transition: all 0.25s; white-space: nowrap;
+    }
+    .header-phone:hover { background: var(--orange); color: #000; }
+    .hamburger { background: none; border: none; cursor: pointer; padding: 6px; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--text-primary); margin: 5px 0; transition: all 0.3s; }
+    .mobile-menu {
+      display: none; position: fixed; inset: 0; z-index: 200;
+      background: var(--bg-primary); padding: 32px 24px;
+      flex-direction: column; gap: 8px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu .nav-link { font-size: 20px; padding: 12px 0; border-bottom: 1px solid var(--border); }
+    .mobile-menu-close { position: absolute; top: 20px; right: 24px; background: none; border: none; color: var(--text-primary); font-size: 28px; cursor: pointer; }
+    .mobile-menu-phone { margin-top: 16px; font-family: 'Barlow Condensed', sans-serif; font-weight: 700; font-size: 22px; color: var(--orange); text-decoration: none; display: block; padding: 14px 0; }
+
+    /* ---- Page Hero ---- */
+    .page-hero {
+      background-color: var(--bg-primary);
+      border-bottom: 1px solid var(--border);
+      padding: 72px 0 64px;
+    }
+    .page-hero-label {
+      font-family: 'Barlow', sans-serif; font-weight: 600;
+      font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--orange); margin-bottom: 18px;
+    }
+    .page-hero h1 {
+      font-size: clamp(44px, 7vw, 88px);
+      font-weight: 800; text-transform: uppercase;
+      line-height: 0.92; letter-spacing: -0.01em;
+    }
+    .page-hero-sub {
+      font-family: 'Inter', sans-serif;
+      font-size: 18px; color: var(--text-muted); line-height: 1.6;
+      max-width: 600px; margin-top: 20px;
+    }
+
+    /* ---- Contact Method Cards ---- */
+    .contact-methods-section {
+      background-color: var(--bg-secondary);
+      padding: 80px 0;
+    }
+    .method-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 6px; padding: 40px 36px;
+      transition: all 0.35s cubic-bezier(0.4,0,0.2,1);
+      display: flex; flex-direction: column; gap: 16px;
+      height: 100%;
+    }
+    .method-card:hover {
+      border-color: var(--orange);
+      transform: translateY(-4px);
+      box-shadow: 0 20px 40px rgba(200,134,10,0.1);
+    }
+    .method-icon {
+      width: 52px; height: 52px;
+      background: rgba(200,134,10,0.12);
+      border: 1px solid rgba(200,134,10,0.3);
+      border-radius: 6px;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .method-icon svg { width: 24px; height: 24px; stroke: var(--orange); }
+    .method-label {
+      font-family: 'Barlow', sans-serif; font-weight: 600;
+      font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .method-primary {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: clamp(26px, 3.5vw, 36px);
+      color: var(--orange); text-decoration: none; line-height: 1.1;
+      transition: color 0.2s;
+    }
+    .method-primary:hover { color: var(--orange-light); }
+    .method-secondary {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 20px;
+      color: var(--text-primary); text-decoration: none;
+      transition: color 0.2s; line-height: 1.3;
+    }
+    .method-secondary:hover { color: var(--orange); }
+    .method-note {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px; color: var(--text-muted); line-height: 1.5;
+    }
+
+    /* ---- Form + Hours Section ---- */
+    .form-section {
+      background-color: var(--bg-primary);
+      padding: 80px 0;
+    }
+    .section-eyebrow {
+      font-family: 'Barlow', sans-serif; font-weight: 600;
+      font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--orange); margin-bottom: 14px;
+    }
+    .section-h2 {
+      font-size: clamp(32px, 4vw, 52px);
+      font-weight: 800; text-transform: uppercase; line-height: 0.95;
+    }
+
+    /* Form Styles */
+    .form-field {
+      display: flex; flex-direction: column; gap: 7px;
+    }
+    .form-label {
+      font-family: 'Barlow', sans-serif; font-weight: 600;
+      font-size: 12px; letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--text-muted);
+    }
+    .form-input {
+      width: 100%;
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: 4px; padding: 14px 16px;
+      font-family: 'Inter', sans-serif; font-size: 16px;
+      color: var(--text-primary);
+      transition: border-color 0.25s, box-shadow 0.25s;
+      outline: none;
+    }
+    .form-input:focus {
+      border-color: var(--orange);
+      box-shadow: 0 0 0 3px rgba(200,134,10,0.12);
+    }
+    .form-input::placeholder { color: var(--text-muted); opacity: 0.6; }
+    textarea.form-input { resize: vertical; min-height: 120px; }
+
+    .form-submit {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 20px; letter-spacing: 0.04em;
+      text-transform: uppercase; color: #000;
+      background: var(--orange); border: none; cursor: pointer;
+      padding: 16px 40px; border-radius: 4px; width: 100%;
+      transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+    }
+    .form-submit:hover { background: var(--orange-light); transform: translateY(-2px); }
+
+    /* Hours Table */
+    .hours-table { width: 100%; border-collapse: collapse; }
+    .hours-table tr { border-bottom: 1px solid var(--border); }
+    .hours-table tr:last-child { border-bottom: none; }
+    .hours-table td {
+      font-family: 'Inter', sans-serif; font-size: 15px;
+      padding: 12px 0; vertical-align: top;
+    }
+    .hours-table td:first-child { color: var(--text-muted); width: 55%; }
+    .hours-table td:last-child { color: var(--text-primary); font-weight: 500; }
+    .hours-highlight { color: var(--orange) !important; font-weight: 700 !important; }
+
+    /* ---- Map Section ---- */
+    .map-section {
+      background-color: var(--bg-secondary);
+      padding: 0;
+    }
+    .map-container {
+      width: 100%; height: 400px;
+      background: var(--surface);
+      display: flex; align-items: center; justify-content: center;
+      position: relative; overflow: hidden;
+    }
+    /* HL CUSTOM HTML: Replace this placeholder with an HL Map element or an iframe embed. */
+    /* Embed code: <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!... " width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe> */
+
+    /* ---- Emergency Callout ---- */
+    .emergency-section {
+      background-color: var(--bg-primary);
+      padding: 72px 0;
+    }
+    .emergency-box {
+      border: 2px solid var(--orange);
+      border-radius: 6px; padding: 48px 48px;
+      display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: 28px;
+    }
+    .emergency-label {
+      font-family: 'Barlow', sans-serif; font-weight: 600;
+      font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--orange); margin-bottom: 10px;
+    }
+    .emergency-box h2 {
+      font-size: clamp(28px, 4vw, 44px);
+      font-weight: 800; text-transform: uppercase; line-height: 1;
+    }
+    .emergency-box p {
+      font-family: 'Inter', sans-serif;
+      font-size: 17px; color: var(--text-muted);
+      line-height: 1.6; margin-top: 10px; max-width: 480px;
+    }
+    .emergency-btn {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 20px; letter-spacing: 0.04em;
+      text-transform: uppercase; color: #000;
+      background: var(--orange); text-decoration: none;
+      padding: 18px 40px; border-radius: 4px; white-space: nowrap;
+      transition: all 0.3s; display: inline-block;
+    }
+    .emergency-btn:hover { background: var(--orange-light); transform: translateY(-2px); }
+
+    /* ---- Footer ---- */
+    .site-footer {
+      background-color: var(--bg-primary);
+      border-top: 1px solid var(--border);
+      padding: 64px 0 40px;
+    }
+    .footer-cta-row {
+      border: 1.5px solid var(--orange); border-radius: 6px;
+      padding: 36px 40px; display: flex; align-items: center;
+      justify-content: space-between; flex-wrap: wrap; gap: 20px;
+      margin-bottom: 56px;
+    }
+    .footer-cta-text {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800; font-size: clamp(26px, 3vw, 36px);
+      text-transform: uppercase; color: var(--text-primary); line-height: 1;
+    }
+    .footer-cta-text span { color: var(--orange); }
+    .footer-cta-btn {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 18px; letter-spacing: 0.04em;
+      text-transform: uppercase; color: #000;
+      background: var(--orange); text-decoration: none;
+      padding: 14px 32px; border-radius: 4px;
+      transition: all 0.3s; white-space: nowrap;
+    }
+    .footer-cta-btn:hover { background: var(--orange-light); }
+    .ft-heading {
+      font-family: 'Barlow', sans-serif; font-weight: 600;
+      font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--text-muted); margin-bottom: 16px;
+    }
+    .ft-link {
+      font-family: 'Inter', sans-serif; font-size: 14px;
+      color: var(--text-muted); text-decoration: none;
+      display: block; padding: 4px 0; transition: color 0.2s;
+    }
+    .ft-link:hover { color: var(--orange); }
+    .footer-logo-text { font-family: 'Barlow Condensed', sans-serif; font-weight: 800; font-size: 22px; text-transform: uppercase; line-height: 1.1; }
+    .footer-logo-text span { color: var(--orange); }
+    .footer-tagline { font-family: 'Inter', sans-serif; font-size: 13px; color: var(--text-muted); margin-top: 10px; line-height: 1.5; }
+    .footer-divider { border-color: var(--border); margin: 40px 0 28px; }
+    .footer-bottom { font-family: 'Inter', sans-serif; font-size: 13px; color: var(--text-muted); }
+    .social-icon { width: 36px; height: 36px; border: 1px solid var(--border); border-radius: 4px; display: flex; align-items: center; justify-content: center; transition: all 0.25s; }
+    .social-icon:hover { border-color: var(--orange); }
+    .social-icon svg { width: 16px; height: 16px; fill: var(--text-muted); transition: fill 0.25s; }
+    .social-icon:hover svg { fill: var(--orange); }
+
+    /* ---- Mobile Sticky Bar ---- */
+    /* HL CUSTOM HTML: Custom HTML block in HL with the CSS below. */
+    .sticky-mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: var(--orange); z-index: 9999;
+      height: 58px; display: flex; align-items: center; justify-content: center;
+    }
+    .sticky-mobile-bar a {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 18px; letter-spacing: 0.06em;
+      text-transform: uppercase; color: #000;
+      text-decoration: none; width: 100%; text-align: center;
+    }
+    @media (min-width: 768px) { .sticky-mobile-bar { display: none; } }
+    body { padding-bottom: 58px; }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+
+    /* ---- Scroll Reveal ---- */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.8s cubic-bezier(0.4,0,0.2,1), transform 0.8s cubic-bezier(0.4,0,0.2,1); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .r1 { transition-delay: 0.05s; }
+    .r2 { transition-delay: 0.12s; }
+    .r3 { transition-delay: 0.19s; }
+    .r4 { transition-delay: 0.26s; }
+
+    /* ---- Util ---- */
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    @media (min-width: 768px) { .container { padding: 0 40px; } }
+    @media (min-width: 1280px) { .container { padding: 0 48px; } }
+  </style>
+</head>
+<body>
+
+<!-- =====================================================
+     SECTION: Sticky Header
+     HL NAV: Rebuild as native HL navigation element. Sticky. Phone CTA in header.
+     ===================================================== -->
+<header class="site-header">
+  <div class="container">
+    <div style="display:flex; align-items:center; justify-content:space-between; height:72px;">
+      <a href="index.html" style="text-decoration:none; flex-shrink:0;">
+        <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png"
+             alt="Terrastone Hydraulic Hose &amp; Repair"
+             class="h-9 w-auto">
+      </a>
+      <nav style="gap:28px;" class="hidden md:flex items-center">
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="service-areas.html" class="nav-link">Service Areas</a>
+        <a href="faq.html" class="nav-link">FAQ</a>
+        <a href="klondike-oil.html" class="nav-link">Klondike Oil</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <a href="tel:+16043029525" class="header-phone hidden md:inline-block">(604) 302-9525</a>
+      <button class="hamburger md:hidden" onclick="openMenu()" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu Overlay -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation">
+  <button class="mobile-menu-close" onclick="closeMenu()" aria-label="Close navigation">&#x2715;</button>
+  <a href="services.html" class="nav-link" onclick="closeMenu()">Services</a>
+  <a href="products.html" class="nav-link" onclick="closeMenu()">Products</a>
+  <a href="about.html" class="nav-link" onclick="closeMenu()">About</a>
+  <a href="service-areas.html" class="nav-link" onclick="closeMenu()">Service Areas</a>
+  <a href="faq.html" class="nav-link" onclick="closeMenu()">FAQ</a>
+  <a href="klondike-oil.html" class="nav-link" onclick="closeMenu()">Klondike Oil</a>
+  <a href="contact.html" class="nav-link active" onclick="closeMenu()">Contact</a>
+  <a href="tel:+16043029525" class="mobile-menu-phone">📞 (604) 302-9525</a>
+</div>
+
+
+<!-- =====================================================
+     SECTION: Page Hero
+     Layout: Full-width left-aligned, dark bg
+     Purpose: Page title and contact page framing
+     ===================================================== -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-label">Get in Touch</div>
+    <h1>
+      Every Way That<br>
+      <span style="color: var(--orange);">Works for You.</span>
+    </h1>
+    <p class="page-hero-sub">
+      Phone call is fastest. Email works too. And if you're nearby, the shop is open Monday to Friday, 8am to 5pm. For emergencies, call anytime.
+    </p>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     SECTION: Contact Method Cards
+     Layout: 3-column cards — Call / Email / Visit
+     Purpose: Three clear contact paths, tap-friendly
+     ===================================================== -->
+<section class="contact-methods-section" id="contact-methods">
+  <div class="container">
+
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap:24px;">
+
+      <!-- Card 1: Call or Text -->
+      <div class="method-card reveal r1">
+        <div class="method-icon" aria-hidden="true">
+          <!-- Phone icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 11.5a19.79 19.79 0 01-3.07-8.67A2 2 0 012 .84h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 8.09a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 15.2v1.72z"/>
+          </svg>
+        </div>
+        <div>
+          <div class="method-label">Fastest Way</div>
+          <div style="margin-top: 8px;">
+            <a href="tel:+16043029525" class="method-primary">(604) 302-9525</a>
+          </div>
+        </div>
+        <p class="method-note">
+          Call or text anytime. For emergencies after hours, this is the number to use. If we miss you, leave a message and we'll call back fast.
+        </p>
+        <a href="tel:+16043029525" style="display:inline-block; font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:17px; letter-spacing:0.04em; text-transform:uppercase; color:#000; background:var(--orange); text-decoration:none; padding:12px 28px; border-radius:4px; transition:all 0.3s; margin-top:auto;" onmouseenter="this.style.background='var(--orange-light)'" onmouseleave="this.style.background='var(--orange)'">
+          Call Now
+        </a>
+      </div>
+
+      <!-- Card 2: Send a Message / Form -->
+      <div class="method-card reveal r2">
+        <div class="method-icon" aria-hidden="true">
+          <!-- Message/form icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+            <polyline points="22,6 12,13 2,6"/>
+          </svg>
+        </div>
+        <div>
+          <div class="method-label">For Quotes &amp; Non-Urgent Requests</div>
+          <div style="margin-top: 8px;">
+            <span class="method-secondary">Use the form below</span>
+          </div>
+        </div>
+        <p class="method-note">
+          Fill in the form on this page and we'll get back to you. Best for quotes, questions, or anything that doesn't need an immediate answer.
+        </p>
+        <a href="#contact-form" style="display:inline-block; font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:17px; letter-spacing:0.04em; text-transform:uppercase; color:var(--orange); background:transparent; border:1.5px solid var(--orange); text-decoration:none; padding:11px 28px; border-radius:4px; transition:all 0.3s; margin-top:auto;" onmouseenter="this.style.background='rgba(200,134,10,0.08)'" onmouseleave="this.style.background='transparent'">
+          Send a Message
+        </a>
+      </div>
+
+      <!-- Card 3: Visit the Shop -->
+      <div class="method-card reveal r3">
+        <div class="method-icon" aria-hidden="true">
+          <!-- Map pin icon -->
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/>
+            <circle cx="12" cy="10" r="3"/>
+          </svg>
+        </div>
+        <div>
+          <div class="method-label">Visit the Shop</div>
+          <div style="margin-top: 8px;">
+            <a href="https://maps.google.com/?q=41600+Dyke+Rd+Deroche+BC" target="_blank" rel="noopener noreferrer" class="method-secondary">
+              41600 Dyke Rd<br>Deroche, BC V0M 1G0
+            </a>
+          </div>
+        </div>
+        <p class="method-note">
+          Mon–Fri, 8am–5pm. Walk-ins welcome. Need parts or a hose outside those hours? Call ahead and Tyson will open up.
+        </p>
+        <a href="https://maps.google.com/?q=41600+Dyke+Rd+Deroche+BC" target="_blank" rel="noopener noreferrer" style="display:inline-block; font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:17px; letter-spacing:0.04em; text-transform:uppercase; color:var(--text-primary); background:transparent; border:1.5px solid var(--border); text-decoration:none; padding:11px 28px; border-radius:4px; transition:all 0.3s; margin-top:auto;" onmouseenter="this.style.borderColor='var(--orange)'; this.style.color='var(--orange)'" onmouseleave="this.style.borderColor='var(--border)'; this.style.color='var(--text-primary)'">
+          Get Directions →
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     SECTION: Contact Form + Hours
+     Layout: 2-col — form left, hours right
+     HL FORM: Replace the HTML form below with a native CrewRM form.
+              Match field names exactly: name, phone, email, message.
+     ===================================================== -->
+<section class="form-section" id="contact-form">
+  <div class="container">
+    <div style="display:grid; grid-template-columns: 1fr; gap:64px;" class="lg-grid-2col">
+
+      <!-- LEFT: Contact Form -->
+      <div class="reveal">
+        <div class="section-eyebrow">Send a Message</div>
+        <h2 class="section-h2" style="margin-bottom: 32px;">
+          Not in a Rush?<br>
+          <span style="color: var(--orange);">Drop Us a Line.</span>
+        </h2>
+
+        <!-- HL FORM: Replace this with a native CrewRM form in the page builder. Match field names exactly. -->
+        <!-- ASSUMPTION: Form action points to thankyou.html for prototype. Rob will connect to CrewRM native form at deployment. -->
+        <form action="thankyou.html" method="get" style="display:flex; flex-direction:column; gap:20px;">
+
+          <div style="display:grid; grid-template-columns: 1fr 1fr; gap:16px;" class="form-grid-2col">
+            <div class="form-field">
+              <label class="form-label" for="contact-name">Your Name</label>
+              <input class="form-input" type="text" id="contact-name" name="name" placeholder="John Smith" required autocomplete="name">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="contact-phone">Phone Number</label>
+              <input class="form-input" type="tel" id="contact-phone" name="phone" placeholder="(604) 555-0100" autocomplete="tel">
+            </div>
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="contact-email">Email Address</label>
+            <input class="form-input" type="email" id="contact-email" name="email" placeholder="you@example.com" required autocomplete="email">
+          </div>
+
+          <div class="form-field">
+            <label class="form-label" for="contact-message">What Do You Need?</label>
+            <textarea class="form-input" id="contact-message" name="message" placeholder="Describe your equipment, the hose that's blown, or what service you're looking for. The more detail the better." rows="5"></textarea>
+          </div>
+
+          <!-- ASSUMPTION: Form action set to mailto: for prototype. Rob will connect to HL/CrewRM form handler at deployment. -->
+          <button type="submit" class="form-submit">
+            Send Message
+          </button>
+
+          <p style="font-family:'Inter',sans-serif; font-size:13px; color:var(--text-muted); text-align:center; margin-top:-4px;">
+            Or skip the form. <a href="tel:+16043029525" style="color:var(--orange); text-decoration:none;">Call (604) 302-9525</a> for a faster answer.
+          </p>
+        </form>
+      </div>
+
+      <!-- RIGHT: Hours + Quick Info -->
+      <div class="reveal r2">
+        <div class="section-eyebrow">Business Hours</div>
+        <h2 class="section-h2" style="margin-bottom: 32px;">
+          When We're<br>
+          <span style="color: var(--orange);">Open.</span>
+        </h2>
+
+        <table class="hours-table" style="margin-bottom: 16px;" aria-label="Terrastone business hours">
+          <tbody>
+            <tr>
+              <td>Monday – Friday</td>
+              <td>8:00 AM – 5:00 PM</td>
+            </tr>
+            <tr>
+              <td class="hours-highlight">Emergency Service</td>
+              <td class="hours-highlight"><a href="tel:+16043029525" style="color:var(--orange); text-decoration:none;">24/7 — (604) 302-9525</a></td>
+            </tr>
+          </tbody>
+        </table>
+        <p style="font-family:'Inter',sans-serif; font-size:13px; color:var(--text-muted); margin-bottom: 40px; line-height:1.6;">
+          Walk-in hours are Monday to Friday, 8am to 5pm. For emergencies outside those hours — blown hose, equipment down — call Tyson anytime. He picks up.
+        </p>
+
+        <!-- Quick Info Block -->
+        <div style="background:var(--surface); border:1.5px solid var(--border); border-radius:6px; padding:28px 28px; display:flex; flex-direction:column; gap:18px;">
+          <div class="section-eyebrow" style="margin-bottom: 0;">Quick Info</div>
+
+          <div style="display:flex; gap:14px; align-items:flex-start;">
+            <div style="width:8px; height:8px; background:var(--orange); border-radius:50%; margin-top:7px; flex-shrink:0;"></div>
+            <div>
+              <div style="font-family:'Barlow',sans-serif; font-weight:600; font-size:13px; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:3px;">Address</div>
+              <a href="https://maps.google.com/?q=41600+Dyke+Rd+Deroche+BC" target="_blank" rel="noopener noreferrer" style="font-family:'Inter',sans-serif; font-size:15px; color:var(--text-primary); text-decoration:none;">
+                41600 Dyke Rd, Deroche, BC V0M 1G0
+              </a>
+            </div>
+          </div>
+
+          <div style="display:flex; gap:14px; align-items:flex-start;">
+            <div style="width:8px; height:8px; background:var(--orange); border-radius:50%; margin-top:7px; flex-shrink:0;"></div>
+            <div>
+              <div style="font-family:'Barlow',sans-serif; font-weight:600; font-size:13px; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:3px;">Phone / Text</div>
+              <a href="tel:+16043029525" style="font-family:'Inter',sans-serif; font-size:15px; color:var(--orange); text-decoration:none; font-weight:500;">
+                (604) 302-9525
+              </a>
+            </div>
+          </div>
+
+          <div style="display:flex; gap:14px; align-items:flex-start;">
+            <div style="width:8px; height:8px; background:var(--orange); border-radius:50%; margin-top:7px; flex-shrink:0;"></div>
+            <div>
+              <div style="font-family:'Barlow',sans-serif; font-weight:600; font-size:13px; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:3px;">Message</div>
+              <a href="#contact-form" style="font-family:'Inter',sans-serif; font-size:15px; color:var(--orange); text-decoration:none;">
+                Use the form below
+              </a>
+            </div>
+          </div>
+
+          <div style="display:flex; gap:14px; align-items:flex-start;">
+            <div style="width:8px; height:8px; background:var(--orange); border-radius:50%; margin-top:7px; flex-shrink:0;"></div>
+            <div>
+              <div style="font-family:'Barlow',sans-serif; font-weight:600; font-size:13px; color:var(--text-muted); text-transform:uppercase; letter-spacing:0.1em; margin-bottom:3px;">Follow</div>
+              <a href="https://www.facebook.com/Terrastonehydraulics/" target="_blank" rel="noopener noreferrer" style="font-family:'Inter',sans-serif; font-size:15px; color:var(--orange); text-decoration:none;">
+                Facebook: @TerrastoneHydraulics
+              </a>
+              <br>
+              <a href="https://www.instagram.com/terrastonehydraulic" target="_blank" rel="noopener noreferrer" style="font-family:'Inter',sans-serif; font-size:15px; color:var(--orange); text-decoration:none;">
+                Instagram: @terrastonehydraulic
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<style>
+  /* Responsive overrides for form grid */
+  @media (min-width: 1024px) {
+    .lg-grid-2col { grid-template-columns: 1fr 1fr !important; }
+  }
+  @media (max-width: 640px) {
+    .form-grid-2col { grid-template-columns: 1fr !important; }
+  }
+</style>
+
+
+<!-- =====================================================
+     SECTION: Google Maps Embed
+     HL CUSTOM HTML: Use HL Map element or paste iframe here.
+     Embed: https://www.google.com/maps/embed?pb=[DEROCHE-BC-EMBED-CODE]
+     Address: 41600 Dyke Rd, Deroche, BC V0M 1G0
+     ===================================================== -->
+<section class="map-section" id="map" aria-label="Map showing Terrastone shop location in Deroche BC">
+  <!-- ***** IMAGE NEEDED: Google Maps embed for 41600 Dyke Rd, Deroche, BC
+       HL: Use the HL Map element, or paste a Google Maps iframe:
+       <iframe src="https://www.google.com/maps/embed?pb=..." width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+       To get the embed code: go to Google Maps → search "41600 Dyke Rd Deroche BC" → Share → Embed a map → Copy HTML
+       ***** -->
+  <div class="map-container">
+    <!-- Map placeholder -->
+    <div style="text-align:center;">
+      <div style="font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:20px; color:var(--text-muted); margin-bottom:8px;">Map Placeholder</div>
+      <div style="font-family:'Inter',sans-serif; font-size:14px; color:var(--text-muted); margin-bottom:16px;">41600 Dyke Rd, Deroche, BC V0M 1G0</div>
+      <a href="https://maps.google.com/?q=41600+Dyke+Rd+Deroche+BC" target="_blank" rel="noopener noreferrer"
+         style="font-family:'Barlow Condensed',sans-serif; font-weight:700; font-size:16px; letter-spacing:0.04em; text-transform:uppercase; color:#000; background:var(--orange); text-decoration:none; padding:12px 28px; border-radius:4px; display:inline-block;">
+        Open in Google Maps →
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     SECTION: Emergency Callout Box
+     Layout: Full-width amber-bordered panel
+     Purpose: After-hours emergency reassurance + call CTA
+     ===================================================== -->
+<section class="emergency-section" id="emergency">
+  <div class="container">
+    <div class="emergency-box reveal">
+      <div>
+        <div class="emergency-label">⚠ Emergency Hydraulic Failures</div>
+        <h2>
+          Machine Down<br>
+          <span style="color: var(--orange);">After Hours?</span>
+        </h2>
+        <p>
+          For emergency hydraulic failures outside business hours, call <a href="tel:+16043029525" style="color:var(--orange); text-decoration:none;">(604) 302-9525</a>. We'll do our best to get back to you as fast as possible. Text works too if you can't talk.
+        </p>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:14px; align-items:flex-start;">
+        <a href="tel:+16043029525" class="emergency-btn">
+          📞 Call Now, 24/7
+        </a>
+        <span style="font-family:'Inter',sans-serif; font-size:13px; color:var(--text-muted); text-align:center; width:100%;">
+          Or text the same number
+        </span>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     SECTION: Footer
+     ===================================================== -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-cta-row">
+      <div class="footer-cta-text">
+        Need a hose made? <span>Call Terrastone.</span>
+      </div>
+      <a href="tel:+16043029525" class="footer-cta-btn">
+        📞 (604) 302-9525
+      </a>
+    </div>
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap:40px;">
+      <div>
+        <a href="index.html" style="text-decoration:none;">
+          <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png"
+               alt="Terrastone Hydraulic Hose &amp; Repair"
+               class="h-11 w-auto">
+        </a>
+        <p class="footer-tagline">Your 24/7 Hydraulic &amp; Equipment Repair Shop, Fraser Valley, BC</p>
+        <div style="display:flex; gap:8px; margin-top:18px;">
+          <a href="https://www.facebook.com/Terrastonehydraulics/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Terrastone on Facebook">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/terrastonehydraulic" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Terrastone on Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+        </div>
+      </div>
+      <div>
+        <div class="ft-heading">Services</div>
+        <ul style="list-style:none; margin:0; padding:0;">
+          <li><a href="services.html#hydraulic" class="ft-link">Hydraulic Hose Repair</a></li>
+          <li><a href="services.html#farm" class="ft-link">Farm Equipment Repairs</a></li>
+          <li><a href="services.html#oil" class="ft-link">Klondike Oil Sales</a></li>
+          <li><a href="services.html#mobile" class="ft-link">Mobile Hydraulic Repair</a></li>
+          <li><a href="klondike-oil.html" class="ft-link" style="color: #C8860A;">Klondike Oil →</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-heading">Quick Links</div>
+        <ul style="list-style:none; margin:0; padding:0;">
+          <li><a href="index.html" class="ft-link">Home</a></li>
+          <li><a href="about.html" class="ft-link">About</a></li>
+          <li><a href="service-areas.html" class="ft-link">Service Areas</a></li>
+          <li><a href="products.html" class="ft-link">Products</a></li>
+          <li><a href="faq.html" class="ft-link">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="ft-heading">Contact</div>
+        <ul style="list-style:none; margin:0; padding:0;">
+          <li><a href="tel:+16043029525" class="ft-link">(604) 302-9525</a></li>
+          <li><a href="#contact-form" class="ft-link">Send a Message</a></li>
+          <li>
+            <a href="https://maps.google.com/?q=41600+Dyke+Rd+Deroche+BC" target="_blank" rel="noopener noreferrer" class="ft-link">
+              41600 Dyke Rd<br>Deroche, BC V0M 1G0
+            </a>
+          </li>
+          <li style="margin-top:8px;">
+            <a href="https://maps.google.com/?q=41600+Dyke+Rd+Deroche+BC" target="_blank" rel="noopener noreferrer" class="ft-link" style="color:var(--orange);">
+              Get Directions →
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <hr class="footer-divider">
+    <div class="footer-bottom" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+      <span>© 2026 Terrastone Hydraulic Hose &amp; Repair LTD. All Rights Reserved.</span>
+      <div style="display:flex; gap:20px;">
+        <a href="privacy-policy.html" class="ft-link" style="display:inline; padding:0;">Privacy Policy</a>
+        <span style="color: #7A7A74; font-size: 12px; margin: 0 4px;">·</span>
+        <a href="terms.html" class="ft-link" style="display:inline; padding:0;">Terms of Use</a>
+        <span style="color: #7A7A74; font-size: 12px; margin: 0 4px;">·</span>
+        <a href="disclaimer.html" class="ft-link" style="display:inline; padding:0;">Disclaimer</a>
+        <span style="color: #7A7A74; font-size: 12px; margin: 0 4px;">·</span>
+        <a href="cookie-policy.html" class="ft-link" style="display:inline; padding:0;">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<!--
+  HL CUSTOM HTML: Mobile Sticky CTA Bar
+  =======================================
+  In HighLevel page builder:
+  1. Add a "Custom HTML" element at the very bottom of EVERY page (after the footer section).
+  2. Paste the full HTML block below (the <div> and everything inside it).
+  3. This bar uses the .sticky-mobile-bar CSS class defined in the Custom CSS field above.
+     The CSS handles position: fixed; bottom: 0; z-index: 9999; background: #C8860A; height: 58px.
+  4. Must be added to ALL 7 pages — it's the most important mobile element on the site.
+  5. Hidden on desktop via md:hidden (display:none above 768px) — visible on mobile only.
+
+  Copy from <div> to </div> below:
+-->
+<!-- SECTION: Mobile Sticky CTA | Layout: Fixed bottom | Purpose: Always-visible tap-to-call -->
+<div class="sticky-mobile-bar md:hidden" role="complementary" aria-label="Quick call button">
+  <a href="tel:+16043029525">
+    📞 Call Terrastone Now: (604) 302-9525
+  </a>
+</div>
+
+
+<!-- Scripts -->
+<script>
+  // Mobile Menu
+  function openMenu()  { document.getElementById('mobileMenu').classList.add('open');    document.body.style.overflow = 'hidden'; }
+  function closeMenu() { document.getElementById('mobileMenu').classList.remove('open'); document.body.style.overflow = ''; }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+
+  // Scroll Reveals
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+</script>
+
+</body>
+</html>

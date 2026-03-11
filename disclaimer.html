@@ -1,0 +1,668 @@
+<!--
+=================================================================
+TERRASTONE — DISCLAIMER
+Designer Handoff Notes
+=================================================================
+FINAL PLATFORM: CrewRM (HighLevel) Page Builder
+FONTS: Barlow Condensed 700, 800 | Inter 400, 500
+COLOURS:
+  Near-Black: #1A1A18  (bg — dominant)
+  Surface:    #222220
+  Border:     #3A3A36
+  Hot Orange: #C8860A  (all accents)
+  Text:       #FFFFFF
+  Muted:      #7A7A74
+GOVERNING LAW: Province of British Columbia, Canada
+SECTIONS ON THIS PAGE:
+  01. Header (sticky)
+  02. Page Hero — title + effective date
+  03. Legal Content — disclaimer sections
+  04. Questions CTA
+  05. Footer
+CUSTOM HTML REQUIRED: Mobile sticky CTA bar
+FORMS: None
+SCHEMA: None (legal page — noindex)
+NOTE: No active nav link — this is not a primary site page.
+      Designer: set no-index in HL page settings.
+=================================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow">
+
+  <title>Disclaimer | Terrastone Hydraulic Hose & Repair LTD</title>
+  <meta name="description" content="Disclaimer for Terrastone Hydraulic Hose & Repair LTD. Information on this site is general in nature. Parts availability, pricing, and service area subject to confirmation.">
+  <link rel="canonical" href="https://www.terrastoneltd.ca/disclaimer">
+
+  <!-- GA4 Placeholder -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'raw':     '#1A1A18',
+            'raw2':    '#222220',
+            'raw3':    '#2A2A27',
+            'rawbord': '#3A3A36',
+            'orange':  '#C8860A',
+            'off':     '#FFFFFF',
+            'dim':     '#7A7A74',
+          },
+          fontFamily: {
+            'condensed': ['"Barlow Condensed"', 'sans-serif'],
+            'body':      ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root {
+      --raw:    #1A1A18;
+      --raw2:   #222220;
+      --raw3:   #2A2A27;
+      --bord:   #3A3A36;
+      --orange: #C8860A;
+      --white:  #FFFFFF;
+      --dim:    #7A7A74;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+
+    body {
+      background: var(--raw);
+      color: var(--white);
+      font-family: 'Inter', sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* Sticky header */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: var(--raw);
+      border-bottom: 1px solid var(--bord);
+    }
+
+    /* Nav */
+    .nav-link {
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      font-size: 13px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--dim);
+      text-decoration: none;
+      transition: color 0.15s;
+    }
+    .nav-link:hover { color: var(--white); }
+    .nav-link.active { color: var(--orange); }
+
+    /* Mobile menu */
+    #mob-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: var(--raw);
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+    }
+    #mob-menu.open { display: flex; }
+    .mob-link {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: 42px;
+      text-transform: uppercase;
+      color: var(--white);
+      text-decoration: none;
+    }
+    .mob-link:hover { color: var(--orange); }
+
+    /* Footer links */
+    .ft-link { color: var(--dim); text-decoration: none; font-size: 14px; transition: color 0.15s; }
+    .ft-link:hover { color: var(--white); }
+
+    /* Legal content styles */
+    .legal-h2 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--white);
+      padding-top: 40px;
+      margin-bottom: 14px;
+      border-top: 1px solid var(--bord);
+    }
+    .legal-h3 {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--orange);
+      margin-top: 20px;
+      margin-bottom: 8px;
+    }
+    .legal-p {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.75;
+      color: rgba(255,255,255,0.72);
+      margin-bottom: 14px;
+    }
+    .legal-p a {
+      color: var(--orange);
+      text-decoration: underline;
+    }
+    .legal-p a:hover { color: #E8A020; }
+    .legal-ul {
+      list-style: none;
+      margin-bottom: 14px;
+    }
+    .legal-ul li {
+      font-family: 'Inter', sans-serif;
+      font-size: 15px;
+      line-height: 1.7;
+      color: rgba(255,255,255,0.72);
+      padding: 4px 0 4px 18px;
+      position: relative;
+    }
+    .legal-ul li::before {
+      content: '—';
+      position: absolute;
+      left: 0;
+      color: var(--orange);
+      font-size: 13px;
+    }
+
+    /* Contact card */
+    .contact-card {
+      background: var(--raw2);
+      border: 1px solid var(--bord);
+      border-radius: 4px;
+      padding: 20px 24px;
+      margin-top: 16px;
+    }
+    .contact-card p {
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: rgba(255,255,255,0.72);
+      line-height: 1.65;
+    }
+    .contact-card a {
+      color: var(--orange);
+      text-decoration: none;
+    }
+    .contact-card a:hover { text-decoration: underline; }
+
+    /* Reveal */
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.5s cubic-bezier(0.4,0,0.2,1),
+                  transform 0.5s cubic-bezier(0.4,0,0.2,1);
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+
+    /* Label badge */
+    .page-label {
+      font-family: 'Inter', sans-serif;
+      font-weight: 500;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--orange);
+      background: rgba(200,134,10,0.12);
+      border: 1px solid rgba(200,134,10,0.3);
+      display: inline-block;
+      padding: 5px 12px;
+      margin-bottom: 16px;
+    }
+  </style>
+</head>
+
+<body class="pb-16 md:pb-0">
+
+<!-- HL NAV: Rebuild as native HL navigation element. Sticky. No active nav link on this page. -->
+<!-- SECTION: Header | Layout: Full-width sticky | Purpose: Navigation -->
+<header class="site-header">
+  <div class="max-w-7xl mx-auto px-5 lg:px-8 flex items-center justify-between h-16">
+
+    <a href="index.html" class="flex-shrink-0">
+      <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png"
+           alt="Terrastone Hydraulic Hose & Repair"
+           class="h-9 w-auto"
+           style="filter: invert(1) opacity(0.88);">
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-8">
+      <a href="index.html"         class="nav-link">Home</a>
+      <a href="services.html"      class="nav-link">Services</a>
+      <a href="about.html"         class="nav-link">About</a>
+      <a href="service-areas.html" class="nav-link">Service Areas</a>
+      <a href="klondike-oil.html"  class="nav-link">Klondike Oil</a>
+      <a href="contact.html"       class="nav-link">Contact</a>
+    </nav>
+
+    <a href="tel:+16043029525"
+       class="hidden lg:inline-flex items-center gap-2 font-condensed font-black uppercase tracking-wide rounded-sm transition-all"
+       style="font-size: 17px; padding: 10px 22px; background: #C8860A; color: #1A1A18; font-family: 'Barlow Condensed', sans-serif;">
+      <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 7V5z"/></svg>
+      (604) 302-9525
+    </a>
+
+    <button id="ham-btn" class="lg:hidden p-2" onclick="toggleMob()" style="color: #FFFFFF;">
+      <svg id="ico-o" class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg id="ico-c" class="w-7 h-7 hidden" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<div id="mob-menu" role="dialog">
+  <button onclick="toggleMob()" class="absolute top-5 right-5 p-2" style="color: #FFFFFF;">
+    <svg class="w-8 h-8" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+  </button>
+  <a href="index.html"         class="mob-link">Home</a>
+  <a href="services.html"      class="mob-link">Services</a>
+  <a href="about.html"         class="mob-link">About</a>
+  <a href="service-areas.html" class="mob-link">Service Areas</a>
+  <a href="klondike-oil.html"  class="mob-link">Klondike Oil</a>
+  <a href="contact.html"       class="mob-link">Contact</a>
+  <a href="tel:+16043029525"
+     class="font-condensed font-black uppercase tracking-wide px-10 py-4 rounded-sm mt-4"
+     style="font-size: 24px; background: #C8860A; color: #1A1A18; font-family: 'Barlow Condensed', sans-serif;">
+    Call (604) 302-9525
+  </a>
+</div>
+
+
+<!-- SECTION: Page Hero | Layout: Full-width dark, left-aligned | Purpose: Page title + context -->
+<section style="background: #1A1A18; border-bottom: 1px solid #3A3A36; padding: 64px 24px 56px;">
+  <div class="max-w-4xl mx-auto">
+    <div class="reveal">
+      <span class="page-label">Legal Document</span>
+      <h1 class="font-condensed font-black uppercase"
+          style="font-size: clamp(38px, 6vw, 60px); line-height: 1.0; letter-spacing: 0.01em; font-family: 'Barlow Condensed', sans-serif; color: #FFFFFF; margin-bottom: 16px;">
+        Disclaimer
+      </h1>
+      <p style="font-family: 'Inter', sans-serif; font-size: 14px; color: #7A7A74;">
+        <strong style="color: rgba(255,255,255,0.55);">Effective Date:</strong> March 10, 2026 &nbsp;·&nbsp;
+        <strong style="color: rgba(255,255,255,0.55);">Last Updated:</strong> March 10, 2026 &nbsp;·&nbsp;
+        <strong style="color: rgba(255,255,255,0.55);">Governing Law:</strong> Province of British Columbia, Canada
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- SECTION: Disclaimer Content | Layout: Single-column, max-width container | Purpose: Legal content -->
+<section style="background: #1A1A18; padding: 56px 24px 80px;">
+  <div class="max-w-4xl mx-auto">
+
+    <!-- Plain language summary -->
+    <div class="reveal" style="background: rgba(200,134,10,0.08); border: 1px solid rgba(200,134,10,0.25); border-radius: 4px; padding: 18px 22px; margin-bottom: 48px;">
+      <p style="font-family: 'Inter', sans-serif; font-size: 14px; color: rgba(255,255,255,0.72); line-height: 1.65;">
+        <strong style="color: #C8860A;">Plain language summary:</strong> This site gives you information about Terrastone's services. It's not professional engineering or legal advice. Parts availability and pricing change — call Tyson to confirm before you drive out. Links to other sites are provided for convenience and we're not responsible for what's on them.
+      </p>
+    </div>
+
+    <!-- Section 1 -->
+    <div class="reveal">
+      <h2 class="legal-h2" style="border-top: none; padding-top: 0;">1. General Information Only</h2>
+      <p class="legal-p">
+        The content on the <strong style="color: #FFFFFF;">www.terrastoneltd.ca</strong> website (the "Site") is provided for general informational purposes only. It describes the services, products, and service areas offered by <strong style="color: #FFFFFF;">Terrastone Hydraulic Hose & Repair LTD</strong>.
+      </p>
+      <p class="legal-p">
+        Nothing on this Site constitutes professional engineering advice, mechanical advice, legal advice, financial advice, or any other form of professional or regulated advice. For specific technical questions about your hydraulic system or equipment, contact a qualified professional or call Tyson directly at <a href="tel:+16043029525">(604) 302-9525</a>.
+      </p>
+      <p class="legal-p">
+        While we make reasonable efforts to ensure accuracy, we make no representations or warranties — express or implied — about the completeness, accuracy, reliability, suitability, or availability of the information, services, or products described on this Site.
+      </p>
+    </div>
+
+    <!-- Section 2 -->
+    <div class="reveal">
+      <h2 class="legal-h2">2. Parts Availability & Inventory</h2>
+      <p class="legal-p">
+        References on this Site to Terrastone maintaining a "large inventory" or having fittings "in stock" reflect our general stocking practices. <strong style="color: #FFFFFF;">Inventory levels change daily</strong> and vary based on recent jobs, supplier availability, and current demand.
+      </p>
+      <p class="legal-p">
+        A specific fitting, hose size, or product may or may not be in stock at the time of your request. We strongly encourage you to call or text Tyson before making a trip to the shop:
+      </p>
+      <div style="margin: 16px 0 20px; padding: 16px 20px; background: #222220; border: 1px solid #3A3A36; border-radius: 4px;">
+        <p style="font-family: 'Inter', sans-serif; font-size: 14px; color: rgba(255,255,255,0.72); line-height: 1.65;">
+          📞 Call or text: <a href="tel:+16043029525" style="color: #C8860A; text-decoration: none;">(604) 302-9525</a><br>
+          <span style="font-size: 13px; color: #7A7A74;">Tell Tyson what you need and he'll confirm availability before you head out.</span>
+        </p>
+      </div>
+      <p class="legal-p">
+        Terrastone accepts no liability for costs, time, or losses incurred by relying on general inventory statements made on this Site without first confirming availability by phone or text.
+      </p>
+    </div>
+
+    <!-- Section 3 -->
+    <div class="reveal">
+      <h2 class="legal-h2">3. Pricing</h2>
+      <p class="legal-p">
+        <strong style="color: #FFFFFF;">No pricing is listed on this Site.</strong> Prices for hydraulic hose manufacturing, fittings, farm equipment repairs, and Klondike oil products are provided by Tyson directly and are subject to change based on supplier costs, job complexity, and parts availability.
+      </p>
+      <p class="legal-p">
+        Any pricing discussed via phone, text, or email is indicative only until confirmed in a written quote or verbal agreement with Tyson. Terrastone is not bound by any price estimates communicated prior to a formal assessment of the specific job.
+      </p>
+    </div>
+
+    <!-- Section 4 -->
+    <div class="reveal">
+      <h2 class="legal-h2">4. Service Area</h2>
+      <p class="legal-p">
+        References to Terrastone's service area (Mission, Deroche, Agassiz, Harrison Hot Springs, Hope, Maple Ridge, and the Fraser Valley corridor) represent our general coverage zone. <strong style="color: #FFFFFF;">Our ability to serve a specific location depends on distance, current workload, and the nature of the job.</strong>
+      </p>
+      <p class="legal-p">
+        Mobile on-site service requires prior arrangement with Tyson. Being located within the general service area does not guarantee that mobile service will be available at any given time. Call to discuss your specific situation.
+      </p>
+    </div>
+
+    <!-- Section 5 -->
+    <div class="reveal">
+      <h2 class="legal-h2">5. Third-Party Links & References</h2>
+      <p class="legal-p">
+        This Site may contain links to third-party websites, including but not limited to Greenline Hose (greenlinehose.com), Klondike Oil, Google Maps, and our Facebook page. These links are provided as a convenience. Terrastone does not endorse, control, or assume responsibility for the content, privacy practices, or accuracy of any third-party website.
+      </p>
+      <p class="legal-p">
+        Visiting any linked third-party site is at your own risk and subject to that site's own terms and conditions.
+      </p>
+    </div>
+
+    <!-- Section 6 -->
+    <div class="reveal">
+      <h2 class="legal-h2">6. Equipment Safety</h2>
+      <p class="legal-p">
+        Hydraulic systems operate under high pressure and can cause serious injury if improperly repaired or operated. Information on this Site about hydraulic hose repair, fittings, or equipment service is <strong style="color: #FFFFFF;">for general reference only</strong> and is not a substitute for hands-on assessment by a qualified technician.
+      </p>
+      <p class="legal-p">
+        Always ensure hydraulic systems are fully depressurized before inspection or repair. If in doubt, call a professional. Terrastone accepts no liability for injury, property damage, or equipment failure resulting from:
+      </p>
+      <ul class="legal-ul">
+        <li>Reliance on general information from this Site in lieu of professional assessment</li>
+        <li>Improper installation or use of parts purchased through Terrastone</li>
+        <li>Failure to follow equipment manufacturer specifications</li>
+        <li>Equipment misuse or modification after service by Terrastone</li>
+      </ul>
+    </div>
+
+    <!-- Section 7 -->
+    <div class="reveal">
+      <h2 class="legal-h2">7. No Warranties</h2>
+      <p class="legal-p">
+        This Site and all content on it are provided on an <strong style="color: #FFFFFF;">"as is" basis</strong>. To the fullest extent permitted by applicable law in British Columbia, Terrastone Hydraulic Hose & Repair LTD expressly excludes all warranties, conditions, and representations of any kind, whether express, implied, or statutory, including implied warranties of merchantability, fitness for a particular purpose, and non-infringement.
+      </p>
+    </div>
+
+    <!-- Section 8 -->
+    <div class="reveal">
+      <h2 class="legal-h2">8. Limitation of Liability</h2>
+      <p class="legal-p">
+        To the maximum extent permitted by law, Terrastone Hydraulic Hose & Repair LTD, its owner, employees, and agents shall not be liable for any direct, indirect, incidental, consequential, special, or exemplary damages arising from:
+      </p>
+      <ul class="legal-ul">
+        <li>Your use of or reliance on information found on this Site</li>
+        <li>Parts availability or pricing discrepancies between the Site and actual stock</li>
+        <li>Service area limitations not confirmed in advance by phone</li>
+        <li>Decisions made based on general information on this Site without direct consultation with Tyson</li>
+        <li>Downtime, equipment failure, or losses incurred while waiting for service</li>
+      </ul>
+      <p class="legal-p">
+        Nothing in this disclaimer excludes liability for death or personal injury caused by our proven negligence, or any liability that cannot be excluded under the laws of British Columbia.
+      </p>
+    </div>
+
+    <!-- Section 9 -->
+    <div class="reveal">
+      <h2 class="legal-h2">9. Governing Law</h2>
+      <p class="legal-p">
+        This Disclaimer is governed by and shall be construed in accordance with the laws of the <strong style="color: #FFFFFF;">Province of British Columbia</strong> and applicable federal laws of Canada. Any disputes arising from this Disclaimer shall be subject to the exclusive jurisdiction of the courts of British Columbia.
+      </p>
+    </div>
+
+    <!-- Section 10 -->
+    <div class="reveal">
+      <h2 class="legal-h2">10. Changes to This Disclaimer</h2>
+      <p class="legal-p">
+        We reserve the right to update this Disclaimer at any time. Changes take effect immediately upon posting to this page. The "Last Updated" date at the top of this page reflects the most recent revision. Continued use of the Site constitutes acceptance of the updated Disclaimer.
+      </p>
+    </div>
+
+    <!-- Section 11 -->
+    <div class="reveal">
+      <h2 class="legal-h2">11. Contact</h2>
+      <p class="legal-p">If you have questions about this Disclaimer or anything related to Terrastone's services, reach out directly:</p>
+      <div class="contact-card">
+        <p>
+          <strong style="color: #FFFFFF;">Tyson Gordon</strong> — Owner & Operator<br>
+          Terrastone Hydraulic Hose & Repair LTD<br>
+          41600 Dyke Rd, Deroche, BC V0M 1G0, Canada<br><br>
+          📧 <a href="mailto:tyson@terrastoneltd.com">tyson@terrastoneltd.com</a><br>
+          📞 <a href="tel:+16043029525">(604) 302-9525</a><br>
+          🌐 <a href="https://www.terrastoneltd.ca">www.terrastoneltd.ca</a>
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- SECTION: Questions CTA | Layout: Full-width amber-bordered | Purpose: Bottom CTA -->
+<section style="background: #1A1A18; border-top: 1px solid #3A3A36; border-bottom: 1px solid #3A3A36; padding: 40px 24px;">
+  <div class="max-w-4xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-5">
+    <div>
+      <p class="font-condensed font-bold uppercase"
+         style="font-size: 20px; color: #FFFFFF; font-family: 'Barlow Condensed', sans-serif;">
+        Questions? Just call.
+      </p>
+      <p style="font-family: 'Inter', sans-serif; font-size: 14px; color: #7A7A74; margin-top: 4px;">
+        Tyson will give you a straight answer.
+      </p>
+    </div>
+    <a href="tel:+16043029525"
+       class="font-condensed font-black uppercase tracking-wide rounded-sm flex-shrink-0"
+       style="font-size: 17px; padding: 12px 28px; background: #C8860A; color: #1A1A18; font-family: 'Barlow Condensed', sans-serif; text-decoration: none;">
+      (604) 302-9525
+    </a>
+  </div>
+</section>
+
+
+<!-- SECTION: Footer | Layout: 4-col grid | Purpose: Navigation + contact info -->
+<footer style="background: #1A1A18; border-top: 1px solid #3A3A36;">
+
+  <!-- Footer CTA row -->
+  <div style="border-bottom: 1px solid #3A3A36; padding: 28px 24px;">
+    <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-condensed font-bold uppercase"
+         style="font-size: 22px; color: #FFFFFF; font-family: 'Barlow Condensed', sans-serif;">
+        Need a hose made? <span style="color: #C8860A;">Call Terrastone.</span>
+      </p>
+      <a href="tel:+16043029525"
+         class="font-condensed font-black uppercase tracking-wide px-8 py-3 rounded-sm"
+         style="font-size: 17px; background: #C8860A; color: #1A1A18; font-family: 'Barlow Condensed', sans-serif; text-decoration: none;">
+        (604) 302-9525
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer columns -->
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 py-16">
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12">
+
+      <!-- Brand -->
+      <div>
+        <a href="index.html" class="inline-block mb-5">
+          <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png"
+               alt="Terrastone Hydraulic Hose & Repair"
+               class="h-11 w-auto"
+               style="filter: invert(1) opacity(0.80);">
+        </a>
+        <p style="color: #7A7A74; font-size: 14px; line-height: 1.7; font-family: 'Inter', sans-serif; margin-bottom: 20px;">
+          Your 24/7 hydraulic and equipment repair shop. Deroche, BC.
+        </p>
+        <div class="flex flex-col gap-2">
+          <a href="https://www.facebook.com/Terrastonehydraulics/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 ft-link" style="font-size: 13px;">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            Facebook
+          </a>
+          <a href="https://www.instagram.com/terrastonehydraulic" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 ft-link" style="font-size: 13px;">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+            Instagram
+          </a>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <h4 class="font-condensed font-bold uppercase mb-5" style="font-size: 12px; color: #FFFFFF; letter-spacing: 0.13em; font-family: 'Barlow Condensed', sans-serif;">Services</h4>
+        <ul class="space-y-2.5">
+          <li><a href="services.html#hydraulic" class="ft-link">Hydraulic Hose & Fittings</a></li>
+          <li><a href="services.html#farm"       class="ft-link">Farm Equipment Repairs</a></li>
+          <li><a href="services.html#oil"        class="ft-link">Klondike Oil Distribution</a></li>
+          <li><a href="services.html#mobile"     class="ft-link">Mobile Hydraulic Repair</a></li>
+          <li><a href="klondike-oil.html"        class="ft-link" style="color: #C8860A;">Klondike Oil →</a></li>
+          <li><a href="products.html"            class="ft-link">Products & Brands</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <h4 class="font-condensed font-bold uppercase mb-5" style="font-size: 12px; color: #FFFFFF; letter-spacing: 0.13em; font-family: 'Barlow Condensed', sans-serif;">Quick Links</h4>
+        <ul class="space-y-2.5">
+          <li><a href="index.html"         class="ft-link">Home</a></li>
+          <li><a href="about.html"         class="ft-link">About</a></li>
+          <li><a href="service-areas.html" class="ft-link">Service Areas</a></li>
+          <li><a href="faq.html"           class="ft-link">FAQ</a></li>
+          <li><a href="contact.html"       class="ft-link">Contact</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <h4 class="font-condensed font-bold uppercase mb-5" style="font-size: 12px; color: #FFFFFF; letter-spacing: 0.13em; font-family: 'Barlow Condensed', sans-serif;">Contact</h4>
+        <ul class="space-y-3">
+          <li>
+            <a href="tel:+16043029525" class="ft-link flex items-start gap-2">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" style="color: #C8860A;" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 7V5z"/></svg>
+              (604) 302-9525
+            </a>
+          </li>
+          <li>
+            <a href="contact.html" class="ft-link flex items-start gap-2">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" style="color: #C8860A;" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              Send a Message
+            </a>
+          </li>
+          <li>
+            <a href="https://maps.google.com/?q=41600+Dyke+Rd+Deroche+BC" target="_blank" rel="noopener noreferrer" class="ft-link flex items-start gap-2">
+              <svg class="w-4 h-4 mt-0.5 flex-shrink-0" style="color: #C8860A;" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+              41600 Dyke Rd, Deroche BC
+            </a>
+          </li>
+          <li style="padding-left: 22px; color: #7A7A74; font-size: 13px; font-family: 'Inter', sans-serif;">
+            Mon–Fri: 8:00 AM – 5:00 PM<br>
+            Emergency: 24/7
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- Bottom bar -->
+  <div style="border-top: 1px solid #3A3A36;">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-3">
+      <p style="color: #7A7A74; font-size: 12px; font-family: 'Inter', sans-serif;">
+        © 2026 Terrastone Hydraulic Hose & Repair LTD. All Rights Reserved.
+      </p>
+      <div class="flex gap-4 flex-wrap justify-center">
+        <a href="privacy-policy.html" class="ft-link" style="font-size: 12px;">Privacy Policy</a>
+        <span style="color: #7A7A74; font-size: 12px;">·</span>
+        <a href="terms.html"          class="ft-link" style="font-size: 12px;">Terms of Use</a>
+        <span style="color: #7A7A74; font-size: 12px;">·</span>
+        <a href="disclaimer.html"     class="ft-link" style="font-size: 12px; color: #C8860A;">Disclaimer</a>
+        <span style="color: #7A7A74; font-size: 12px;">·</span>
+        <a href="cookie-policy.html"  class="ft-link" style="font-size: 12px;">Cookie Policy</a>
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+
+<!-- HL CUSTOM HTML: Mobile Sticky CTA Bar -->
+<!-- SECTION: Mobile Sticky CTA | Layout: Fixed bottom | Purpose: Always-visible tap-to-call -->
+<div class="fixed bottom-0 left-0 right-0 z-[9999] md:hidden">
+  <a href="tel:+16043029525"
+     class="flex items-center justify-center gap-3 w-full font-condensed font-black uppercase tracking-wide"
+     style="height: 58px; font-size: 20px; background: #C8860A; color: #1A1A18; font-family: 'Barlow Condensed', sans-serif;">
+    <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 7V5z"/></svg>
+    Call Terrastone Now: (604) 302-9525
+  </a>
+</div>
+
+
+<script>
+  function toggleMob() {
+    const m  = document.getElementById('mob-menu');
+    const io = document.getElementById('ico-o');
+    const ic = document.getElementById('ico-c');
+    const open = m.classList.contains('open');
+    if (open) {
+      m.classList.remove('open');
+      io.classList.remove('hidden');
+      ic.classList.add('hidden');
+      document.body.style.overflow = '';
+    } else {
+      m.classList.add('open');
+      io.classList.add('hidden');
+      ic.classList.remove('hidden');
+      document.body.style.overflow = 'hidden';
+    }
+  }
+
+  function initReveal() {
+    const els = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        entries.forEach(e => {
+          if (e.isIntersecting) {
+            e.target.classList.add('visible');
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      els.forEach(el => io.observe(el));
+    } else {
+      els.forEach(el => el.classList.add('visible'));
+    }
+  }
+  document.addEventListener('DOMContentLoaded', initReveal);
+</script>
+
+</body>
+</html>

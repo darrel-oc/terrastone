@@ -1,0 +1,718 @@
+<!--
+=================================================================
+TERRASTONE — SERVICES (OPTION D: DARK INDUSTRIAL — MAXIMUM IMPACT)
+Designer Handoff Notes
+=================================================================
+FINAL PLATFORM: CrewRM (HighLevel) Page Builder
+FONTS: Barlow Condensed (700, 800), Inter (400, 500)
+COLOURS:
+  - Forge Black (BG):      #1A1A18
+  - Charcoal (Alt BG):     #222220
+  - Dark Steel (Surface):  #2A2A27
+  - Iron (Border):         #3A3A36
+  - Terrastone Amber:      #C8860A
+  - Amber Light:           #E8A020
+  - Off-White (Text):      #F0EDE8
+  - Warm Grey (Muted):     #9A9590
+SECTIONS ON THIS PAGE:
+  1. Header (sticky)
+  2. Page Hero (half-height — shop photo)
+  3. Services Intro (2-col: text left, stat right)
+  4. Service 01 — Hydraulic Hose (2-col: ghost number + text left, photo right)
+  5. Service 02 — Farm Equipment (2-col: photo left, text right)
+  6. Service 03 — Klondike Oil (2-col: text left, photo right)
+  7. Service 04 — Millwright (2-col: photo left, text right)
+  8. How It Works (3-step horizontal)
+  9. Final CTA
+  10. Footer
+  11. Mobile Sticky CTA Bar
+CUSTOM HTML REQUIRED: Mobile Sticky CTA Bar
+FORMS: None
+SCHEMA: Service + LocalBusiness JSON-LD in <head>
+LOGO: DESIGN 3 BW 2.png with filter: invert(1)
+=================================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Hydraulic Hose & Farm Equipment Repair | Terrastone Deroche BC</title>
+  <meta name="description" content="Custom hydraulic hose manufacturing, farm equipment repairs, Klondike oil distribution, and millwright services. Large inventory. 24/7 available. Deroche BC.">
+  <link rel="canonical" href="https://www.terrastoneltd.ca/services">
+
+  <meta property="og:title" content="Hydraulic Hose & Farm Equipment Repair | Terrastone Deroche BC">
+  <meta property="og:description" content="Custom hydraulic hose manufacturing, farm equipment repairs, Klondike oil, and millwright services. Large inventory. 24/7. Deroche BC. Call (604) 302-9525.">
+  <meta property="og:image" content="references/Pictures/1F3A9884.jpg">
+  <meta property="og:url" content="https://www.terrastoneltd.ca/services">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- HL CUSTOM CODE: Paste JSON-LD into Page Settings > Header Tracking Code -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Terrastone Hydraulic Hose & Repair LTD",
+    "description": "Custom hydraulic hose manufacturing and repair, farm equipment repairs, Klondike oil distribution, and millwright services. Serving the Fraser Valley 24/7.",
+    "url": "https://www.terrastoneltd.ca",
+    "telephone": "+16043029525",
+    "email": "tyson@terrastoneltd.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "41600 Dyke Rd",
+      "addressLocality": "Deroche",
+      "addressRegion": "BC",
+      "postalCode": "V0M 1G0",
+      "addressCountry": "CA"
+    },
+    "geo": { "@type": "GeoCoordinates", "latitude": 49.2167, "longitude": -121.9833 },
+    "openingHoursSpecification": [{"@type": "OpeningHoursSpecification","dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens": "08:00","closes": "17:00"}],
+    "areaServed": ["Mission","Deroche","Agassiz","Harrison Hot Springs","Hope","Maple Ridge","Chilliwack"],
+    "priceRange": "$$",
+    "sameAs": ["https://www.facebook.com/Terrastonehydraulics/"],
+    "hasOfferCatalog": {
+      "@type": "OfferCatalog",
+      "name": "Terrastone Services",
+      "itemListElement": [
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Custom Hydraulic Hose Manufacturing & Repair", "areaServed": "Fraser Valley, BC"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Farm Equipment Repairs", "areaServed": "Fraser Valley, BC"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Klondike Oil Distribution", "areaServed": "Fraser Valley, BC"}},
+        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Millwright & Gravel Pit Work", "areaServed": "Fraser Valley, BC"}}
+      ]
+    }
+  }
+  </script>
+
+  <!-- GA4 Placeholder — Rob adds tracking ID -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script> -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'forge': '#1A1A18', 'charcoal': '#222220', 'steel': '#2A2A27',
+            'iron': '#3A3A36', 'amber': '#C8860A', 'amber-light': '#E8A020',
+            'off-white': '#F0EDE8', 'warm-grey': '#9A9590',
+          },
+          fontFamily: {
+            'condensed': ['Barlow Condensed', 'sans-serif'],
+            'body': ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    :root { --amber: #C8860A; --amber-light: #E8A020; --forge: #1A1A18; --off-white: #F0EDE8; }
+    html { scroll-behavior: smooth; }
+    body { font-family: 'Inter', sans-serif; background: #1A1A18; color: #F0EDE8; }
+
+    @keyframes cta-pulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(200,134,10,0.5); }
+      50%       { box-shadow: 0 0 0 16px rgba(200,134,10,0); }
+    }
+    .cta-pulse { animation: cta-pulse 2.5s ease-in-out infinite; }
+
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.75s cubic-bezier(0.4,0,0.2,1), transform 0.75s cubic-bezier(0.4,0,0.2,1); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-delay-1 { transition-delay: 0.10s; }
+    .reveal-delay-2 { transition-delay: 0.20s; }
+    .reveal-delay-3 { transition-delay: 0.30s; }
+
+    .header-solid { background: rgba(26,26,24,0.97) !important; backdrop-filter: blur(12px); box-shadow: 0 1px 0 rgba(200,134,10,0.12); }
+    .mobile-menu { transform: translateX(100%); transition: transform 0.35s cubic-bezier(0.4,0,0.2,1); }
+    .mobile-menu.open { transform: translateX(0); }
+
+    .section-label { font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: #C8860A; }
+    .amber-divider { height: 1px; background: linear-gradient(to right, transparent, rgba(200,134,10,0.3), transparent); }
+
+    /* Ghost number */
+    .ghost-num {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800;
+      font-size: clamp(120px, 16vw, 200px);
+      line-height: 0.85;
+      color: rgba(200,134,10,0.06);
+      user-select: none;
+      pointer-events: none;
+      letter-spacing: -0.02em;
+    }
+
+    /* Service row divider */
+    .service-divider { height: 1px; background: linear-gradient(to right, rgba(200,134,10,0.2), rgba(200,134,10,0.05), transparent); }
+
+    /* Checklist item */
+    .check-item { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 10px; }
+    .check-icon { width: 18px; height: 18px; flex-shrink: 0; color: #C8860A; margin-top: 2px; }
+  </style>
+</head>
+
+<body class="bg-forge text-off-white antialiased">
+
+<!-- HL NAV: Rebuild as native HL navigation element. Sticky. Phone CTA always visible. -->
+<!-- SECTION: Header | Layout: Logo left, nav center, phone CTA right -->
+<header id="site-header" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300" style="background: rgba(26,26,24,0.15); backdrop-filter: blur(8px);">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex items-center justify-between h-16 lg:h-20">
+
+      <a href="index-option-d.html" class="flex-shrink-0">
+        <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png" alt="Terrastone Hydraulic Hose & Repair" class="h-10 lg:h-12 w-auto" style="filter: invert(1) opacity(0.92);">
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8">
+        <a href="index-option-d.html" class="text-off-white/60 hover:text-amber font-body font-medium text-sm tracking-widest uppercase transition-colors duration-200">Home</a>
+        <a href="services-option-d.html" class="text-amber font-body font-medium text-sm tracking-widest uppercase">Services</a>
+        <a href="about-option-d.html" class="text-off-white/60 hover:text-amber font-body font-medium text-sm tracking-widest uppercase transition-colors duration-200">About</a>
+        <a href="#" class="text-off-white/60 hover:text-amber font-body font-medium text-sm tracking-widest uppercase transition-colors duration-200">Service Areas</a>
+        <a href="#" class="text-off-white/60 hover:text-amber font-body font-medium text-sm tracking-widest uppercase transition-colors duration-200">FAQ</a>
+        <a href="#" class="text-off-white/60 hover:text-amber font-body font-medium text-sm tracking-widest uppercase transition-colors duration-200">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-3">
+        <a href="tel:+16043029525"
+           class="hidden lg:flex items-center gap-2 bg-amber hover:bg-amber-light text-forge font-condensed font-bold text-base uppercase tracking-wide px-5 py-2.5 transition-colors duration-200 whitespace-nowrap"
+           style="clip-path: polygon(0 0, calc(100% - 8px) 0, 100% 100%, 8px 100%);">
+          <svg class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+          (604) 302-9525
+        </a>
+        <!-- Mobile hamburger -->
+        <button id="menu-toggle" class="lg:hidden flex flex-col gap-1.5 p-2" aria-label="Open menu">
+          <span class="w-6 h-0.5 bg-off-white block transition-all duration-300"></span>
+          <span class="w-6 h-0.5 bg-off-white block transition-all duration-300"></span>
+          <span class="w-4 h-0.5 bg-off-white block transition-all duration-300"></span>
+        </button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile menu overlay -->
+<div id="mobile-menu" class="mobile-menu fixed inset-0 z-40 flex flex-col" style="background: #1A1A18;">
+  <div class="flex items-center justify-between px-6 h-16 border-b" style="border-color: #3A3A36;">
+    <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png" alt="Terrastone" class="h-9 w-auto" style="filter: invert(1) opacity(0.92);">
+    <button id="menu-close" class="p-2 text-off-white/70">
+      <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/></svg>
+    </button>
+  </div>
+  <nav class="flex flex-col gap-1 px-6 py-8">
+    <a href="index-option-d.html" class="font-condensed font-bold text-3xl uppercase text-off-white/70 py-3 border-b" style="border-color: #3A3A36;">Home</a>
+    <a href="services-option-d.html" class="font-condensed font-bold text-3xl uppercase text-amber py-3 border-b" style="border-color: #3A3A36;">Services</a>
+    <a href="about-option-d.html" class="font-condensed font-bold text-3xl uppercase text-off-white/70 py-3 border-b" style="border-color: #3A3A36;">About</a>
+    <a href="#" class="font-condensed font-bold text-3xl uppercase text-off-white/70 py-3 border-b" style="border-color: #3A3A36;">Service Areas</a>
+    <a href="#" class="font-condensed font-bold text-3xl uppercase text-off-white/70 py-3 border-b" style="border-color: #3A3A36;">FAQ</a>
+    <a href="#" class="font-condensed font-bold text-3xl uppercase text-off-white/70 py-3">Contact</a>
+  </nav>
+  <div class="px-6 mt-auto pb-10">
+    <a href="tel:+16043029525" class="cta-pulse flex items-center justify-center gap-3 bg-amber text-forge font-condensed font-bold text-xl uppercase tracking-wide py-4 w-full">
+      <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+      Call (604) 302-9525
+    </a>
+  </div>
+</div>
+
+
+<!-- SECTION: Page Hero | Layout: Half-viewport, photo bg, headline left | Purpose: Establish services context fast -->
+<section class="relative overflow-hidden" style="min-height: 52vh; padding-top: 80px;">
+  <!-- Background photo -->
+  <div class="absolute inset-0"
+       style="background-image: url('references/Pictures/1F3A9884.jpg'); background-size: cover; background-position: center 55%;">
+    <div class="absolute inset-0" style="background: linear-gradient(to right, rgba(13,13,11,0.92) 0%, rgba(13,13,11,0.60) 55%, rgba(13,13,11,0.25) 100%);"></div>
+    <div class="absolute inset-0" style="background: linear-gradient(to top, rgba(26,26,24,1) 0%, transparent 35%);"></div>
+  </div>
+
+  <div class="relative max-w-7xl mx-auto px-6 lg:px-8 flex flex-col justify-end" style="min-height: 52vh; padding-bottom: 64px;">
+    <div class="max-w-2xl">
+      <div class="section-label mb-5 reveal">Services — Terrastone Hydraulic</div>
+      <h1 class="font-condensed font-black uppercase leading-none mb-5 reveal reveal-delay-1"
+          style="font-family: 'Barlow Condensed', sans-serif; font-size: clamp(42px, 7vw, 88px); letter-spacing: -0.01em;">
+        What We Fix.<br>
+        <span style="color: #C8860A;">What We Make.</span><br>
+        What We Carry.
+      </h1>
+      <p class="font-body reveal reveal-delay-2" style="color: #9A9590; font-size: 17px; max-width: 520px; line-height: 1.65;">
+        No fluff. No upselling. Here's the work Tyson does well — and the parts he keeps on the shelf so your machine doesn't sit idle.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- SECTION: Services Intro | Layout: 2-col — copy left, quick-stats right | Purpose: Set expectations -->
+<section style="background: #222220; border-top: 1px solid #3A3A36; border-bottom: 1px solid #3A3A36;">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 py-14 lg:py-16">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center">
+
+      <div class="reveal">
+        <p class="font-body" style="color: #9A9590; font-size: 17px; line-height: 1.7;">
+          Terrastone is a working hydraulic shop in Deroche, BC. We do four things: we make and repair hydraulic hoses, we fix farm equipment, we sell Klondike oil, and we handle millwright and gravel pit work. If your machine runs on hydraulics or needs a wrench, give Tyson a call.
+        </p>
+        <p class="font-body mt-4" style="color: #9A9590; font-size: 17px; line-height: 1.7;">
+          Most of the time we have the fitting on the shelf. Most hose jobs are done same day. That's the whole pitch.
+        </p>
+      </div>
+
+      <div class="grid grid-cols-3 gap-6 reveal reveal-delay-1">
+        <div class="text-center" style="border-right: 1px solid #3A3A36; padding-right: 16px;">
+          <div class="font-condensed font-black" style="font-size: 42px; color: #C8860A; font-family: 'Barlow Condensed', sans-serif; line-height: 1;">24/7</div>
+          <div class="font-body font-medium uppercase tracking-wider mt-1" style="font-size: 10px; color: #9A9590; letter-spacing: 0.14em;">Emergency</div>
+        </div>
+        <div class="text-center" style="border-right: 1px solid #3A3A36; padding-right: 16px;">
+          <div class="font-condensed font-black" style="font-size: 42px; color: #C8860A; font-family: 'Barlow Condensed', sans-serif; line-height: 1;">500+</div>
+          <div class="font-body font-medium uppercase tracking-wider mt-1" style="font-size: 10px; color: #9A9590; letter-spacing: 0.14em;">Fittings In Stock</div>
+        </div>
+        <div class="text-center">
+          <div class="font-condensed font-black" style="font-size: 42px; color: #C8860A; font-family: 'Barlow Condensed', sans-serif; line-height: 1;">&lt;1hr</div>
+          <div class="font-body font-medium uppercase tracking-wider mt-1" style="font-size: 10px; color: #9A9590; letter-spacing: 0.14em;">Most Hose Jobs</div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- SECTION: Service 01 — Hydraulic | Layout: 2-col, text left (with ghost number), photo right | Purpose: Primary service — lead hard -->
+<section style="background: #1A1A18; padding: 80px 0;">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-0 lg:gap-16 items-center">
+
+      <!-- Text side -->
+      <div class="relative reveal order-2 lg:order-1" style="padding-bottom: 40px; padding-top: 40px;">
+        <!-- Ghost number behind -->
+        <div class="ghost-num absolute -top-8 -left-4 select-none pointer-events-none" aria-hidden="true" style="z-index:0;">01</div>
+        <div style="position: relative; z-index: 1;">
+          <div class="section-label mb-4">01 / Hydraulic Hose</div>
+          <h2 class="font-condensed font-black uppercase leading-none mb-5"
+              style="font-family: 'Barlow Condensed', sans-serif; font-size: clamp(34px, 5vw, 60px);">
+            Custom Hoses —<br><span style="color: #C8860A;">Made While You Wait.</span>
+          </h2>
+          <p class="font-body mb-4" style="color: #9A9590; font-size: 16px; line-height: 1.7;">
+            You don't always know what size fitting you need. That's fine. Bring the hose. Tyson will identify the fitting, make the replacement, and you're back on the road. You don't need the spec — that's his job.
+          </p>
+          <p class="font-body mb-6" style="color: #9A9590; font-size: 16px; line-height: 1.7;">
+            He builds with Pulsar hydraulic hose and stocks a large inventory of fittings. Most standard hoses take 30–60 minutes once he has the hose in hand. Agricultural, heavy equipment, logging — if it has hydraulic lines, he can fix it.
+          </p>
+          <ul class="mb-8">
+            <li class="check-item">
+              <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="font-body text-sm" style="color: #F0EDE8;">All standard fittings in stock — no waiting for orders</span>
+            </li>
+            <li class="check-item">
+              <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="font-body text-sm" style="color: #F0EDE8;">Pulsar hydraulic hose — agricultural and industrial grade</span>
+            </li>
+            <li class="check-item">
+              <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="font-body text-sm" style="color: #F0EDE8;">On-site repair available for emergencies</span>
+            </li>
+            <li class="check-item">
+              <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="font-body text-sm" style="color: #F0EDE8;">Logging, excavators, gravel pit, farm equipment — all covered</span>
+            </li>
+          </ul>
+          <a href="tel:+16043029525"
+             class="cta-pulse inline-flex items-center gap-2.5 bg-amber hover:bg-amber-light text-forge font-condensed font-bold uppercase tracking-wide transition-colors duration-200 whitespace-nowrap"
+             style="font-size: 18px; padding: 14px 32px;">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+            Call for Availability — (604) 302-9525
+          </a>
+        </div>
+      </div>
+
+      <!-- Photo side -->
+      <div class="order-1 lg:order-2 reveal reveal-delay-1">
+        <div class="relative overflow-hidden" style="height: 500px; background: #2A2A27;">
+          <!-- ASSUMPTION: 1F3A9884.jpg is the Pulsar hose close-up — used as primary hydraulic image. Update if better photo available. -->
+          <img src="references/Pictures/1F3A9884.jpg"
+               alt="Custom hydraulic hose manufacturing — Terrastone Deroche BC"
+               class="w-full h-full object-cover"
+               style="object-position: center;">
+          <!-- Amber corner accent -->
+          <div class="absolute top-0 left-0 w-1" style="height: 100px; background: #C8860A;"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="service-divider max-w-7xl mx-auto px-6 lg:px-8"></div>
+
+
+<!-- SECTION: Service 02 — Farm Equipment | Layout: 2-col, photo left, text right | Purpose: Farm season urgency -->
+<section style="background: #1A1A18; padding: 80px 0;">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-0 lg:gap-16 items-center">
+
+      <!-- Photo side -->
+      <div class="reveal order-1">
+        <div class="relative overflow-hidden" style="height: 500px; background: #2A2A27;">
+          <!-- ASSUMPTION: IMG_0246.jpg is excavator/job site — used for farm equipment service until specific farm photo is assigned. -->
+          <img src="references/Pictures/IMG_0246.jpg"
+               alt="Farm equipment repair — Fraser Valley BC"
+               class="w-full h-full object-cover"
+               style="object-position: center 40%;">
+          <div class="absolute top-0 right-0 w-1" style="height: 100px; background: #C8860A;"></div>
+        </div>
+      </div>
+
+      <!-- Text side -->
+      <div class="relative reveal reveal-delay-1 order-2" style="padding-bottom: 40px; padding-top: 40px;">
+        <div class="ghost-num absolute -top-8 -right-4 select-none pointer-events-none text-right" aria-hidden="true" style="z-index:0;">02</div>
+        <div style="position: relative; z-index: 1;">
+          <div class="section-label mb-4">02 / Farm Equipment</div>
+          <h2 class="font-condensed font-black uppercase leading-none mb-5"
+              style="font-family: 'Barlow Condensed', sans-serif; font-size: clamp(34px, 5vw, 60px);">
+            Farm Repairs —<br><span style="color: #C8860A;">Barn or Field.</span>
+          </h2>
+          <p class="font-body mb-4" style="color: #9A9590; font-size: 16px; line-height: 1.7;">
+            Planting season doesn't care about your broken tedder. Neither does harvest. When a implement goes down during your window, you don't have a week to wait for a dealer — you need it fixed today.
+          </p>
+          <p class="font-body mb-6" style="color: #9A9590; font-size: 16px; line-height: 1.7;">
+            Tyson knows farm equipment and he's not backed up for weeks like the dealer. Barn repairs, mobile service for urgent field calls — whatever it takes to keep the season moving.
+          </p>
+          <ul class="mb-8">
+            <li class="check-item">
+              <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="font-body text-sm" style="color: #F0EDE8;">Scrapers, rakes, tedders, ploughs, power harrows</span>
+            </li>
+            <li class="check-item">
+              <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="font-body text-sm" style="color: #F0EDE8;">Barn-based repairs and on-site mobile service</span>
+            </li>
+            <li class="check-item">
+              <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="font-body text-sm" style="color: #F0EDE8;">No 2-week backlog — Tyson schedules around your season</span>
+            </li>
+          </ul>
+          <a href="tel:+16043029525"
+             class="inline-flex items-center gap-2.5 font-condensed font-bold uppercase tracking-wide transition-colors duration-200 whitespace-nowrap"
+             style="font-size: 16px; padding: 12px 28px; border: 1.5px solid #C8860A; color: #C8860A;">
+            Book a Repair — (604) 302-9525
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="service-divider max-w-7xl mx-auto px-6 lg:px-8"></div>
+
+
+<!-- SECTION: Service 03 — Klondike Oil | Layout: Dark alt bg, 2-col text left photo right | Purpose: Revenue stream, easy conversion -->
+<section style="background: #222220; padding: 80px 0;">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-0 lg:gap-16 items-center">
+
+      <!-- Text side -->
+      <div class="relative reveal order-2 lg:order-1" style="padding-bottom: 40px; padding-top: 40px;">
+        <div class="ghost-num absolute -top-8 -left-4 select-none pointer-events-none" aria-hidden="true" style="z-index:0;">03</div>
+        <div style="position: relative; z-index: 1;">
+          <div class="section-label mb-4">03 / Klondike Oil</div>
+          <h2 class="font-condensed font-black uppercase leading-none mb-5"
+              style="font-family: 'Barlow Condensed', sans-serif; font-size: clamp(34px, 5vw, 60px);">
+            Klondike Oil —<br><span style="color: #C8860A;">Pails, Drums & Bulk.</span>
+          </h2>
+          <p class="font-body mb-6" style="color: #9A9590; font-size: 16px; line-height: 1.7;">
+            Terrastone is an authorized Klondike Oil distributor. Pails are kept in stock at the shop. Drums and bulk orders are available — call for current pricing and availability. If you're already bringing in a hose, you might as well sort out your oil at the same time.
+          </p>
+          <ul class="mb-8">
+            <li class="check-item">
+              <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="font-body text-sm" style="color: #F0EDE8;">Authorized Klondike Oil distributor</span>
+            </li>
+            <li class="check-item">
+              <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="font-body text-sm" style="color: #F0EDE8;">Pails in stock — no pre-ordering for standard sizes</span>
+            </li>
+            <li class="check-item">
+              <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="font-body text-sm" style="color: #F0EDE8;">Drums and bulk available to order — call for pricing</span>
+            </li>
+          </ul>
+          <a href="tel:+16043029525"
+             class="inline-flex items-center gap-2.5 font-condensed font-bold uppercase tracking-wide transition-colors duration-200 whitespace-nowrap"
+             style="font-size: 16px; padding: 12px 28px; border: 1.5px solid #C8860A; color: #C8860A;">
+            Call for Pricing — (604) 302-9525
+          </a>
+        </div>
+      </div>
+
+      <!-- Photo side -->
+      <div class="order-1 lg:order-2 reveal reveal-delay-1">
+        <div class="relative overflow-hidden" style="height: 460px; background: #2A2A27;">
+          <!-- ASSUMPTION: 1F3A9908.jpg is a shop/product photo — using for oil section. Update if a Klondike-specific photo is available. -->
+          <img src="references/Pictures/1F3A9908.jpg"
+               alt="Klondike oil products — Terrastone authorized distributor Deroche BC"
+               class="w-full h-full object-cover"
+               style="object-position: center;">
+          <div class="absolute top-0 left-0 w-1" style="height: 100px; background: #C8860A;"></div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<div class="service-divider max-w-7xl mx-auto px-6 lg:px-8"></div>
+
+
+<!-- SECTION: Service 04 — Millwright | Layout: 2-col, photo left, text right | Purpose: Establish breadth -->
+<section style="background: #1A1A18; padding: 80px 0;">
+  <div class="max-w-7xl mx-auto px-6 lg:px-8">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-0 lg:gap-16 items-center">
+
+      <!-- Photo side -->
+      <div class="reveal order-1">
+        <div class="relative overflow-hidden" style="height: 460px; background: #2A2A27;">
+          <!-- ASSUMPTION: 1F3A9920.jpg assigned to millwright — update with gravel pit/equipment photo when available. -->
+          <img src="references/Pictures/1F3A9920.jpg"
+               alt="Millwright and gravel pit work — Terrastone Fraser Valley"
+               class="w-full h-full object-cover"
+               style="object-position: center;">
+          <div class="absolute top-0 right-0 w-1" style="height: 100px; background: #C8860A;"></div>
+        </div>
+      </div>
+
+      <!-- Text side -->
+      <div class="relative reveal reveal-delay-1 order-2" style="padding-bottom: 40px; padding-top: 40px;">
+        <div class="ghost-num absolute -top-8 -right-4 select-none pointer-events-none text-right" aria-hidden="true" style="z-index:0;">04</div>
+        <div style="position: relative; z-index: 1;">
+          <div class="section-label mb-4">04 / Millwright</div>
+          <h2 class="font-condensed font-black uppercase leading-none mb-5"
+              style="font-family: 'Barlow Condensed', sans-serif; font-size: clamp(34px, 5vw, 60px);">
+            Millwright &<br><span style="color: #C8860A;">Gravel Pit Work.</span>
+          </h2>
+          <p class="font-body mb-6" style="color: #9A9590; font-size: 16px; line-height: 1.7;">
+            General millwright duties and gravel pit work across the Fraser Valley. If it's mechanical and it needs fixing, call and tell Tyson what you've got. He'll give you a straight answer on whether he can help and what it'll take.
+          </p>
+          <ul class="mb-8">
+            <li class="check-item">
+              <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="font-body text-sm" style="color: #F0EDE8;">General millwright duties</span>
+            </li>
+            <li class="check-item">
+              <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="font-body text-sm" style="color: #F0EDE8;">Gravel pit work across the Fraser Valley</span>
+            </li>
+            <li class="check-item">
+              <svg class="check-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg>
+              <span class="font-body text-sm" style="color: #F0EDE8;">Call to discuss your specific project</span>
+            </li>
+          </ul>
+          <a href="tel:+16043029525"
+             class="inline-flex items-center gap-2.5 font-condensed font-bold uppercase tracking-wide transition-colors duration-200 whitespace-nowrap"
+             style="font-size: 16px; padding: 12px 28px; border: 1.5px solid #C8860A; color: #C8860A;">
+            Get a Quote — (604) 302-9525
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- SECTION: How It Works | Layout: 3-step horizontal | Purpose: Reduce friction, make it easy to act -->
+<section style="background: #222220; border-top: 1px solid #3A3A36;">
+  <div class="max-w-6xl mx-auto px-6 lg:px-8 py-20 lg:py-24">
+
+    <div class="text-center mb-14 reveal">
+      <div class="section-label mb-4">The Process</div>
+      <h2 class="font-condensed font-black uppercase leading-none"
+          style="font-family: 'Barlow Condensed', sans-serif; font-size: clamp(36px, 5vw, 58px);">
+        Three Steps. <span style="color: #C8860A;">Back to Work.</span>
+      </h2>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-0 lg:gap-px" style="background: #3A3A36;">
+
+      <!-- Step 1 -->
+      <div class="reveal" style="background: #222220; padding: 36px 32px;">
+        <div class="font-condensed font-black mb-4" style="font-size: 52px; color: #C8860A; font-family: 'Barlow Condensed', sans-serif; line-height: 1;">01</div>
+        <h3 class="font-condensed font-bold uppercase mb-3" style="font-size: 22px; font-family: 'Barlow Condensed', sans-serif;">Call Tyson</h3>
+        <p class="font-body" style="color: #9A9590; font-size: 15px; line-height: 1.65;">
+          Day or night. Tell him what happened. He'll tell you if he has the fitting before you drive out here. <a href="tel:+16043029525" style="color: #C8860A;">(604) 302-9525</a>
+        </p>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="reveal reveal-delay-1" style="background: #222220; padding: 36px 32px;">
+        <div class="font-condensed font-black mb-4" style="font-size: 52px; color: #C8860A; font-family: 'Barlow Condensed', sans-serif; line-height: 1;">02</div>
+        <h3 class="font-condensed font-bold uppercase mb-3" style="font-size: 22px; font-family: 'Barlow Condensed', sans-serif;">Bring the Hose</h3>
+        <p class="font-body" style="color: #9A9590; font-size: 15px; line-height: 1.65;">
+          Drive to 41600 Dyke Rd, Deroche. No spec needed. Just the hose. Tyson identifies the fitting, makes the hose — usually while you wait.
+        </p>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="reveal reveal-delay-2" style="background: #222220; padding: 36px 32px;">
+        <div class="font-condensed font-black mb-4" style="font-size: 52px; color: #C8860A; font-family: 'Barlow Condensed', sans-serif; line-height: 1;">03</div>
+        <h3 class="font-condensed font-bold uppercase mb-3" style="font-size: 22px; font-family: 'Barlow Condensed', sans-serif;">Back to Work</h3>
+        <p class="font-body" style="color: #9A9590; font-size: 15px; line-height: 1.65;">
+          Machine running. Crew moving. Most standard hoses are done in under an hour. Not tomorrow. Today.
+        </p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<!-- SECTION: Final CTA | Layout: Full-width, amber band | Purpose: Capture anyone who's ready to call -->
+<section style="background: #C8860A;">
+  <div class="max-w-6xl mx-auto px-6 lg:px-8 py-16 lg:py-20 text-center reveal">
+    <h2 class="font-condensed font-black uppercase leading-none mb-4"
+        style="font-family: 'Barlow Condensed', sans-serif; font-size: clamp(36px, 5vw, 60px); color: #1A1A18;">
+      Ready to get your machine running?
+    </h2>
+    <p class="font-body mb-8" style="color: rgba(26,26,24,0.70); font-size: 17px;">
+      Call or text Tyson. 41600 Dyke Rd, Deroche, BC. Mon–Fri 8am–5pm. After hours — call anyway.
+    </p>
+    <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+      <a href="tel:+16043029525"
+         class="cta-pulse inline-flex items-center gap-3 font-condensed font-bold uppercase tracking-wide whitespace-nowrap transition-all duration-200"
+         style="font-size: 20px; padding: 16px 36px; background: #1A1A18; color: #F0EDE8;">
+        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+        Call (604) 302-9525
+      </a>
+      <a href="#contact"
+         class="inline-flex items-center gap-2 font-condensed font-bold uppercase tracking-wide whitespace-nowrap transition-all duration-200"
+         style="font-size: 18px; padding: 16px 36px; border: 2px solid #1A1A18; color: #1A1A18;">
+        Send a Message
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- SECTION: Footer -->
+<footer style="background: #141412; border-top: 1px solid #3A3A36;">
+
+  <!-- Footer CTA row -->
+  <div style="border-bottom: 1px solid #3A3A36; padding: 20px 0;">
+    <div class="max-w-7xl mx-auto px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <p class="font-condensed font-bold uppercase" style="font-size: 18px; font-family: 'Barlow Condensed', sans-serif; color: #F0EDE8;">
+        Need a hose made? <span style="color: #C8860A;">Call Tyson.</span>
+      </p>
+      <a href="tel:+16043029525"
+         class="inline-flex items-center gap-2 font-condensed font-bold uppercase tracking-wide whitespace-nowrap"
+         style="font-size: 16px; padding: 10px 24px; background: #C8860A; color: #1A1A18;">
+        (604) 302-9525
+      </a>
+    </div>
+  </div>
+
+  <!-- Footer columns -->
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 py-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
+
+    <!-- Brand col -->
+    <div>
+      <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png" alt="Terrastone Hydraulic" class="h-10 w-auto mb-4" style="filter: invert(1) opacity(0.80);">
+      <p class="font-body mb-4" style="color: #9A9590; font-size: 14px; line-height: 1.6;">Your 24/7 hydraulic and equipment repair shop. Deroche, BC.</p>
+      <a href="https://www.facebook.com/Terrastonehydraulics/" target="_blank" rel="noopener"
+         class="inline-flex items-center gap-2 font-body text-sm" style="color: #9A9590;">
+        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        Facebook
+      </a>
+    </div>
+
+    <!-- Services col -->
+    <div>
+      <p class="font-body font-medium uppercase tracking-widest mb-5" style="font-size: 10px; color: #C8860A; letter-spacing: 0.18em;">Services</p>
+      <ul class="space-y-2.5">
+        <li><a href="services-option-d.html" class="font-body text-sm hover:text-amber transition-colors" style="color: #9A9590;">Hydraulic Hose & Fittings</a></li>
+        <li><a href="services-option-d.html" class="font-body text-sm hover:text-amber transition-colors" style="color: #9A9590;">Farm Equipment Repairs</a></li>
+        <li><a href="services-option-d.html" class="font-body text-sm hover:text-amber transition-colors" style="color: #9A9590;">Klondike Oil Distribution</a></li>
+        <li><a href="services-option-d.html" class="font-body text-sm hover:text-amber transition-colors" style="color: #9A9590;">Millwright & Gravel Pit</a></li>
+      </ul>
+    </div>
+
+    <!-- Quick links col -->
+    <div>
+      <p class="font-body font-medium uppercase tracking-widest mb-5" style="font-size: 10px; color: #C8860A; letter-spacing: 0.18em;">Quick Links</p>
+      <ul class="space-y-2.5">
+        <li><a href="index-option-d.html" class="font-body text-sm hover:text-amber transition-colors" style="color: #9A9590;">Home</a></li>
+        <li><a href="about-option-d.html" class="font-body text-sm hover:text-amber transition-colors" style="color: #9A9590;">About Tyson</a></li>
+        <li><a href="#" class="font-body text-sm hover:text-amber transition-colors" style="color: #9A9590;">Service Areas</a></li>
+        <li><a href="#" class="font-body text-sm hover:text-amber transition-colors" style="color: #9A9590;">FAQ</a></li>
+        <li><a href="#" class="font-body text-sm hover:text-amber transition-colors" style="color: #9A9590;">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Contact col -->
+    <div>
+      <p class="font-body font-medium uppercase tracking-widest mb-5" style="font-size: 10px; color: #C8860A; letter-spacing: 0.18em;">Contact</p>
+      <ul class="space-y-3">
+        <li><a href="tel:+16043029525" class="font-body text-sm flex items-center gap-2 hover:text-amber transition-colors" style="color: #9A9590;">
+          <svg class="w-4 h-4 flex-shrink-0" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+          (604) 302-9525</a></li>
+        <li><a href="mailto:tyson@terrastoneltd.com" class="font-body text-sm flex items-start gap-2 hover:text-amber transition-colors" style="color: #9A9590;">
+          <svg class="w-4 h-4 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+          tyson@terrastoneltd.com</a></li>
+        <li><a href="https://maps.google.com/?q=41600+Dyke+Rd+Deroche+BC" target="_blank" class="font-body text-sm flex items-start gap-2 hover:text-amber transition-colors" style="color: #9A9590;">
+          <svg class="w-4 h-4 flex-shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.5"><path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+          41600 Dyke Rd, Deroche BC</a></li>
+        <li class="font-body text-sm" style="color: #9A9590;">Mon–Fri: 8:00 AM – 5:00 PM<br>Emergency: 24/7</li>
+      </ul>
+    </div>
+
+  </div>
+
+  <div class="max-w-7xl mx-auto px-6 lg:px-8 pb-8 flex flex-col sm:flex-row items-center justify-between gap-3" style="border-top: 1px solid #3A3A36; padding-top: 24px;">
+    <p class="font-body text-xs" style="color: #9A9590;">© 2026 Terrastone Hydraulic Hose & Repair LTD. All Rights Reserved.</p>
+    <div class="flex gap-4">
+      <a href="#" class="font-body text-xs hover:text-amber transition-colors" style="color: #9A9590;">Privacy Policy</a>
+      <span style="color: #3A3A36;">·</span>
+      <a href="#" class="font-body text-xs hover:text-amber transition-colors" style="color: #9A9590;">Terms of Use</a>
+    </div>
+  </div>
+</footer>
+
+
+<!-- HL CUSTOM HTML: Mobile sticky bar — requires Custom HTML element in HL with CSS below -->
+<!-- SECTION: Mobile Sticky CTA Bar | Layout: Fixed bottom bar, mobile only | Purpose: Always-visible call button on mobile -->
+<div class="md:hidden fixed bottom-0 left-0 right-0 z-50">
+  <a href="tel:+16043029525"
+     class="flex items-center justify-center gap-3 w-full font-condensed font-black uppercase tracking-wide"
+     style="background: #C8860A; color: #1A1A18; font-family: 'Barlow Condensed', sans-serif; font-size: 18px; height: 58px;">
+    <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M6.62 10.79a15.05 15.05 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.47 11.47 0 003.58.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.47 11.47 0 00.57 3.58 1 1 0 01-.25 1.01l-2.2 2.2z"/></svg>
+    Call Tyson Now — (604) 302-9525
+  </a>
+</div>
+
+
+<script>
+  // Header scroll effect
+  const header = document.getElementById('site-header');
+  window.addEventListener('scroll', () => {
+    header.classList.toggle('header-solid', window.scrollY > 40);
+  });
+
+  // Mobile menu
+  document.getElementById('menu-toggle').addEventListener('click', () => {
+    document.getElementById('mobile-menu').classList.add('open');
+    document.body.style.overflow = 'hidden';
+  });
+  document.getElementById('menu-close').addEventListener('click', () => {
+    document.getElementById('mobile-menu').classList.remove('open');
+    document.body.style.overflow = '';
+  });
+
+  // Scroll reveal with failsafe
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  setTimeout(() => document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible')), 600);
+</script>
+
+</body>
+</html>

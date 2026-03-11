@@ -1,0 +1,1026 @@
+<!--
+=================================================================
+TERRASTONE — FAQ
+Designer Handoff Notes
+=================================================================
+FINAL PLATFORM: CrewRM (HighLevel) Page Builder
+FONTS: Barlow Condensed (700, 800) · Barlow (600) · Inter (400, 500)
+       Google Fonts import in <head>
+COLOURS:
+  --bg-primary:         #1A1A18  (Forge Black — page bg)
+  --bg-secondary:       #222220  (Charcoal — alt sections)
+  --surface:            #2A2A27  (Dark Steel — cards / panels)
+  --border:             #3A3A36  (Iron — dividers)
+  --accent-amber:       #C8860A  (Terrastone Amber — CTAs, accents)
+  --accent-amber-light: #E8A020  (Hover amber)
+  --accent-sand:        #D4B483  (Sand — secondary highlights)
+  --text-primary:       #F0EDE8  (Off-White — headlines, body)
+  --text-muted:         #9A9590  (Warm Grey — captions, labels)
+  --emergency-red:      #C0392B  (Alert Red — emergency use only)
+SECTIONS ON THIS PAGE:
+  01 · Sticky Header
+  02 · Page Hero
+  03 · FAQ Accordion / Expanded Items
+  04 · Still Have Questions CTA
+  05 · Footer
+  06 · Mobile Sticky CTA Bar
+CUSTOM HTML REQUIRED:
+  - Mobile Sticky CTA Bar (fixed bottom bar — Custom HTML block in HL)
+  - FAQ accordion JS (or replace with native HL accordion if available)
+FORMS: None on this page
+SCHEMA: FAQPage + LocalBusiness JSON-LD in <head> — paste into HL Header Tracking Code
+=================================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- HL CUSTOM CODE: JSON-LD schema below → Page Settings > Header Tracking Code in HL. GA4 script also goes here. CSS goes in Custom CSS field (see <style> block below). -->
+
+  <!-- Primary Meta -->
+  <title>Hydraulic Hose FAQ — Terrastone | Fraser Valley BC</title>
+  <meta name="description" content="Common questions about hydraulic hose repair, fitting types, farm equipment service, and Terrastone's availability. Serving the Fraser Valley 24/7. Call (604) 302-9525.">
+  <link rel="canonical" href="https://www.terrastoneltd.ca/faq">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Hydraulic Hose FAQ — Terrastone | Fraser Valley BC">
+  <meta property="og:description" content="Common questions about hydraulic hose repair, fitting types, farm equipment service, and Terrastone's availability. Serving the Fraser Valley 24/7.">
+  <meta property="og:image" content="https://www.terrastoneltd.ca/reference/assets/og-image.jpg">
+  <meta property="og:url" content="https://www.terrastoneltd.ca/faq">
+  <meta property="og:type" content="website">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Hydraulic Hose FAQ — Terrastone | Fraser Valley BC">
+  <meta name="twitter:description" content="Common questions about hydraulic hose repair, fitting types, farm equipment service, and Terrastone's availability. Serving the Fraser Valley 24/7.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- GA4 Placeholder — Rob will add Tracking ID -->
+  <!-- <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script> -->
+
+  <!-- FAQPage + LocalBusiness Schema -->
+  <script type="application/ld+json">
+  [
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "I don't know what fitting I need. Can you still help?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Bring the hose. That's all we need. We'll identify the fitting, make the hose, and get you back on the road. You don't need to know the spec — that's our job."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you do emergency calls after hours?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We're available 24/7 for emergencies. Call (604) 302-9525. If we don't answer right away, leave a message or text — we'll get back to you as fast as we can."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How long does it take to make a hydraulic hose?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most standard hoses take 30–60 minutes once we have the hose in hand. If we have the fitting in stock — which we usually do — you can often wait for it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you come to the job site?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for emergencies. We have a mobile setup for on-site work in the Fraser Valley. Call to discuss — it depends on location and what the job requires."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What areas do you serve?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Our shop is in Deroche, BC. We serve Mission, Agassiz, Harrison Hot Springs, Hope, Maple Ridge, Chilliwack, and surrounding areas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you do hydraulic hoses for farm equipment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We make and replace hydraulic hoses on farm implements — tractors, loaders, scrapers, rakes, tedders, ploughs, and power harrows. Bring the hose and we'll identify the fitting and make it. Mobile service available for field emergencies. Call (604) 302-9525."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you sell oil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We're an authorized Klondike Oil distributor. Pails in stock, drums and bulk available to order. Call for pricing: (604) 302-9525."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What brands of hose and fittings do you carry?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We use Pulsar hydraulic hose and stock Greenline's 5000 series crimp fittings. Large inventory on hand for most standard sizes. Full catalog at greenlinehose.com."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you work on excavators and logging equipment?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Heavy equipment, logging, agricultural, gravel pit — if it has a hydraulic hose, we can fix it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I know if my hose needs replacing vs. repairing?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "If it's blown, it needs replacing. Hydraulic hoses aren't repaired — they're remade. Bring it in and we'll assess it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does it cost to have a hydraulic hose made?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Parts are priced to Greenline's published catalog pricing. There is a flat $15.25 assembly fee per hose. Call (604) 302-9525 for an estimate before you drive out."
+          }
+        }
+      ]
+    },
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "Terrastone Hydraulic Hose & Repair LTD",
+      "description": "Custom hydraulic hose manufacturing and repair, hydraulic hoses for farm equipment, Klondike oil distribution, and mobile hydraulic repair services. Serving the Fraser Valley 24/7.",
+      "url": "https://www.terrastoneltd.ca",
+      "telephone": "+16043029525",
+      "email": "tyson@terrastoneltd.com",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "41600 Dyke Rd",
+        "addressLocality": "Deroche",
+        "addressRegion": "BC",
+        "postalCode": "V0M 1G0",
+        "addressCountry": "CA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 49.2167,
+        "longitude": -121.9833
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+          "opens": "08:00",
+          "closes": "17:00"
+        }
+      ],
+      "areaServed": ["Mission","Deroche","Agassiz","Harrison Hot Springs","Hope","Maple Ridge","Chilliwack"],
+      "priceRange": "$$",
+      "sameAs": ["https://www.facebook.com/Terrastonehydraulics/", "https://www.instagram.com/terrastonehydraulic"]
+    }
+  ]
+  </script>
+
+  <!-- HL CUSTOM CSS: Copy the CSS inside this <style> block (everything between the tags,
+       not the tags themselves) into Page Settings > Custom CSS in HighLevel.
+       IMPORTANT: This is NOT the same as Header Tracking Code.
+         - Header Tracking Code = JSON-LD schema + GA4 script only
+         - Custom CSS field = all the CSS below
+       The designer can find Custom CSS at: HL Page Builder > Page Settings > Custom CSS -->
+  <style>
+    /* =====================================================
+       TERRASTONE DESIGN SYSTEM — Option F + Option D Colours
+       ===================================================== */
+    :root {
+      --bg-primary:         #1A1A18;
+      --bg-secondary:       #222220;
+      --surface:            #2A2A27;
+      --border:             #3A3A36;
+      --orange:             #C8860A;
+      --orange-light:       #E8A020;
+      --sand:               #D4B483;
+      --text-primary:       #F0EDE8;
+      --text-muted:         #9A9590;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      background-color: var(--bg-primary);
+      color: var(--text-primary);
+      font-family: 'Inter', sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      margin: 0;
+    }
+
+    /* ---- Typography ---- */
+    .font-condensed { font-family: 'Barlow Condensed', sans-serif; }
+    .font-barlow     { font-family: 'Barlow', sans-serif; }
+
+    h1, h2, h3 { font-family: 'Barlow Condensed', sans-serif; color: var(--text-primary); margin: 0; }
+
+    /* ---- Header ---- */
+    .site-header {
+      position: sticky; top: 0; z-index: 100;
+      background: rgba(26,26,24,0.97);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-link {
+      font-family: 'Barlow', sans-serif;
+      font-weight: 600; font-size: 13px; letter-spacing: 0.06em;
+      text-transform: uppercase; color: var(--text-muted);
+      text-decoration: none; padding: 6px 2px;
+      transition: color 0.25s;
+    }
+    .nav-link:hover, .nav-link.active { color: var(--orange); }
+    .header-phone {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 17px; letter-spacing: 0.02em;
+      color: var(--orange); text-decoration: none;
+      padding: 9px 22px; border: 1.5px solid var(--orange);
+      border-radius: 4px; transition: all 0.25s;
+      white-space: nowrap;
+    }
+    .header-phone:hover { background: var(--orange); color: #000; }
+
+    /* ---- Hamburger ---- */
+    .hamburger { background: none; border: none; cursor: pointer; padding: 6px; }
+    .hamburger span {
+      display: block; width: 24px; height: 2px;
+      background: var(--text-primary); margin: 5px 0;
+      transition: all 0.3s;
+    }
+    .mobile-menu {
+      display: none; position: fixed; inset: 0; z-index: 200;
+      background: var(--bg-primary); padding: 32px 24px;
+      flex-direction: column; gap: 8px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu .nav-link { font-size: 20px; padding: 12px 0; border-bottom: 1px solid var(--border); }
+    .mobile-menu-close {
+      position: absolute; top: 20px; right: 24px;
+      background: none; border: none; color: var(--text-primary);
+      font-size: 28px; cursor: pointer;
+    }
+    .mobile-menu-phone {
+      margin-top: 16px; font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 22px; color: var(--orange);
+      text-decoration: none; display: block; padding: 14px 0;
+    }
+
+    /* ---- Page Hero ---- */
+    .page-hero {
+      background-color: var(--bg-primary);
+      border-bottom: 1px solid var(--border);
+      padding: 72px 0 64px;
+    }
+    .page-hero-label {
+      font-family: 'Barlow', sans-serif; font-weight: 600;
+      font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--orange); margin-bottom: 18px;
+    }
+    .page-hero h1 {
+      font-size: clamp(44px, 7vw, 88px);
+      font-weight: 800; text-transform: uppercase;
+      line-height: 0.92; letter-spacing: -0.01em;
+    }
+    .page-hero-sub {
+      font-family: 'Inter', sans-serif;
+      font-size: 18px; color: var(--text-muted); line-height: 1.6;
+      max-width: 600px; margin-top: 20px;
+    }
+
+    /* ---- FAQ Section ---- */
+    .faq-section { background-color: var(--bg-secondary); padding: 80px 0 96px; }
+    .faq-category-label {
+      font-family: 'Barlow', sans-serif; font-weight: 600;
+      font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--orange); margin-bottom: 40px;
+      padding-bottom: 12px; border-bottom: 1px solid var(--border);
+    }
+
+    /* ---- FAQ Item ---- */
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+    }
+    .faq-item:first-of-type {
+      border-top: 1px solid var(--border);
+    }
+    .faq-trigger {
+      width: 100%; background: none; border: none; cursor: pointer;
+      text-align: left; padding: 28px 0;
+      display: flex; justify-content: space-between; align-items: flex-start;
+      gap: 16px;
+    }
+    .faq-trigger:hover .faq-q { color: var(--orange); }
+    .faq-q {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: clamp(20px, 2.5vw, 24px);
+      color: var(--text-primary); line-height: 1.2;
+      transition: color 0.25s; text-align: left;
+    }
+    .faq-icon {
+      flex-shrink: 0; width: 28px; height: 28px;
+      border: 1.5px solid var(--border); border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      margin-top: 2px; transition: all 0.3s;
+    }
+    .faq-icon svg { transition: transform 0.3s; }
+    .faq-item.open .faq-icon {
+      border-color: var(--orange); background: var(--orange);
+    }
+    .faq-item.open .faq-icon svg { transform: rotate(45deg); }
+    .faq-item.open .faq-icon svg path { stroke: #000; }
+
+    .faq-body {
+      max-height: 0; overflow: hidden;
+      transition: max-height 0.4s cubic-bezier(0.4, 0, 0.2, 1),
+                  padding 0.3s ease;
+    }
+    .faq-item.open .faq-body { max-height: 400px; }
+
+    .faq-answer {
+      font-family: 'Inter', sans-serif;
+      font-size: 17px; color: var(--text-muted); line-height: 1.75;
+      padding-bottom: 28px; max-width: 760px;
+    }
+    .faq-answer a {
+      color: var(--orange); text-decoration: none;
+    }
+    .faq-answer a:hover { text-decoration: underline; }
+
+    /* ---- Number badge ---- */
+    .faq-number {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 13px; letter-spacing: 0.08em;
+      color: var(--text-muted); min-width: 32px;
+      margin-top: 3px;
+    }
+    .faq-q-wrap { display: flex; gap: 14px; align-items: flex-start; flex: 1; }
+
+    /* ---- Still Have Questions CTA ---- */
+    .cta-band {
+      background-color: var(--orange);
+      padding: 64px 0;
+    }
+    .cta-band h2 {
+      font-size: clamp(36px, 5vw, 60px);
+      font-weight: 800; text-transform: uppercase; color: #000;
+      line-height: 0.95; letter-spacing: -0.01em;
+    }
+    .cta-band p {
+      font-family: 'Inter', sans-serif;
+      font-size: 18px; color: rgba(0,0,0,0.7);
+      margin-top: 12px; line-height: 1.5;
+    }
+    .cta-btn-dark {
+      display: inline-block;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 18px; letter-spacing: 0.04em;
+      text-transform: uppercase; color: #F0EDE8;
+      background: #1A1A18; text-decoration: none;
+      padding: 16px 36px; border-radius: 4px;
+      transition: all 0.3s cubic-bezier(0.4,0,0.2,1);
+    }
+    .cta-btn-dark:hover { background: #2A2A27; transform: translateY(-2px); }
+    .cta-btn-outline-dark {
+      display: inline-block;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 18px; letter-spacing: 0.04em;
+      text-transform: uppercase; color: #000;
+      border: 2px solid rgba(0,0,0,0.5); text-decoration: none;
+      padding: 14px 32px; border-radius: 4px;
+      transition: all 0.3s;
+    }
+    .cta-btn-outline-dark:hover { background: rgba(0,0,0,0.1); }
+
+    /* ---- Footer ---- */
+    .site-footer {
+      background-color: var(--bg-primary);
+      border-top: 1px solid var(--border);
+      padding: 64px 0 40px;
+    }
+    .footer-cta-row {
+      border: 1.5px solid var(--orange);
+      border-radius: 6px; padding: 36px 40px;
+      display: flex; align-items: center; justify-content: space-between;
+      flex-wrap: wrap; gap: 20px; margin-bottom: 56px;
+    }
+    .footer-cta-text {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800; font-size: clamp(26px, 3vw, 36px);
+      text-transform: uppercase; color: var(--text-primary);
+      line-height: 1;
+    }
+    .footer-cta-text span { color: var(--orange); }
+    .footer-cta-btn {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 18px; letter-spacing: 0.04em;
+      text-transform: uppercase; color: #000;
+      background: var(--orange); text-decoration: none;
+      padding: 14px 32px; border-radius: 4px;
+      transition: all 0.3s; white-space: nowrap;
+    }
+    .footer-cta-btn:hover { background: var(--orange-light); }
+
+    .ft-heading {
+      font-family: 'Barlow', sans-serif; font-weight: 600;
+      font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--text-muted); margin-bottom: 16px;
+    }
+    .ft-link {
+      font-family: 'Inter', sans-serif; font-size: 14px;
+      color: var(--text-muted); text-decoration: none;
+      display: block; padding: 4px 0; transition: color 0.2s;
+    }
+    .ft-link:hover { color: var(--orange); }
+    .footer-logo-text {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 800; font-size: 22px; text-transform: uppercase;
+      line-height: 1.1;
+    }
+    .footer-logo-text span { color: var(--orange); }
+    .footer-tagline {
+      font-family: 'Inter', sans-serif; font-size: 13px;
+      color: var(--text-muted); margin-top: 10px; line-height: 1.5;
+    }
+    .footer-divider { border-color: var(--border); margin: 40px 0 28px; }
+    .footer-bottom {
+      font-family: 'Inter', sans-serif; font-size: 13px;
+      color: var(--text-muted);
+    }
+    .social-icon {
+      width: 36px; height: 36px; border: 1px solid var(--border);
+      border-radius: 4px; display: flex; align-items: center;
+      justify-content: center; transition: all 0.25s;
+    }
+    .social-icon:hover { border-color: var(--orange); }
+    .social-icon svg { width: 16px; height: 16px; fill: var(--text-muted); transition: fill 0.25s; }
+    .social-icon:hover svg { fill: var(--orange); }
+
+    /* ---- Mobile Sticky Bar ---- */
+    /* HL CUSTOM HTML: This mobile sticky bar requires a Custom HTML element in HL with the CSS below. */
+    .sticky-mobile-bar {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      background: var(--orange); z-index: 9999;
+      height: 58px; display: flex; align-items: center;
+      justify-content: center;
+    }
+    .sticky-mobile-bar a {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 700; font-size: 18px; letter-spacing: 0.06em;
+      text-transform: uppercase; color: #000;
+      text-decoration: none; width: 100%; text-align: center;
+    }
+    @media (min-width: 768px) { .sticky-mobile-bar { display: none; } }
+
+    body { padding-bottom: 58px; }
+    @media (min-width: 768px) { body { padding-bottom: 0; } }
+
+    /* ---- Scroll Reveal ---- */
+    .reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.8s cubic-bezier(0.4,0,0.2,1), transform 0.8s cubic-bezier(0.4,0,0.2,1); }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .r1 { transition-delay: 0.05s; }
+    .r2 { transition-delay: 0.12s; }
+    .r3 { transition-delay: 0.19s; }
+    .r4 { transition-delay: 0.26s; }
+    .r5 { transition-delay: 0.33s; }
+
+    /* ---- Util ---- */
+    .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+    @media (min-width: 768px) { .container { padding: 0 40px; } }
+    @media (min-width: 1280px) { .container { padding: 0 48px; } }
+  </style>
+</head>
+<body>
+
+<!-- =====================================================
+     SECTION: Sticky Header
+     Layout: Logo left | Nav centre | Phone CTA right
+     HL NAV: Rebuild as native HL navigation element. Sticky. Phone CTA in header.
+     ===================================================== -->
+<header class="site-header">
+  <div class="container">
+    <div style="display:flex; align-items:center; justify-content:space-between; height:72px;">
+      <!-- Logo -->
+      <a href="index.html" style="text-decoration:none; flex-shrink:0;">
+        <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png"
+             alt="Terrastone Hydraulic Hose &amp; Repair"
+             class="h-9 w-auto">
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav style="gap:28px;" class="hidden md:flex items-center">
+        <a href="services.html" class="nav-link">Services</a>
+        <a href="products.html" class="nav-link">Products</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="service-areas.html" class="nav-link">Service Areas</a>
+        <a href="faq.html" class="nav-link active">FAQ</a>
+        <a href="klondike-oil.html" class="nav-link">Klondike Oil</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Header Phone CTA -->
+      <a href="tel:+16043029525" class="header-phone hidden md:inline-block">(604) 302-9525</a>
+
+      <!-- Hamburger -->
+      <button class="hamburger md:hidden" onclick="openMenu()" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile Menu Overlay -->
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Navigation">
+  <button class="mobile-menu-close" onclick="closeMenu()" aria-label="Close navigation">&#x2715;</button>
+  <a href="services.html" class="nav-link" onclick="closeMenu()">Services</a>
+  <a href="products.html" class="nav-link" onclick="closeMenu()">Products</a>
+  <a href="about.html" class="nav-link" onclick="closeMenu()">About</a>
+  <a href="service-areas.html" class="nav-link" onclick="closeMenu()">Service Areas</a>
+  <a href="faq.html" class="nav-link active" onclick="closeMenu()">FAQ</a>
+  <a href="klondike-oil.html" class="nav-link" onclick="closeMenu()">Klondike Oil</a>
+  <a href="contact.html" class="nav-link" onclick="closeMenu()">Contact</a>
+  <a href="tel:+16043029525" class="mobile-menu-phone">📞 (604) 302-9525</a>
+</div>
+
+
+<!-- =====================================================
+     SECTION: Page Hero
+     Layout: Full-width left-aligned, dark bg
+     Purpose: Page title + context for FAQ content
+     ===================================================== -->
+<section class="page-hero">
+  <div class="container">
+    <div class="page-hero-label">FAQ / Common Questions</div>
+    <h1>
+      Questions We Get<br>
+      <span style="color: var(--orange);">All the Time.</span>
+    </h1>
+    <p class="page-hero-sub">
+      You've got a blown hose and no time to waste. Here are the answers to what most people ask before they call. If yours isn't here, call us at <a href="tel:+16043029525" style="color:var(--orange); text-decoration:none;">(604) 302-9525</a>.
+    </p>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     SECTION: FAQ Items
+     Layout: Single column, full-width accordion list
+     Purpose: AI/GEO-optimized Q&A, FAQPage schema fodder
+     ===================================================== -->
+<section class="faq-section" id="faq-items">
+  <div class="container">
+    <div style="max-width: 860px;">
+
+      <div class="faq-category-label reveal">Hydraulic Hose Repair</div>
+
+      <!-- FAQ 01 -->
+      <div class="faq-item reveal r1">
+        <button class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
+          <div class="faq-q-wrap">
+            <span class="faq-number">01</span>
+            <span class="faq-q">I don't know what fitting I need. Can you still help?</span>
+          </div>
+          <div class="faq-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 2V12M2 7H12" stroke="#F0EDE8" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </button>
+        <div class="faq-body" role="region">
+          <p class="faq-answer">
+            Yes. Bring the hose. That's all we need. We'll identify the fitting, make the hose, and get you back on the road. You don't need to know the spec. That's our job. Not sure if it's worth driving out? Call or text us at <a href="tel:+16043029525">(604) 302-9525</a> and describe what you've got. Or snap a photo of the fitting end and text it to us.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 02 -->
+      <div class="faq-item reveal r2">
+        <button class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
+          <div class="faq-q-wrap">
+            <span class="faq-number">02</span>
+            <span class="faq-q">How long does it take to make a hydraulic hose?</span>
+          </div>
+          <div class="faq-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 2V12M2 7H12" stroke="#F0EDE8" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </button>
+        <div class="faq-body" role="region">
+          <p class="faq-answer">
+            Most standard hoses take 30–60 minutes once we have the hose in hand. If we have the fitting in stock (which we usually do), you can often wait for it. Unusual sizes may take longer, but we'll tell you upfront what to expect before you drive out.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 03 -->
+      <div class="faq-item reveal r3">
+        <button class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
+          <div class="faq-q-wrap">
+            <span class="faq-number">03</span>
+            <span class="faq-q">How do I know if my hose needs replacing vs. repairing?</span>
+          </div>
+          <div class="faq-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 2V12M2 7H12" stroke="#F0EDE8" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </button>
+        <div class="faq-body" role="region">
+          <p class="faq-answer">
+            If it's blown, it needs replacing. Hydraulic hoses aren't patched. They're remade. Bring it in and we'll assess it. We'll let you know what it'll take before we touch anything.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 04 -->
+      <div class="faq-item reveal r4">
+        <button class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
+          <div class="faq-q-wrap">
+            <span class="faq-number">04</span>
+            <span class="faq-q">What brands of hose and fittings do you carry?</span>
+          </div>
+          <div class="faq-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 2V12M2 7H12" stroke="#F0EDE8" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </button>
+        <div class="faq-body" role="region">
+          <p class="faq-answer">
+            We use Pulsar hydraulic hose and stock fittings from Greenline's 5000 series crimp fitting catalog. Large inventory on hand for most standard sizes. If you want to check what's available before you call, the full catalog is at <a href="https://www.greenlinehose.com" target="_blank" rel="noopener noreferrer">greenlinehose.com</a>. Find the part number, call us, and we'll confirm if it's on the shelf.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 05 -->
+      <div class="faq-item reveal r5">
+        <button class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
+          <div class="faq-q-wrap">
+            <span class="faq-number">05</span>
+            <span class="faq-q">Do you work on excavators and logging equipment?</span>
+          </div>
+          <div class="faq-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 2V12M2 7H12" stroke="#F0EDE8" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </button>
+        <div class="faq-body" role="region">
+          <p class="faq-answer">
+            Yes. Heavy equipment, logging, agricultural, gravel pit. If it has a hydraulic hose, we can fix it. The machine doesn't matter. The hose does. Bring it in or call us and we'll figure it out.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-category-label reveal" style="margin-top: 56px;">Availability &amp; Service</div>
+
+      <!-- FAQ 06 -->
+      <div class="faq-item reveal r1">
+        <button class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
+          <div class="faq-q-wrap">
+            <span class="faq-number">06</span>
+            <span class="faq-q">Do you do emergency calls after hours?</span>
+          </div>
+          <div class="faq-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 2V12M2 7H12" stroke="#F0EDE8" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </button>
+        <div class="faq-body" role="region">
+          <p class="faq-answer">
+            Yes. Shop hours are Monday–Friday, 8am–5pm, but the phone doesn't go off at 5. Need parts or a hose outside regular hours? Give us a call and we'll open up. Just call ahead so Tyson can have the shop ready. For genuine emergencies, call <a href="tel:+16043029525">(604) 302-9525</a> any time. If we don't answer right away, leave a message or text and we'll get back to you as fast as we can.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 07 -->
+      <div class="faq-item reveal r2">
+        <button class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
+          <div class="faq-q-wrap">
+            <span class="faq-number">07</span>
+            <span class="faq-q">Do you come to the job site?</span>
+          </div>
+          <div class="faq-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 2V12M2 7H12" stroke="#F0EDE8" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </button>
+        <div class="faq-body" role="region">
+          <p class="faq-answer">
+            Yes, for emergencies. We have a mobile setup for on-site hydraulic repair in the Fraser Valley. Call to discuss. It depends on your location and what the job requires. If your machine is down and can't get to us, call <a href="tel:+16043029525">(604) 302-9525</a> and we'll work something out.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 08 -->
+      <div class="faq-item reveal r3">
+        <button class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
+          <div class="faq-q-wrap">
+            <span class="faq-number">08</span>
+            <span class="faq-q">What areas do you serve?</span>
+          </div>
+          <div class="faq-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 2V12M2 7H12" stroke="#F0EDE8" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </button>
+        <div class="faq-body" role="region">
+          <p class="faq-answer">
+            Our shop is at 41600 Dyke Rd in Deroche, BC. We serve the Fraser Valley from Maple Ridge to Hope, including Mission, Agassiz, Harrison Hot Springs, Chilliwack, and surrounding areas. See our full <a href="service-areas.html">Service Areas page</a> for details.
+          </p>
+        </div>
+      </div>
+
+      <div class="faq-category-label reveal" style="margin-top: 56px;">Other Services</div>
+
+      <!-- FAQ 09 -->
+      <div class="faq-item reveal r1">
+        <button class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
+          <div class="faq-q-wrap">
+            <span class="faq-number">09</span>
+            <span class="faq-q">Do you do hydraulic hoses for farm equipment?</span>
+          </div>
+          <div class="faq-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 2V12M2 7H12" stroke="#F0EDE8" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </button>
+        <div class="faq-body" role="region">
+          <p class="faq-answer">
+            Yes — we do hydraulic hoses for farm equipment. Tractors, loaders, scrapers, rakes, tedders, ploughs, power harrows. Bring the hose and we'll identify the fitting and make it while you wait. Mobile service available for field emergencies. Call <a href="tel:+16043029525">(604) 302-9525</a>.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 10 -->
+      <div class="faq-item reveal r2">
+        <button class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
+          <div class="faq-q-wrap">
+            <span class="faq-number">10</span>
+            <span class="faq-q">Do you sell oil?</span>
+          </div>
+          <div class="faq-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 2V12M2 7H12" stroke="#F0EDE8" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </button>
+        <div class="faq-body" role="region">
+          <p class="faq-answer">
+            Yes. We're an authorized Klondike Oil distributor. Pails are in stock. Drums and bulk are available to order. Call for pricing and availability: <a href="tel:+16043029525">(604) 302-9525</a>.
+          </p>
+        </div>
+      </div>
+
+      <!-- FAQ 11 -->
+      <div class="faq-item reveal r3">
+        <button class="faq-trigger" onclick="toggleFaq(this)" aria-expanded="false">
+          <div class="faq-q-wrap">
+            <span class="faq-number">11</span>
+            <span class="faq-q">How much does it cost to have a hydraulic hose made?</span>
+          </div>
+          <div class="faq-icon" aria-hidden="true">
+            <svg width="14" height="14" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M7 2V12M2 7H12" stroke="#F0EDE8" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+        </button>
+        <div class="faq-body" role="region">
+          <p class="faq-answer">
+            Parts are priced to Greenline's published catalog, which you can look up at <a href="https://www.greenlinehose.com" target="_blank" rel="noopener noreferrer">greenlinehose.com</a> before you come in. On top of that, there's a flat $15.25 assembly fee per hose. That's it. No shop fee surprises. Call us before you drive out and we can give you a rough estimate: <a href="tel:+16043029525">(604) 302-9525</a>.
+          </p>
+        </div>
+      </div>
+
+    </div><!-- /max-width 860px -->
+  </div>
+</section>
+
+
+<!-- =====================================================
+     SECTION: Still Have Questions CTA Band
+     Layout: Full-width amber, 2-col text + buttons
+     Purpose: Conversion — push to call or contact page
+     ===================================================== -->
+<section class="cta-band" id="cta-question">
+  <div class="container">
+    <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:32px;">
+      <div>
+        <h2>
+          Still Have a<br>
+          Question?
+        </h2>
+        <p>Call us. It's faster than searching.</p>
+      </div>
+      <div style="display:flex; flex-wrap:wrap; gap:16px; align-items:center;">
+        <a href="tel:+16043029525" class="cta-btn-dark">
+          📞 Call (604) 302-9525
+        </a>
+        <a href="contact.html" class="cta-btn-outline-dark">
+          Send a Message
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- =====================================================
+     SECTION: Footer
+     Layout: CTA row → 4-column links → legal bar
+     ===================================================== -->
+<footer class="site-footer">
+  <div class="container">
+
+    <!-- Footer CTA Row -->
+    <div class="footer-cta-row">
+      <div class="footer-cta-text">
+        Need a hose made? <span>Call Terrastone.</span>
+      </div>
+      <a href="tel:+16043029525" class="footer-cta-btn">
+        📞 (604) 302-9525
+      </a>
+    </div>
+
+    <!-- Footer Columns -->
+    <div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap:40px;">
+
+      <!-- Brand -->
+      <div>
+        <a href="index.html" style="text-decoration:none;">
+          <img src="references/Brand Files/Logo/DESIGN 3 BW 2.png"
+               alt="Terrastone Hydraulic Hose &amp; Repair"
+               class="h-11 w-auto">
+        </a>
+        <p class="footer-tagline">Your 24/7 Hydraulic &amp; Equipment Repair Shop, Fraser Valley, BC</p>
+        <!-- Social -->
+        <div style="display:flex; gap:8px; margin-top:18px;">
+          <a href="https://www.facebook.com/Terrastonehydraulics/" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Terrastone on Facebook">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/terrastonehydraulic" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Terrastone on Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Services -->
+      <div>
+        <div class="ft-heading">Services</div>
+        <ul style="list-style:none; margin:0; padding:0;">
+          <li><a href="services.html#hydraulic" class="ft-link">Hydraulic Hose Repair</a></li>
+          <li><a href="services.html#farm" class="ft-link">Farm Equipment Repairs</a></li>
+          <li><a href="services.html#oil" class="ft-link">Klondike Oil Sales</a></li>
+          <li><a href="services.html#mobile" class="ft-link">Mobile Hydraulic Repair</a></li>
+          <li><a href="klondike-oil.html" class="ft-link" style="color: #C8860A;">Klondike Oil →</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links -->
+      <div>
+        <div class="ft-heading">Quick Links</div>
+        <ul style="list-style:none; margin:0; padding:0;">
+          <li><a href="index.html" class="ft-link">Home</a></li>
+          <li><a href="about.html" class="ft-link">About</a></li>
+          <li><a href="service-areas.html" class="ft-link">Service Areas</a></li>
+          <li><a href="products.html" class="ft-link">Products</a></li>
+          <li><a href="faq.html" class="ft-link">FAQ</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact -->
+      <div>
+        <div class="ft-heading">Contact</div>
+        <ul style="list-style:none; margin:0; padding:0;">
+          <li><a href="tel:+16043029525" class="ft-link">(604) 302-9525</a></li>
+          <li><a href="contact.html" class="ft-link">Send a Message</a></li>
+          <li>
+            <a href="https://maps.google.com/?q=41600+Dyke+Rd+Deroche+BC" target="_blank" rel="noopener noreferrer" class="ft-link">
+              41600 Dyke Rd<br>Deroche, BC V0M 1G0
+            </a>
+          </li>
+          <li style="margin-top:8px;">
+            <a href="https://maps.google.com/?q=41600+Dyke+Rd+Deroche+BC" target="_blank" rel="noopener noreferrer" class="ft-link" style="color:var(--orange);">
+              Get Directions →
+            </a>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+
+    <hr class="footer-divider">
+
+    <div class="footer-bottom" style="display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:12px;">
+      <span>© 2026 Terrastone Hydraulic Hose &amp; Repair LTD. All Rights Reserved.</span>
+      <div style="display:flex; gap:20px;">
+        <a href="privacy-policy.html" class="ft-link" style="display:inline; padding:0;">Privacy Policy</a>
+        <span style="color: #7A7A74; font-size: 12px; margin: 0 4px;">·</span>
+        <a href="terms.html" class="ft-link" style="display:inline; padding:0;">Terms of Use</a>
+        <span style="color: #7A7A74; font-size: 12px; margin: 0 4px;">·</span>
+        <a href="disclaimer.html" class="ft-link" style="display:inline; padding:0;">Disclaimer</a>
+        <span style="color: #7A7A74; font-size: 12px; margin: 0 4px;">·</span>
+        <a href="cookie-policy.html" class="ft-link" style="display:inline; padding:0;">Cookie Policy</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+
+<!--
+  HL CUSTOM HTML: Mobile Sticky CTA Bar
+  =======================================
+  In HighLevel page builder:
+  1. Add a "Custom HTML" element at the very bottom of EVERY page (after the footer section).
+  2. Paste the full HTML block below (the <div> and everything inside it).
+  3. This bar uses the .sticky-mobile-bar CSS class defined in the Custom CSS field above.
+     The CSS handles position: fixed; bottom: 0; z-index: 9999; background: #C8860A; height: 58px.
+  4. Must be added to ALL 7 pages — it's the most important mobile element on the site.
+  5. Hidden on desktop via md:hidden (display:none above 768px) — visible on mobile only.
+
+  Copy from <div> to </div> below:
+-->
+<!-- SECTION: Mobile Sticky CTA | Layout: Fixed bottom | Purpose: Always-visible tap-to-call -->
+<div class="sticky-mobile-bar md:hidden" role="complementary" aria-label="Quick call button">
+  <a href="tel:+16043029525">
+    📞 Call Terrastone Now: (604) 302-9525
+  </a>
+</div>
+
+
+<!-- =====================================================
+     SCRIPTS
+     ===================================================== -->
+<script>
+  // Mobile Menu
+  function openMenu()  { document.getElementById('mobileMenu').classList.add('open');    document.body.style.overflow = 'hidden'; }
+  function closeMenu() { document.getElementById('mobileMenu').classList.remove('open'); document.body.style.overflow = ''; }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeMenu(); });
+
+  // FAQ Accordion
+  function toggleFaq(trigger) {
+    const item = trigger.closest('.faq-item');
+    const isOpen = item.classList.contains('open');
+    // Close all
+    document.querySelectorAll('.faq-item.open').forEach(el => {
+      el.classList.remove('open');
+      el.querySelector('.faq-trigger').setAttribute('aria-expanded','false');
+    });
+    // Open clicked (if it was closed)
+    if (!isOpen) {
+      item.classList.add('open');
+      trigger.setAttribute('aria-expanded','true');
+    }
+  }
+
+  // Scroll Reveals
+  const revealObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        revealObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
+</script>
+
+</body>
+</html>
